@@ -1,0 +1,331 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-16",
+  "is_daily_digest": false,
+  "ui_config": {
+    "confidence_options": [
+      "自信あり",
+      "やや迷った",
+      "勘"
+    ],
+    "two_stage_reveal": true,
+    "diff_levels": [
+      "大",
+      "中",
+      "小"
+    ]
+  },
+  "match": {
+    "match_id": "youtube_9S02eWryEQQ",
+    "pro": "ReSendTFT",
+    "video_title": "I CLICKED AUGMENT DUMMIFY WITH THE ULTIMATE COMBO!",
+    "video_url": "https://www.youtube.com/watch?v=9S02eWryEQQ",
+    "final_comp": "4 Juggernaut / 3 Pentakill / 3 Beach Pop / 3 Trickshot / Tango (Lv9)",
+    "final_placement": "1位（HP 13）",
+    "match_context_note": "2ステ3連敗・HP76（6位）の劣勢から、AI標準判定と大きく食い違う『Dummify』→『Armed and Generous』の2連続コンボ選択と5段階の経済・構成転換で逆転1位をもぎ取った試合。"
+  },
+  "matches": [],
+  "quiz_count": 3,
+  "diff_counts": {
+    "大": 2,
+    "中": 1,
+    "小": 0
+  },
+  "turning_point_count": 5,
+  "quizzes": [
+    {
+      "quiz_id": "2026-12-16_youtube_9S02eWryEQQ_q01",
+      "order": 1,
+      "decision_type": "オーグメント選択",
+      "timestamp_sec": 10,
+      "timestamp_label": "00:10",
+      "timestamp_url": "https://www.youtube.com/watch?v=9S02eWryEQQ&t=10s",
+      "situation": {
+        "stage": "2-1",
+        "hp": "100（全員横並び）",
+        "gold": "序盤開始時（選択画面非表示）",
+        "level": "Lv3",
+        "streak": "開始時（連勝・連敗なし）",
+        "situation_tag": "弱盤面・序盤方針",
+        "board_summary": "盤面は 2 Arcanist / 1 Heartsteel と薄く、高打点の序盤連勝シナジーはまだ揃っていない状態。ゴールドオーグメント3択（未リロール）。",
+        "lobby_status": "ロビー全員 HP100・Lv3 のフラットな立ち上がり。",
+        "question_prompt": "薄い2-1の盤面から、プロはどのゴールドオーグメントを選んだか？"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "augment_name": "Investment Strategy",
+          "label": "Investment Strategy：利子収入で最大HPを積み上げつつ、序盤から経済基盤を固める"
+        },
+        {
+          "id": "B",
+          "augment_name": "Spirit Of Redemption",
+          "label": "Spirit Of Redemption：スピリットビザージュの範囲回復で前衛を固め、序盤HPを守る"
+        },
+        {
+          "id": "C",
+          "augment_name": "Cheat Code II",
+          "label": "Cheat Code II：各ステージ開始時の指定行動で追加報酬を得て、中盤以降の資源を伸ばす"
+        }
+      ],
+      "choice_homogeneity": {
+        "lengths": {
+          "A": 49,
+          "B": 50,
+          "C": 47
+        },
+        "min_len": 47,
+        "max_len": 50,
+        "ratio": 1.06,
+        "is_balanced": true
+      },
+      "standard_judgment": {
+        "choice_id": "B",
+        "choice_label": "Spirit Of Redemption（前衛回復で序盤HP温存）",
+        "reason": "2-1時点で盤面が 2 Arcanist / 1 Heartsteel と細いため、完成タンク装備（スピリットビザージュ）と周囲8%回復を即座に確保して2ステの被ダメージを抑えるのが一般GM帯の安定定石。"
+      },
+      "pro_choice": {
+        "choice_id": "C",
+        "choice_label": "Cheat Code II（毎ステージ報酬の経済エンジン起動）",
+        "rationale": "盤面の重なりが弱い2-1で中途半端に戦闘オーグメントを取っても2ステ全勝は狙いにくい。あえて2ステの失点を許容し、毎ステージ開始時の指定アクションで追加リソースを生み出す経済エンジンを最速起動する方が中盤以降の反転上限が高いと判断した。",
+        "evidence_from_screen": [
+          "00:10（2-1選択画面）: Investment Strategy / Spirit Of Redemption / Cheat Code II の3択を確認",
+          "00:30・04:00（取得後表示＋ツールチップ）: 左柱1番目にゴールド『Cheat Code II』アイコンおよびツールチップ表記を確認",
+          "23:40（左柱3枠一覧）: 1枠目が Cheat Code II であることを再照合済み"
+        ]
+      },
+      "correct_choice_id": "C",
+      "diff_level": "中",
+      "diff_explanation": "AIは『薄い序盤盤面を即席タンク装備で補う（失点最小化）』を標準と見たが、プロは『どうせ2ステで連勝できない手札なら、戦闘力を諦めて経済エンジンの上限を取りに行く』と振り切った。",
+      "keyframe_image": {
+        "crop_mode": "augment",
+        "caption": "00:10 | Stage 2-1 オーグメント選択"
+      }
+    },
+    {
+      "quiz_id": "2026-12-16_youtube_9S02eWryEQQ_q02",
+      "order": 2,
+      "decision_type": "オーグメント選択",
+      "timestamp_sec": 550,
+      "timestamp_label": "09:10",
+      "timestamp_url": "https://www.youtube.com/watch?v=9S02eWryEQQ&t=550s",
+      "situation": {
+        "stage": "3-2",
+        "hp": "76（8人中6位・下位圏）",
+        "gold": "約40G（2-6時点で40G・3連敗進行）",
+        "level": "Lv5（5/5配置）",
+        "streak": "2ステ終盤は3連敗の劣勢進行",
+        "situation_tag": "劣勢・下位反転",
+        "board_summary": "盤面は 2 Swiftstriker / 2 Arcanist / 2 Juggernaut（Beach Pop 2/3）と寄せ集めの弱盤面。2-6でも意図的に3/4体配置で40Gを優先してきた状態。シルバーオーグメント3択。",
+        "lobby_status": "上位は Hmoon 95 / BALOTELLI 94 / Tomint 89 と高HPかつLv6先行多数。自陣は HP76 の6位（下位は64・64）。",
+        "question_prompt": "HP76・6位の劣勢かつ弱盤面の3-2、プロはどのシルバーオーグメントを選んだか？"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "augment_name": "Dummify",
+          "label": "Dummify：盤面とベンチを全消去し、高HPダミーとランダム2コス★2から盤面を作り直す"
+        },
+        {
+          "id": "B",
+          "augment_name": "Rolling For Days",
+          "label": "Rolling For Days：無料リロール10回で今の盤面の重なりを進め、HP減少を即座に止める"
+        },
+        {
+          "id": "C",
+          "augment_name": "The Tower",
+          "label": "The Tower：盤面を維持したまま巨大ダミーを追加し、確定ダメージと前衛の厚みで安定させる"
+        }
+      ],
+      "choice_homogeneity": {
+        "lengths": {
+          "A": 45,
+          "B": 50,
+          "C": 47
+        },
+        "min_len": 45,
+        "max_len": 50,
+        "ratio": 1.11,
+        "is_balanced": true
+      },
+      "standard_judgment": {
+        "choice_id": "C",
+        "choice_label": "The Tower（盤面維持＋確定ダメージ付き巨大ダミー）",
+        "reason": "HP76の6位で下位圏に沈んでいる場面では、盤面・ベンチの全消去は事故リスクが高い。手持ちを残したまま前衛と5%最大HP確定ダメージを追加できる The Tower が安全かつ標準的（初回AI分析でも実際に The Tower を想定）。"
+      },
+      "pro_choice": {
+        "choice_id": "A",
+        "choice_label": "Dummify（弱盤面を犠牲に超HPスケーリングダミーで完全リセット）",
+        "rationale": "2-6時点で意図的に3/4弱盤面・40G温存をしていたため、盤面とベンチを全消去しても失う資産が極めて小さい。ステージ毎に+1150HP伸び続ける超耐久ダミーと即戦力の2コス★2を手に入れ、40Gを残したままLv6へ即反転する絶好の条件が揃っていた。",
+        "evidence_from_screen": [
+          "09:10（3-2選択画面）: 左=Dummify / 中=Rolling For Days / 右=The Tower の最終3択を確認",
+          "09:48（3-2取得直後）: 盤面中央に巨大ダミーが出現し、左柱2番目にチェス駒＋ハート型（Dummify）アイコンを確認",
+          "23:40（左柱3枠拡大）: 2枠目が Dummify アイコンであることを確定照合済み"
+        ]
+      },
+      "correct_choice_id": "A",
+      "diff_level": "大",
+      "diff_explanation": "AIは『HP76・6位の劣勢だから盤面全消去のハイリスクを避け、無難な The Tower を取る』と判定した。一方プロは『2ステでわざと盤面を弱くして40Gを貯めた今こそ Dummify のデメリットが最小化される』と逆転の発想で踏み切り、ここから6連勝へ繋げた。",
+      "keyframe_image": {
+        "crop_mode": "augment",
+        "caption": "09:10 | Stage 3-2 オーグメント選択"
+      }
+    },
+    {
+      "quiz_id": "2026-12-16_youtube_9S02eWryEQQ_q03",
+      "order": 3,
+      "decision_type": "オーグメント選択",
+      "timestamp_sec": 1032,
+      "timestamp_label": "17:12",
+      "timestamp_url": "https://www.youtube.com/watch?v=9S02eWryEQQ&t=1032s",
+      "situation": {
+        "stage": "4-2",
+        "hp": "76（1位だが上位6人が60〜76の団子接戦）",
+        "gold": "82G（選択直後フレームで確認）",
+        "level": "Lv7",
+        "streak": "6連勝中（3-2反転から無敗継続）",
+        "situation_tag": "接戦卓・高シナジー転換",
+        "board_summary": "5 Beach Pop / 3 Juggernaut / 2 Frontman / 1 Heartsteel に加え、3-2で取得した巨大 Dummify ダミーが前衛を支える状態。右枠をリロールして出た最終のゴールド3択。",
+        "lobby_status": "自陣HP76だが 74 / 68 / 68 / 64 / 60 と上位6人が超接戦。さらにHmoon・Higaなど他家2名は既にLv8先行済み。",
+        "question_prompt": "82G保有・他家がLv8先行し始めた4-2最終3択、プロは何を選んだか？"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "augment_name": "Max Build",
+          "label": "Max Build：無料リロール10回とLv9報酬を確保し、終盤の高コスト構成へ滑らかに移行する"
+        },
+        {
+          "id": "B",
+          "augment_name": "Aim High",
+          "label": "Aim High：アンロック5コスの推奨アイテム獲得を狙い、終盤キャリーの装備上限を引き上げる"
+        },
+        {
+          "id": "C",
+          "augment_name": "Armed and Generous",
+          "label": "Armed and Generous：ガンブレと2体同時回復を獲得し、巨大ダミー軸の耐久戦闘力を伸ばす"
+        }
+      ],
+      "choice_homogeneity": {
+        "lengths": {
+          "A": 48,
+          "B": 47,
+          "C": 51
+        },
+        "min_len": 47,
+        "max_len": 51,
+        "ratio": 1.09,
+        "is_balanced": true
+      },
+      "standard_judgment": {
+        "choice_id": "A",
+        "choice_label": "Max Build（無料リロール10回＋Lv9上限確保）",
+        "reason": "82GとHP76の主導権を握っている4-2では、無料リロール10回でLv8の4コス重ねを安定させつつLv9のデュプリケーターまで見据える Max Build が、終盤キャップを狙う標準的な王道判断。"
+      },
+      "pro_choice": {
+        "choice_id": "C",
+        "choice_label": "Armed and Generous（Wガンブレ回復×巨大ダミーの不沈コンボ完成）",
+        "rationale": "既に82Gを持っているため、ボトルネックは資金やリロール回数ではなく『4ステ後半〜5ステの戦闘力』。ステージ経過で膨れ上がる巨大 Dummify ダミーに対し、ガンブレの2体同時回復（75%効率追加）を乗せることで、前衛が一切落ちない耐久シナジーを完成させた。",
+        "evidence_from_screen": [
+          "17:00→17:12（4-2選択画面）: 右枠リロール後に Max Build / Aim High / Armed and Generous の最終3択を確認",
+          "17:24（4-2取得直後）: 左柱3番目にゴールドのガンブレ＋アイコン（Armed and Generous）が出現し、82Gを維持",
+          "23:40（左柱3枠拡大）: 3枠目が Armed and Generous、盤面キャリーにもガンブレ装着を確定照合済み"
+        ]
+      },
+      "correct_choice_id": "C",
+      "diff_level": "大",
+      "diff_explanation": "AIは『82Gの経済優位を Max Build でさらに伸ばしLv8/9移行を盤石にする』と見たが、プロは『資金過多の局面では追加リロールより戦闘力乗算が勝る』と判断。既取得の Dummify 巨大ダミーと Wガンブレ回復の掛け算に一点賭けした。",
+      "keyframe_image": {
+        "crop_mode": "augment",
+        "caption": "17:12 | Stage 4-2 オーグメント選択"
+      }
+    }
+  ],
+  "turning_points": [
+    {
+      "tp_id": "2026-12-16_youtube_9S02eWryEQQ_tp01",
+      "order": 1,
+      "stage": "2-6",
+      "timestamp_sec": 380,
+      "timestamp_label": "06:20",
+      "timestamp_url": "https://www.youtube.com/watch?v=9S02eWryEQQ&t=380s",
+      "category": "経済方針転換",
+      "title": "意図的な3/4弱盤面・3連敗で40G経済基盤を完成",
+      "state_snapshot": "Lv4 (6/8) ｜ HP 83（6位）｜ 40G ｜ 3連敗",
+      "trigger_before": "2-1で Cheat Code II を取ったもののショップの重なりが薄く、中途半端に盤面を埋めても連勝に届かない弱い2ステ展開。",
+      "change_after": "あえて4枠中3体しか出さない省エネ配置で3連敗＋40G利子を最優先。この『盤面資産を持たない振り切り』が、直後の3-2で Dummify をほぼノーコストで踏む決定的な布石になった。",
+      "keyframe_image": {
+        "crop_mode": "board",
+        "caption": "06:20 | Stage 2-6 (経済方針転換)"
+      }
+    },
+    {
+      "tp_id": "2026-12-16_youtube_9S02eWryEQQ_tp02",
+      "order": 2,
+      "stage": "3-2",
+      "timestamp_sec": 588,
+      "timestamp_label": "09:48",
+      "timestamp_url": "https://www.youtube.com/watch?v=9S02eWryEQQ&t=588s",
+      "category": "盤面再構築",
+      "title": "Dummify全消去直後にLv6・40G残しでBeach Pop軸へ即反転",
+      "state_snapshot": "Lv6 (2/34) ｜ HP 76（6位）｜ 40G ｜ 1連勝",
+      "trigger_before": "3-2時点でHP76の6位（下位圏）に沈み、さらに Dummify 取得で盤面とベンチの全ユニットが消滅したゼロスタート状態。",
+      "change_after": "40Gの利子ラインを割らずにLv6へ上げ、巨大ダミーを前衛中央に据えた 3 Beach Pop / 2 Heartsteel / 2 Encore / 2 Frontman の即席テンポ盤面を再構築。ここから6連勝のV字回復へ突入した。",
+      "keyframe_image": {
+        "crop_mode": "board",
+        "caption": "09:48 | Stage 3-2 (盤面再構築)"
+      }
+    },
+    {
+      "tp_id": "2026-12-16_youtube_9S02eWryEQQ_tp03",
+      "order": 3,
+      "stage": "4-2",
+      "timestamp_sec": 1044,
+      "timestamp_label": "17:24",
+      "timestamp_url": "https://www.youtube.com/watch?v=9S02eWryEQQ&t=1044s",
+      "category": "構成確定",
+      "title": "82G・6連勝でArmed and Generous装着＆Lv8ピボット資金を温存",
+      "state_snapshot": "Lv7 (8/58) ｜ HP 76（1位）｜ 82G ｜ 6連勝",
+      "trigger_before": "3-2からの6連勝でHP76暫定1位まで戻したが、上位6人がHP60〜76の大混戦で、Hmoon・Higaら他家はすでにLv8へ先行開始。",
+      "change_after": "4-2で Armed and Generous（Wガンブレ回復）を重ねつつも、このターンで無理に82Gを崩さずLv7・5 Beach Pop / 3 Juggernautで1拍温存。次ステージでの大型Lv8刷新に向けた満額資金を確保した。",
+      "keyframe_image": {
+        "crop_mode": "board",
+        "caption": "17:24 | Stage 4-2 (構成確定)"
+      }
+    },
+    {
+      "tp_id": "2026-12-16_youtube_9S02eWryEQQ_tp04",
+      "order": 4,
+      "stage": "4-5",
+      "timestamp_sec": 1260,
+      "timestamp_label": "21:00",
+      "timestamp_url": "https://www.youtube.com/watch?v=9S02eWryEQQ&t=1260s",
+      "category": "構成ピボット",
+      "title": "HP49・2連敗の失速を見てLv8オールイン（残8G）＆4 Juggernaut軸へ刷新",
+      "state_snapshot": "Lv8 (2/66) ｜ HP 49（3位）｜ 8G ｜ 2連敗",
+      "trigger_before": "4ステ中盤に他家のLv8完成盤面に押し切られ2連敗・HP49（3位）へ急落。5 Beach Pop進行のままでは火力・耐久ともに頭打ちが明確化。",
+      "change_after": "温存していた82Gを一気に投入してLv8オールイン（残8G）。4 Juggernaut / 3 Rock / 3 Beach Pop / 3 Pentakill / 2 Renegade / 2 Trickshotへ盤面を刷新し、Wガンブレ回復＋Wスピリットビザージュ前衛＋巨大ダミーの耐久構成へ転換した。",
+      "keyframe_image": {
+        "crop_mode": "board",
+        "caption": "21:00 | Stage 4-5 (構成ピボット)"
+      }
+    },
+    {
+      "tp_id": "2026-12-16_youtube_9S02eWryEQQ_tp05",
+      "order": 5,
+      "stage": "5-6",
+      "timestamp_sec": 1720,
+      "timestamp_label": "28:40",
+      "timestamp_url": "https://www.youtube.com/watch?v=9S02eWryEQQ&t=1720s",
+      "category": "終盤キャップ",
+      "title": "HP24の超僅差でLv8全ツッパを堪えて41G再蓄積→Lv9到達＆Tango追加で1位決着",
+      "state_snapshot": "Lv8 (16/66) ｜ HP 24（残り5人・1位）｜ 41G ｜ 1連敗後",
+      "trigger_before": "残り5人（HP 24 / 21 / 16 / 6 / 3）の誰が落ちてもおかしくない5-6終盤戦。HP24では通常Lv8で全額リロールして守りに回りたくなる局面。",
+      "change_after": "Wガンブレ×巨大ダミーの現盤面強度を信じて41Gまで再蓄積し、Lv9到達を実現。6-3で Tango（1/1）＋ 4 Juggernaut / 3 Trickshot の最終盤面を完成させ、最終決戦（HP13 vs 8 vs 1）を制して1位をもぎ取った。",
+      "keyframe_image": {
+        "crop_mode": "board",
+        "caption": "28:40 | Stage 5-6 (終盤キャップ)"
+      }
+    }
+  ]
+}
