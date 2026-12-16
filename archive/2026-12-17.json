@@ -1,0 +1,253 @@
+{
+  "schema_version": "2.1",
+  "date": "2026-12-17",
+  "is_daily_digest": false,
+  "ui_config": {
+    "confidence_options": [
+      "自信あり",
+      "やや迷った",
+      "勘"
+    ],
+    "two_stage_reveal": true,
+    "diff_levels": [
+      "大",
+      "中",
+      "小"
+    ]
+  },
+  "match": {
+    "match_id": "youtube_wg_pJAjTeEE",
+    "pro": "Shylence",
+    "video_title": "YOU Should Always Equip The SLAYER EMBLEM on HIM!! | TFT Set 19",
+    "video_url": "https://www.youtube.com/watch?v=wg_pJAjTeEE",
+    "final_comp": "4 クラシック / 3 マネージャー / コラボ95（ソナ・ラカン・ムンド軸）",
+    "final_placement": "1位",
+    "match_context_note": "2-1と3-2でAIの一般的定石と異なるオーグメントを選択し、終盤のコラボ95へ向けて装備の質と経済を最適化した試合。"
+  },
+  "matches": [
+    {
+      "match_id": "youtube_wg_pJAjTeEE",
+      "pro": "Shylence",
+      "video_title": "YOU Should Always Equip The SLAYER EMBLEM on HIM!! | TFT Set 19",
+      "video_url": "https://www.youtube.com/watch?v=wg_pJAjTeEE",
+      "final_comp": "4 クラシック / 3 マネージャー / コラボ95（ソナ・ラカン・ムンド軸）",
+      "final_placement": "1位",
+      "match_context_note": "2-1と3-2でAIの一般的定石と異なるオーグメントを選択し、終盤のコラボ95へ向けて装備の質と経済を最適化した試合。"
+    }
+  ],
+  "quiz_count": 2,
+  "diff_counts": {
+    "大": 1,
+    "中": 1,
+    "小": 0
+  },
+  "turning_point_count": 3,
+  "quizzes": [
+    {
+      "quiz_id": "2026-12-17_daily_q01",
+      "order": 1,
+      "match_id": "youtube_wg_pJAjTeEE",
+      "pro": "Shylence",
+      "final_comp": "4 クラシック / 3 マネージャー / コラボ95（ソナ・ラカン・ムンド軸）",
+      "final_placement": "1位",
+      "decision_type": "オーグメント選択",
+      "timestamp_sec": 60,
+      "timestamp_label": "01:00",
+      "timestamp_url": "https://www.youtube.com/watch?v=wg_pJAjTeEE&t=60s",
+      "situation": {
+        "stage": "2-1",
+        "hp": "100 (8人中1位)",
+        "gold": "16G",
+        "level": "Lv3",
+        "streak": "開始時",
+        "situation_tag": "弱盤面・序盤方針",
+        "board_summary": "クラシック・ボディーガード基盤。アイテム構成はモレロノミコン素材を保持。",
+        "lobby_status": "卓全体がLv4プッシュ傾向でテンポが速い。",
+        "question_prompt": "序盤のアイテム質を将来の95構成へ最適化したい場合、どのオーグメントを選ぶべきか？"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "augment_name": "Champ Delivery",
+          "label": "2コスト駒を即座に獲得し序盤盤面を強化"
+        },
+        {
+          "id": "B",
+          "augment_name": "Pandora's Items",
+          "label": "ベンチでアイテムを変換し最終BISを確保"
+        },
+        {
+          "id": "C",
+          "augment_name": "Silver Spoon",
+          "label": "経験値を即座に獲得しレベルアップを加速"
+        }
+      ],
+      "choice_homogeneity": {
+        "lengths": {
+          "A": 19,
+          "B": 20,
+          "C": 19
+        },
+        "min_len": 19,
+        "max_len": 20,
+        "ratio": 1.05,
+        "is_balanced": true
+      },
+      "standard_judgment": {
+        "choice_id": "C",
+        "choice_label": "Silver Spoon",
+        "reason": "序盤のHP温存とFast 9への移行のために、経験値オーグメントが最も一般的で強力な選択肢とされるため。"
+      },
+      "pro_choice": {
+        "choice_id": "B",
+        "choice_label": "Pandora's Items",
+        "rationale": "95構成（ソナ・ラカン・ムンド）への移行を見据え、特定のアイテム組み合わせを完璧に揃えることを優先した。",
+        "evidence_from_screen": [
+          "選択後にPandora's Itemsのアイコンが左柱に表示されている",
+          "後続のラウンドで装備の変換が進んでいる"
+        ]
+      },
+      "correct_choice_id": "B",
+      "diff_level": "大",
+      "diff_explanation": "AIはテンポ重視の経験値加速を優先するが、プロは終盤の装備完全性を重視してPandora'sを選択した。",
+      "keyframe_image": {
+        "crop_mode": "augment",
+        "caption": "01:00 | Stage 2-1 オーグメント選択"
+      }
+    },
+    {
+      "quiz_id": "2026-12-17_daily_q02",
+      "order": 2,
+      "match_id": "youtube_wg_pJAjTeEE",
+      "pro": "Shylence",
+      "final_comp": "4 クラシック / 3 マネージャー / コラボ95（ソナ・ラカン・ムンド軸）",
+      "final_placement": "1位",
+      "decision_type": "オーグメント選択",
+      "timestamp_sec": 560,
+      "timestamp_label": "09:20",
+      "timestamp_url": "https://www.youtube.com/watch?v=wg_pJAjTeEE&t=560s",
+      "situation": {
+        "stage": "3-2",
+        "hp": "95 (8人中1位)",
+        "gold": "46G",
+        "level": "Lv4",
+        "streak": "5連勝中",
+        "situation_tag": "連勝中・構成ピボット",
+        "board_summary": "4クラシック・2ボディーガード。構成基盤が固まりつつある。",
+        "lobby_status": "全家がLv5-6へ移行中で卓テンポが上昇。",
+        "question_prompt": "連勝を維持しつつ、後半の爆発力を高めるために最適なオーグメントはどれか？"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "augment_name": "Healing Orbs",
+          "label": "撃破後の回復効果で集団戦の生存力を強化"
+        },
+        {
+          "id": "B",
+          "augment_name": "Crit Rune+",
+          "label": "ゴールドを獲得しチームのクリティカル強化"
+        },
+        {
+          "id": "C",
+          "augment_name": "Corrosion",
+          "label": "敵の防御を削り戦闘のダメージ効率を向上"
+        }
+      ],
+      "choice_homogeneity": {
+        "lengths": {
+          "A": 19,
+          "B": 20,
+          "C": 19
+        },
+        "min_len": 19,
+        "max_len": 20,
+        "ratio": 1.05,
+        "is_balanced": true
+      },
+      "standard_judgment": {
+        "choice_id": "A",
+        "choice_label": "Healing Orbs",
+        "reason": "連勝中であり、集団戦での生存力を高めてHPを削り切るHealing Orbsが最も安定した選択肢だから。"
+      },
+      "pro_choice": {
+        "choice_id": "B",
+        "choice_label": "Crit Rune+",
+        "rationale": "経済的な余裕を確保しつつ、最終的なダメージ出力の最大化を狙うため。",
+        "evidence_from_screen": [
+          "選択直後にゴールドが大幅に増加している",
+          "チーム全体の攻撃性能が強化されている"
+        ]
+      },
+      "correct_choice_id": "B",
+      "diff_level": "中",
+      "diff_explanation": "AIは盤面の安定（回復）を優先するが、プロは経済的利得と攻撃性能（クリティカル）を優先した。",
+      "keyframe_image": {
+        "crop_mode": "augment",
+        "caption": "09:20 | Stage 3-2 オーグメント選択"
+      }
+    }
+  ],
+  "turning_points": [
+    {
+      "tp_id": "2026-12-17_youtube_wg_pJAjTeEE_tp01",
+      "order": 1,
+      "match_id": "youtube_wg_pJAjTeEE",
+      "pro": "Shylence",
+      "final_comp": "4 クラシック / 3 マネージャー / コラボ95（ソナ・ラカン・ムンド軸）",
+      "stage": "2-1",
+      "timestamp_sec": 60,
+      "timestamp_label": "01:00",
+      "timestamp_url": "https://www.youtube.com/watch?v=wg_pJAjTeEE&t=60s",
+      "category": "経済方針転換",
+      "title": "Pandora's ItemsによるBIS特化経済",
+      "state_snapshot": "Lv3 / HP100 / 16G / 0連勝",
+      "trigger_before": "アイテムが不揃いで95構成への着地を見据える必要があった。",
+      "change_after": "Pandora'sを選択し、終盤の主要キャリーであるソナやラカンのアイテムを完璧にする方針へ転換。",
+      "keyframe_image": {
+        "crop_mode": "augment",
+        "caption": "01:00 | Stage 2-1 (経済方針転換)"
+      }
+    },
+    {
+      "tp_id": "2026-12-17_youtube_wg_pJAjTeEE_tp02",
+      "order": 2,
+      "match_id": "youtube_wg_pJAjTeEE",
+      "pro": "Shylence",
+      "final_comp": "4 クラシック / 3 マネージャー / コラボ95（ソナ・ラカン・ムンド軸）",
+      "stage": "2-6",
+      "timestamp_sec": 415,
+      "timestamp_label": "06:55",
+      "timestamp_url": "https://www.youtube.com/watch?v=wg_pJAjTeEE&t=415s",
+      "category": "配置・テンポ調整",
+      "title": "ボディーガード編成の強化と耐久力確保",
+      "state_snapshot": "Lv4 / HP95 / 40G / 5連勝",
+      "trigger_before": "卓テンポが速く、防壁の脆さが露呈する可能性がある状況だった。",
+      "change_after": "ボディーガード特性を確認し、前衛の魔法・物理耐性を確保して連勝を維持した。",
+      "keyframe_image": {
+        "crop_mode": "board",
+        "caption": "06:55 | Stage 2-6 (配置・テンポ調整)"
+      }
+    },
+    {
+      "tp_id": "2026-12-17_youtube_wg_pJAjTeEE_tp03",
+      "order": 3,
+      "match_id": "youtube_wg_pJAjTeEE",
+      "pro": "Shylence",
+      "final_comp": "4 クラシック / 3 マネージャー / コラボ95（ソナ・ラカン・ムンド軸）",
+      "stage": "3-2",
+      "timestamp_sec": 560,
+      "timestamp_label": "09:20",
+      "timestamp_url": "https://www.youtube.com/watch?v=wg_pJAjTeEE&t=560s",
+      "category": "経済方針転換",
+      "title": "Crit Rune+による経済と出力の最適化",
+      "state_snapshot": "Lv5 / HP95 / 46G / 5連勝",
+      "trigger_before": "構成が固まる中、さらなるゴールドとダメージ出力の向上が必要だった。",
+      "change_after": "Crit Rune+を取得し、経済を加速させつつ最終構成への移行速度を最大化した。",
+      "keyframe_image": {
+        "crop_mode": "augment",
+        "caption": "09:20 | Stage 3-2 (経済方針転換)"
+      }
+    }
+  ]
+}
