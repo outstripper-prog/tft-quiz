@@ -1,0 +1,273 @@
+{
+  "schema_version": "2.3",
+  "date": "2026-12-22",
+  "is_daily_digest": false,
+  "is_prev_patch_fallback": false,
+  "fallback_source_patch": "",
+  "ui_config": {
+    "confidence_options": [
+      "自信あり",
+      "やや迷った",
+      "勘"
+    ],
+    "two_stage_reveal": true,
+    "diff_levels": [
+      "大",
+      "中",
+      "小"
+    ]
+  },
+  "match": {
+    "match_id": "youtube:Xd2b-Pvf-MI",
+    "pro": "Kiyoon",
+    "player_rank": "公式大会実績プロ（TFT 世界大会 / NA Regional Finals 出場プロ）",
+    "player_rank_short": "公式大会実績プロ",
+    "eligibility_basis": "tournament_pro",
+    "verification_source": "https://liquipedia.net/tft/Kiyoon",
+    "verified_at": "2026-12-22",
+    "video_title": "This is how I capped Ahri Alune in Set 19",
+    "video_url": "https://www.youtube.com/watch?v=Xd2b-Pvf-MI",
+    "final_comp": "3 Heartsteel 3 Manager 3 Choreographer (ソナ & エズリアル & アーリ キャリー)",
+    "final_placement": "1位",
+    "match_context_note": "序盤の即時経済オーグメントによるテンポと利子ブーストを最大限に活かし、中盤の安定したつなぎを経て、最終的に高コストコラボ95（ソナ・エズリアル・アーリ）へ着地して1位を完封した模範的試合。",
+    "source_patch": "19.2b",
+    "is_prev_patch_fallback": false
+  },
+  "matches": [
+    {
+      "match_id": "youtube:Xd2b-Pvf-MI",
+      "pro": "Kiyoon",
+      "player_rank": "公式大会実績プロ（TFT 世界大会 / NA Regional Finals 出場プロ）",
+      "player_rank_short": "公式大会実績プロ",
+      "eligibility_basis": "tournament_pro",
+      "verification_source": "https://liquipedia.net/tft/Kiyoon",
+      "verified_at": "2026-12-22",
+      "video_title": "This is how I capped Ahri Alune in Set 19",
+      "video_url": "https://www.youtube.com/watch?v=Xd2b-Pvf-MI",
+      "final_comp": "3 Heartsteel 3 Manager 3 Choreographer (ソナ & エズリアル & アーリ キャリー)",
+      "final_placement": "1位",
+      "match_context_note": "序盤の即時経済オーグメントによるテンポと利子ブーストを最大限に活かし、中盤の安定したつなぎを経て、最終的に高コストコラボ95（ソナ・エズリアル・アーリ）へ着地して1位を完封した模範的試合。",
+      "source_patch": "19.2b",
+      "is_prev_patch_fallback": false
+    }
+  ],
+  "quiz_count": 2,
+  "diff_counts": {
+    "大": 0,
+    "中": 2,
+    "小": 0
+  },
+  "turning_point_count": 2,
+  "quizzes": [
+    {
+      "quiz_id": "2026-12-22_daily_q01",
+      "order": 1,
+      "match_id": "youtube:Xd2b-Pvf-MI",
+      "pro": "Kiyoon",
+      "player_rank": "公式大会実績プロ（TFT 世界大会 / NA Regional Finals 出場プロ）",
+      "player_rank_short": "公式大会実績プロ",
+      "verification_source": "https://liquipedia.net/tft/Kiyoon",
+      "final_comp": "3 Heartsteel 3 Manager 3 Choreographer (ソナ & エズリアル & アーリ キャリー)",
+      "final_placement": "1位",
+      "decision_type": "オーグメント選択",
+      "timestamp_sec": 12,
+      "timestamp_label": "00:12",
+      "timestamp_url": "https://www.youtube.com/watch?v=Xd2b-Pvf-MI&t=12s",
+      "situation": {
+        "stage": "2-1",
+        "hp": "100 (8人中1位)",
+        "gold": "3G",
+        "level": "Lv3",
+        "streak": "開始時",
+        "situation_tag": "弱盤面・序盤方針",
+        "board_summary": "Lv3時点で前衛・後衛の星重ねが未完成であり、ベンチにも即戦力の2コストやペアが乏しい状態。序盤の経済基盤と将来のコスト95への移行を見据えた方針選択が求められる。",
+        "lobby_status": "全員HP100の序盤戦、卓のテンポは標準的",
+        "question_prompt": "このステージ2-1の初期オーグメント選択で、プロが選択したのはどれか？"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "augment_name": "Infinity Protection",
+          "label": "5Gを獲得し、ステージ3-7でインフィニティ・フォースを獲得する"
+        },
+        {
+          "id": "B",
+          "augment_name": "Cluttered Mind",
+          "label": "1コストチャンピオン4体を獲得し、毎ラウンドベンチが埋まっていれば追加経験値を得る"
+        },
+        {
+          "id": "C",
+          "augment_name": "Solo Leveling",
+          "label": "数戦闘の間チームサイズが1になる代わりに大幅なステータス強化を得て後から素材を獲得する"
+        }
+      ],
+      "choice_homogeneity": {
+        "lengths": {
+          "A": 32,
+          "B": 41,
+          "C": 43
+        },
+        "min_len": 32,
+        "max_len": 43,
+        "ratio": 1.34,
+        "is_balanced": true
+      },
+      "standard_judgment": {
+        "choice_id": "B",
+        "choice_label": "Cluttered Mind（ベンチ埋め経験値加速）",
+        "reason": "一般的には序盤の経験値ブーストをかけて早い段階でレベルを上げ、高コストへのアクセスを早める標準定石と見なされやすい。"
+      },
+      "pro_choice": {
+        "choice_id": "A",
+        "choice_label": "Infinity Protection（即時ゴールドと将来のインフィニティ・フォース獲得）",
+        "rationale": "序盤の利子計算を有利に進めるための即時5Gを獲得し、中盤以降のステージ3-7で強力なインフィニティ・フォースを確実に組み込むことで安定した終盤の強さを確保するため。",
+        "evidence_from_screen": [
+          "選択直後のフレームで5ゴールドが即座に加算されている点",
+          "ベンチを圧迫せずに経済力だけで盤面を構築している点",
+          "中盤以降の高コスト運用を見据えたリソース管理が徹底されている点"
+        ]
+      },
+      "correct_choice_id": "A",
+      "diff_level": "中",
+      "diff_explanation": "AI標準判定は経験値特化によるレベル先行を推奨するが、プロは即時ゴールドによる利子とステージ3-7の強力なアイテム報酬を重視して選択を分けた。",
+      "source_patch": "19.2b",
+      "is_prev_patch_fallback": false,
+      "keyframe_image": {
+        "crop_mode": "augment",
+        "caption": "00:12 | Stage 2-1 オーグメント選択画面"
+      },
+      "pre_board_image": {
+        "crop_mode": "board",
+        "timestamp_sec": 28,
+        "timestamp_label": "00:28",
+        "caption": "00:28 | Stage 2-1 直前盤面（配置・ベンチ・装備・経済・HP）"
+      }
+    },
+    {
+      "quiz_id": "2026-12-22_daily_q02",
+      "order": 2,
+      "match_id": "youtube:Xd2b-Pvf-MI",
+      "pro": "Kiyoon",
+      "player_rank": "公式大会実績プロ（TFT 世界大会 / NA Regional Finals 出場プロ）",
+      "player_rank_short": "公式大会実績プロ",
+      "verification_source": "https://liquipedia.net/tft/Kiyoon",
+      "final_comp": "3 Heartsteel 3 Manager 3 Choreographer (ソナ & エズリアル & アーリ キャリー)",
+      "final_placement": "1位",
+      "decision_type": "オーグメント選択",
+      "timestamp_sec": 528,
+      "timestamp_label": "08:48",
+      "timestamp_url": "https://www.youtube.com/watch?v=Xd2b-Pvf-MI&t=528s",
+      "situation": {
+        "stage": "3-2",
+        "hp": "100 (8人中1位)",
+        "gold": "35G",
+        "level": "Lv6 (4/36)",
+        "streak": "連勝中",
+        "situation_tag": "接戦卓・高シナジー転換",
+        "board_summary": "K/DAやプロディジーなどの特性が発動しており、前衛と後衛のバランスが整いつつある。所持金とレベルの状況からさらなる連勝を維持するための戦闘力強化が必要な局面。",
+        "lobby_status": "上位陣のHPが高く、連勝を継続して卓の主導権を握りたい状況",
+        "question_prompt": "ステージ3-2のオーグメント選択で、連勝を維持しつつ中盤を支えるためにプロが選んだものはどれか？"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "augment_name": "Find Your Center",
+          "label": "前衛中央から戦闘を開始するチャンピオンにダメージ増幅と最大HPのバフを付与する"
+        },
+        {
+          "id": "B",
+          "augment_name": "Band of Thieves",
+          "label": "盗賊のグローブを1つ獲得し、装備の自由度とアイテム効率を高める"
+        },
+        {
+          "id": "C",
+          "augment_name": "Fighter Flight",
+          "label": "ファイターとアサシンの移動速度と攻撃速度を強化し、低HP時に効果を倍増させる"
+        }
+      ],
+      "choice_homogeneity": {
+        "lengths": {
+          "A": 39,
+          "B": 31,
+          "C": 38
+        },
+        "min_len": 31,
+        "max_len": 39,
+        "ratio": 1.26,
+        "is_balanced": true
+      },
+      "standard_judgment": {
+        "choice_id": "B",
+        "choice_label": "Band of Thieves（盗賊のグローブ獲得）",
+        "reason": "汎用的なアイテム生成と装備スロットの効率化を図り、任意のチャンピオンに持たせて安定性を高める選択が一般的と見なされやすい。"
+      },
+      "pro_choice": {
+        "choice_id": "A",
+        "choice_label": "Find Your Center（前衛中央配置のバフ強化）",
+        "rationale": "前衛の主要タンクを中央に配置することで、耐久力とダメージ増幅を同時に得て、連勝を維持するための盤面出力を最大限に高めるため。",
+        "evidence_from_screen": [
+          "選択直後の盤面で前衛タンクが中央に位置取りを調整されている点",
+          "付与されたバフにより前衛の耐久時間が延びている点",
+          "後衛のキャリー陣が安全に火力を出せる環境が構築されている点"
+        ]
+      },
+      "correct_choice_id": "A",
+      "diff_level": "中",
+      "diff_explanation": "AI標準判定はアイテムの柔軟性を評価するが、プロは特定の配置シナジーを最大限に活かして戦闘出力を高める選択肢を優先した。",
+      "source_patch": "19.2b",
+      "is_prev_patch_fallback": false,
+      "keyframe_image": {
+        "crop_mode": "augment",
+        "caption": "08:48 | Stage 3-2 オーグメント選択画面"
+      },
+      "pre_board_image": {
+        "crop_mode": "board",
+        "timestamp_sec": 544,
+        "timestamp_label": "09:04",
+        "caption": "09:04 | Stage 3-2 直前盤面（配置・ベンチ・装備・経済・HP）"
+      }
+    }
+  ],
+  "turning_points": [
+    {
+      "tp_id": "2026-12-22_youtube:Xd2b-Pvf-MI_tp01",
+      "order": 1,
+      "match_id": "youtube:Xd2b-Pvf-MI",
+      "pro": "Kiyoon",
+      "final_comp": "3 Heartsteel 3 Manager 3 Choreographer (ソナ & エズリアル & アーリ キャリー)",
+      "stage": "2-1",
+      "timestamp_sec": 44,
+      "timestamp_label": "00:44",
+      "timestamp_url": "https://www.youtube.com/watch?v=Xd2b-Pvf-MI&t=44s",
+      "category": "経済方針転換",
+      "title": "初動の経済構築とアイテム確保",
+      "state_snapshot": "Lv3 / HP100(1位) / 3G / 0連勝",
+      "trigger_before": "初期オーグメントによる即時ゴールド獲得を活かし、序盤から利子を意識した立ち回りに移行する必要があった。",
+      "change_after": "余剰なコストを抱え込まず、確実に利子ラインを意識しながら最小限の駒で盤面を維持する形を作った。",
+      "keyframe_image": {
+        "crop_mode": "board",
+        "caption": "00:44 | Stage 2-1 (経済方針転換)"
+      }
+    },
+    {
+      "tp_id": "2026-12-22_youtube:Xd2b-Pvf-MI_tp02",
+      "order": 2,
+      "match_id": "youtube:Xd2b-Pvf-MI",
+      "pro": "Kiyoon",
+      "final_comp": "3 Heartsteel 3 Manager 3 Choreographer (ソナ & エズリアル & アーリ キャリー)",
+      "stage": "3-2",
+      "timestamp_sec": 560,
+      "timestamp_label": "09:20",
+      "timestamp_url": "https://www.youtube.com/watch?v=Xd2b-Pvf-MI&t=560s",
+      "category": "配置・テンポ調整",
+      "title": "前衛中央強化による連勝継続",
+      "state_snapshot": "Lv6 / HP100(1位) / 35G / 連勝中",
+      "trigger_before": "ステージ3の中盤に差し掛かり、他家の盤面強化に合わせた前衛の耐久力底上げが急務となった。",
+      "change_after": "特定の配置バフを適用することで前衛の耐久力が大幅に向上し、連勝ストリークを完全に守り抜くことに成功した。",
+      "keyframe_image": {
+        "crop_mode": "board",
+        "caption": "09:20 | Stage 3-2 (配置・テンポ調整)"
+      }
+    }
+  ]
+}
