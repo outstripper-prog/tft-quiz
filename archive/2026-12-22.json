@@ -150,15 +150,16 @@
       },
       "source_patch": "19.2b",
       "is_prev_patch_fallback": false,
+      "pre_board_note": "",
       "keyframe_image": {
         "crop_mode": "augment",
         "caption": "00:27 | Stage 2-1 オーグメント選択画面"
       },
       "pre_board_image": {
         "crop_mode": "board",
-        "timestamp_sec": 4,
-        "timestamp_label": "00:04",
-        "caption": "00:04 | Stage 2-1 直前盤面（配置・ベンチ・装備・経済・HP）"
+        "timestamp_sec": 20,
+        "timestamp_label": "00:20",
+        "caption": "00:20 | Stage 2-1 直前盤面（配置・ベンチ・装備・経済・HP）"
       }
     },
     {
