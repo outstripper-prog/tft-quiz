@@ -1,0 +1,309 @@
+{
+  "schema_version": "2.3",
+  "date": "2026-12-23",
+  "is_daily_digest": false,
+  "is_prev_patch_fallback": false,
+  "fallback_source_patch": "",
+  "ui_config": {
+    "confidence_options": [
+      "自信あり",
+      "やや迷った",
+      "勘"
+    ],
+    "two_stage_reveal": true,
+    "diff_levels": [
+      "大",
+      "中",
+      "小"
+    ]
+  },
+  "match": {
+    "match_id": "youtube:JRwUDnHk3pY",
+    "pro": "Robinsongz",
+    "player_rank": "公式大会実績プロ（TFT 世界大会 / NA Regional Finals 出場プロ）",
+    "player_rank_short": "公式大会実績プロ",
+    "eligibility_basis": "tournament_pro",
+    "verification_source": "https://liquipedia.net/tft/Robinsongz",
+    "verified_at": "2026-12-23",
+    "video_title": "I Destroyed the KDA Cup with This Setup (Classical Masterclass)",
+    "video_url": "https://www.youtube.com/watch?v=JRwUDnHk3pY",
+    "final_comp": "4 Classical 3 Jazz ソナ＆ブラッドミア",
+    "final_placement": "1位",
+    "match_context_note": "2-1で Bonus Gifts を取得してリソースを広げ、3-2で All That Shimmers+ を選択して圧倒的なゴールドと金床アーティファクトで経済を爆発させ、最終的に4 Classical 3 Jazzの高コストフレックスを完成させて1位を獲得したマスタークラスの経済・マクロ運用試合。",
+    "source_patch": "19.2b",
+    "is_prev_patch_fallback": false
+  },
+  "matches": [
+    {
+      "match_id": "youtube:JRwUDnHk3pY",
+      "pro": "Robinsongz",
+      "player_rank": "公式大会実績プロ（TFT 世界大会 / NA Regional Finals 出場プロ）",
+      "player_rank_short": "公式大会実績プロ",
+      "eligibility_basis": "tournament_pro",
+      "verification_source": "https://liquipedia.net/tft/Robinsongz",
+      "verified_at": "2026-12-23",
+      "video_title": "I Destroyed the KDA Cup with This Setup (Classical Masterclass)",
+      "video_url": "https://www.youtube.com/watch?v=JRwUDnHk3pY",
+      "final_comp": "4 Classical 3 Jazz ソナ＆ブラッドミア",
+      "final_placement": "1位",
+      "match_context_note": "2-1で Bonus Gifts を取得してリソースを広げ、3-2で All That Shimmers+ を選択して圧倒的なゴールドと金床アーティファクトで経済を爆発させ、最終的に4 Classical 3 Jazzの高コストフレックスを完成させて1位を獲得したマスタークラスの経済・マクロ運用試合。",
+      "source_patch": "19.2b",
+      "is_prev_patch_fallback": false
+    }
+  ],
+  "quiz_count": 2,
+  "diff_counts": {
+    "大": 1,
+    "中": 1,
+    "小": 0
+  },
+  "turning_point_count": 2,
+  "quizzes": [
+    {
+      "quiz_id": "2026-12-23_daily_q01",
+      "order": 1,
+      "match_id": "youtube:JRwUDnHk3pY",
+      "pro": "Robinsongz",
+      "player_rank": "公式大会実績プロ（TFT 世界大会 / NA Regional Finals 出場プロ）",
+      "player_rank_short": "公式大会実績プロ",
+      "verification_source": "https://liquipedia.net/tft/Robinsongz",
+      "final_comp": "4 Classical 3 Jazz ソナ＆ブラッドミア",
+      "final_placement": "1位",
+      "decision_type": "オーグメント選択",
+      "timestamp_sec": 449,
+      "timestamp_label": "07:29",
+      "timestamp_url": "https://www.youtube.com/watch?v=JRwUDnHk3pY&t=449s",
+      "pre_board_note": "",
+      "situation": {
+        "stage": "3-2",
+        "hp": "89 (8人中4位)",
+        "gold": "52G",
+        "level": "Lv5 (6/20)",
+        "streak": "1連敗中",
+        "situation_tag": "劣勢・下位反転",
+        "board_summary": "Lv5でハートスチールやクラシックを絡めた基盤。ベンチには高コストへの移行を見据えた準備を進めている状態。",
+        "lobby_status": "1位100HPから下位50G付近まで混戦模様の卓テンポ",
+        "question_prompt": "中盤の経済を完全に掌握し、強力なアーティファクトで盤面を圧倒するために、どのオーグメントを選択すべきでしょうか？"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "augment_name": "Booster Pack+",
+          "label": "ランダムなチャンピオン18ゴールド分を獲得し、4コストが少なくとも1体確定する"
+        },
+        {
+          "id": "B",
+          "augment_name": "All That Shimmers+",
+          "label": "ゴールド生成アーティファクトを選択し、磁気リムーバーと4ゴールドを獲得する"
+        },
+        {
+          "id": "C",
+          "augment_name": "Replication",
+          "label": "3つのコンポーネントから1つ選び、次の2ラウンドの間そのコピーを獲得する"
+        }
+      ],
+      "choice_homogeneity": {
+        "lengths": {
+          "A": 39,
+          "B": 37,
+          "C": 36
+        },
+        "min_len": 36,
+        "max_len": 39,
+        "ratio": 1.08,
+        "is_balanced": true
+      },
+      "standard_judgment": {
+        "choice_id": "A",
+        "choice_label": "Booster Pack+による即座の駒とゴールド確保",
+        "reason": "AI定石では即座のボード強化と4コスト確定入手のバリューを高く評価し、Booster Pack+を推奨しやすい。"
+      },
+      "pro_choice": {
+        "choice_id": "B",
+        "choice_label": "All That Shimmers+による経済とアーティファクトの爆発",
+        "rationale": "プロはゴールド生成アーティファクト金床による莫大な経済・アイテムアドバンテージを重視し、All That Shimmers+を選択した。",
+        "evidence_from_screen": [
+          "左柱トレイ2枠目にAll That Shimmers+の金床アイコンが追加されているのを確認",
+          "ゴールド生成アーティファクト金床アーマリー画面が出現していることを確認"
+        ]
+      },
+      "correct_choice_id": "B",
+      "diff_level": "大",
+      "diff_explanation": "AIが即時的な駒の価値（Booster Pack+）を重視する場面で、プロは長期的な経済拡張とアーティファクトの強力なシナジー（All That Shimmers+）を選択した。",
+      "fact_gate_evidence": {
+        "fact_gate_verified": true,
+        "confirmed_augment": "All That Shimmers+",
+        "final_candidates": [
+          "Booster Pack+",
+          "All That Shimmers+",
+          "Replication"
+        ],
+        "selection_frame_sec": 449,
+        "post_pick_frame_sec": 454,
+        "post_pick_evidence": "左柱トレイ2枠目にAll That Shimmers+の金床アイコンが追加され、盤面にゴールド生成アーティファクト金床アーマリー画面（Gold Collector / Gambler's Blade / Mogul's Mail）が出現",
+        "reroll_detected": true,
+        "post_pick_tray_frames": [
+          "late_comp_tray_1020s.jpg",
+          "aug_2_1_verified_post_tray_0048s.jpg",
+          "aug_2_1_verified_post_tray_0454s.jpg"
+        ]
+      },
+      "source_patch": "19.2b",
+      "is_prev_patch_fallback": false,
+      "keyframe_image": {
+        "crop_mode": "augment",
+        "caption": "07:29 | Stage 3-2 オーグメント選択画面"
+      },
+      "pre_board_image": {
+        "crop_mode": "board",
+        "timestamp_sec": 423,
+        "timestamp_label": "07:03",
+        "caption": "07:03 | Stage 3-2 直前盤面（配置・ベンチ・装備・経済・HP）"
+      }
+    },
+    {
+      "quiz_id": "2026-12-23_daily_q02",
+      "order": 2,
+      "match_id": "youtube:JRwUDnHk3pY",
+      "pro": "Robinsongz",
+      "player_rank": "公式大会実績プロ（TFT 世界大会 / NA Regional Finals 出場プロ）",
+      "player_rank_short": "公式大会実績プロ",
+      "verification_source": "https://liquipedia.net/tft/Robinsongz",
+      "final_comp": "4 Classical 3 Jazz ソナ＆ブラッドミア",
+      "final_placement": "1位",
+      "decision_type": "オーグメント選択",
+      "timestamp_sec": 43,
+      "timestamp_label": "00:43",
+      "timestamp_url": "https://www.youtube.com/watch?v=JRwUDnHk3pY&t=43s",
+      "pre_board_note": "",
+      "situation": {
+        "stage": "2-1",
+        "hp": "100 (8人中1位)",
+        "gold": "1G",
+        "level": "Lv3 (0/6)",
+        "streak": "開始時",
+        "situation_tag": "弱盤面・序盤方針",
+        "board_summary": "Lv3で前衛エリス・セット、後衛ルシアン・リリアを配置。ベンチには特にシナジー固定のない初期状態。",
+        "lobby_status": "全員HP100のオープニングステージ",
+        "question_prompt": "序盤のオーブ報酬とリソースを最大化し、高コストフレックスへの接続を安定させるために、どのオーグメントを選択すべきでしょうか？"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "augment_name": "Bonus Gifts",
+          "label": "ルートオーブ獲得時に一定確率でグレーオーブが追加され、さらにグレーオーブを1つ獲得する"
+        },
+        {
+          "id": "B",
+          "augment_name": "Legion Of Threes",
+          "label": "ランダムなエンブレムを獲得し、3コストチャンピオンとエンブレム保持者が強化される"
+        },
+        {
+          "id": "C",
+          "augment_name": "Armor Stand",
+          "label": "盗賊のグローブを持ったトレーニングダミーを獲得し、常にタンクアイテムをロールする"
+        }
+      ],
+      "choice_homogeneity": {
+        "lengths": {
+          "A": 43,
+          "B": 40,
+          "C": 40
+        },
+        "min_len": 40,
+        "max_len": 43,
+        "ratio": 1.07,
+        "is_balanced": true
+      },
+      "standard_judgment": {
+        "choice_id": "C",
+        "choice_label": "Armor Standによる前衛の安定化",
+        "reason": "一般GM定石では、序盤のHP維持と前衛の壁を即座に確保できるArmor Standが安定志向として選ばれやすい。"
+      },
+      "pro_choice": {
+        "choice_id": "A",
+        "choice_label": "Bonus Giftsによるリソース拡張",
+        "rationale": "プロは安定したタンク追加よりも、ゲーム全体を通じたオーブ報酬の増加とリソースの広がりを評価してBonus Giftsを選択した。",
+        "evidence_from_screen": [
+          "3-2開始後の左柱トレイ1枠目にBonus Gifts特有の?マークと星のアイコンを確認",
+          "終盤のトレイ表示においても同オーグメントが維持されていることを確認"
+        ]
+      },
+      "correct_choice_id": "A",
+      "diff_level": "中",
+      "diff_explanation": "AI標準定石の「目先のHP・前衛補強（Armor Stand）」に対し、プロは「中長期の圧倒的なリソース拡張（Bonus Gifts）」を優先し、経済の雪だるま式有利を構築した。",
+      "fact_gate_evidence": {
+        "fact_gate_verified": true,
+        "confirmed_augment": "Bonus Gifts",
+        "final_candidates": [
+          "Bonus Gifts",
+          "Legion Of Threes",
+          "Armor Stand"
+        ],
+        "selection_frame_sec": 43,
+        "post_pick_frame_sec": 454,
+        "post_pick_evidence": "2-1直後は敵陣移動のためトレイ未表示だったが、3-2開始後（sec=454）の左柱トレイおよび終盤トレイ1枠目にBonus Gifts特有の『?』マークと星のアイコンを確認",
+        "reroll_detected": true,
+        "post_pick_tray_frames": [
+          "late_comp_tray_1020s.jpg",
+          "aug_2_1_verified_post_tray_0048s.jpg",
+          "aug_2_1_verified_post_tray_0454s.jpg"
+        ]
+      },
+      "source_patch": "19.2b",
+      "is_prev_patch_fallback": false,
+      "keyframe_image": {
+        "crop_mode": "augment",
+        "caption": "00:43 | Stage 2-1 オーグメント選択画面"
+      },
+      "pre_board_image": {
+        "crop_mode": "board",
+        "timestamp_sec": 28,
+        "timestamp_label": "00:28",
+        "caption": "00:28 | Stage 2-1 直前盤面（配置・ベンチ・装備・経済・HP）"
+      }
+    }
+  ],
+  "turning_points": [
+    {
+      "tp_id": "2026-12-23_youtube:JRwUDnHk3pY_tp01",
+      "order": 1,
+      "match_id": "youtube:JRwUDnHk3pY",
+      "pro": "Robinsongz",
+      "final_comp": "4 Classical 3 Jazz ソナ＆ブラッドミア",
+      "stage": "2-1",
+      "timestamp_sec": 43,
+      "timestamp_label": "00:43",
+      "timestamp_url": "https://www.youtube.com/watch?v=JRwUDnHk3pY&t=43s",
+      "category": "経済方針転換",
+      "title": "Bonus Giftsによるリソース先行の決定",
+      "state_snapshot": "Lv3 / HP100(1位) / 1G / 開始時",
+      "trigger_before": "オープニングステージで安定した防衛ではなく、リソースの最大化を図る方針を決定。",
+      "change_after": "Bonus Giftsを取得し、今後のオーブ報酬増加を通じて経済とアイテムの優位性を早期に確立した。",
+      "keyframe_image": {
+        "crop_mode": "augment",
+        "caption": "00:43 | Stage 2-1 (経済方針転換)"
+      }
+    },
+    {
+      "tp_id": "2026-12-23_youtube:JRwUDnHk3pY_tp02",
+      "order": 2,
+      "match_id": "youtube:JRwUDnHk3pY",
+      "pro": "Robinsongz",
+      "final_comp": "4 Classical 3 Jazz ソナ＆ブラッドミア",
+      "stage": "3-2",
+      "timestamp_sec": 449,
+      "timestamp_label": "07:29",
+      "timestamp_url": "https://www.youtube.com/watch?v=JRwUDnHk3pY&t=449s",
+      "category": "盤面再構築",
+      "title": "All That Shimmers+による経済の爆発的成長",
+      "state_snapshot": "Lv5 / HP89(4位) / 52G / 1連敗中",
+      "trigger_before": "中盤における経済の伸び悩みとさらなるリソースの必要性が発生。",
+      "change_after": "All That Shimmers+を選択し、金床アーティファクトと追加ゴールドを獲得して一気に資金力で卓を圧倒する体制へ移行した。",
+      "keyframe_image": {
+        "crop_mode": "augment",
+        "caption": "07:29 | Stage 3-2 (盤面再構築)"
+      }
+    }
+  ]
+}
