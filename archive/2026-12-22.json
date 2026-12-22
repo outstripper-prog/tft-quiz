@@ -27,9 +27,9 @@
     "verified_at": "2026-12-22",
     "video_title": "This is how I capped Ahri Alune in Set 19",
     "video_url": "https://www.youtube.com/watch?v=Xd2b-Pvf-MI",
-    "final_comp": "3 Heartsteel 3 Manager 3 Choreographer (ソナ & エズリアル & アーリ キャリー)",
+    "final_comp": "3 Heartsteel 3 K/DA ソナ＆アーリ",
     "final_placement": "1位",
-    "match_context_note": "序盤の即時経済オーグメントによるテンポと利子ブーストを最大限に活かし、中盤の安定したつなぎを経て、最終的に高コストコラボ95（ソナ・エズリアル・アーリ）へ着地して1位を完封した模範的試合。",
+    "match_context_note": "KiyoonがArmed and Generousによる即時アイテムで序盤の連勝テンポと利子を完全両立し、Fast9から高コスト95構成へ無傷で移行して1位完封を果たした模範的試合。",
     "source_patch": "19.2b",
     "is_prev_patch_fallback": false
   },
@@ -44,17 +44,17 @@
       "verified_at": "2026-12-22",
       "video_title": "This is how I capped Ahri Alune in Set 19",
       "video_url": "https://www.youtube.com/watch?v=Xd2b-Pvf-MI",
-      "final_comp": "3 Heartsteel 3 Manager 3 Choreographer (ソナ & エズリアル & アーリ キャリー)",
+      "final_comp": "3 Heartsteel 3 K/DA ソナ＆アーリ",
       "final_placement": "1位",
-      "match_context_note": "序盤の即時経済オーグメントによるテンポと利子ブーストを最大限に活かし、中盤の安定したつなぎを経て、最終的に高コストコラボ95（ソナ・エズリアル・アーリ）へ着地して1位を完封した模範的試合。",
+      "match_context_note": "KiyoonがArmed and Generousによる即時アイテムで序盤の連勝テンポと利子を完全両立し、Fast9から高コスト95構成へ無傷で移行して1位完封を果たした模範的試合。",
       "source_patch": "19.2b",
       "is_prev_patch_fallback": false
     }
   ],
   "quiz_count": 2,
   "diff_counts": {
-    "大": 0,
-    "中": 2,
+    "大": 1,
+    "中": 1,
     "小": 0
   },
   "turning_point_count": 2,
@@ -67,80 +67,98 @@
       "player_rank": "公式大会実績プロ（TFT 世界大会 / NA Regional Finals 出場プロ）",
       "player_rank_short": "公式大会実績プロ",
       "verification_source": "https://liquipedia.net/tft/Kiyoon",
-      "final_comp": "3 Heartsteel 3 Manager 3 Choreographer (ソナ & エズリアル & アーリ キャリー)",
+      "final_comp": "3 Heartsteel 3 K/DA ソナ＆アーリ",
       "final_placement": "1位",
       "decision_type": "オーグメント選択",
-      "timestamp_sec": 12,
-      "timestamp_label": "00:12",
-      "timestamp_url": "https://www.youtube.com/watch?v=Xd2b-Pvf-MI&t=12s",
+      "timestamp_sec": 27,
+      "timestamp_label": "00:27",
+      "timestamp_url": "https://www.youtube.com/watch?v=Xd2b-Pvf-MI&t=27s",
       "situation": {
         "stage": "2-1",
         "hp": "100 (8人中1位)",
-        "gold": "3G",
+        "gold": "3G（ベンチ5体保持）",
         "level": "Lv3",
         "streak": "開始時",
         "situation_tag": "弱盤面・序盤方針",
-        "board_summary": "Lv3時点で前衛・後衛の星重ねが未完成であり、ベンチにも即戦力の2コストやペアが乏しい状態。序盤の経済基盤と将来のコスト95への移行を見据えた方針選択が求められる。",
-        "lobby_status": "全員HP100の序盤戦、卓のテンポは標準的",
-        "question_prompt": "このステージ2-1の初期オーグメント選択で、プロが選択したのはどれか？"
+        "board_summary": "K/DA 3 / ボディーガード 1 / アンコール 1 発動中。前衛にカ・サンテ、後衛にリリア等を配置した標準的な序盤構成。",
+        "lobby_status": "全員HP100の静穏な卓立ち上がり。リロール前の初期候補からリロールを実行した状態。",
+        "question_prompt": "ステージ2-1の最初のオーグメント選択。連勝テンポと経済を同時に最大化するため、どのオーグメントを選ぶべきか？"
       },
       "choices": [
         {
           "id": "A",
-          "augment_name": "Infinity Protection",
-          "label": "5Gを獲得し、ステージ3-7でインフィニティ・フォースを獲得する"
+          "augment_name": "Armed and Generous",
+          "label": "ヘクステック・ガンブレードを獲得し、味方への回復効果を追加付与する"
         },
         {
           "id": "B",
-          "augment_name": "Cluttered Mind",
-          "label": "1コストチャンピオン4体を獲得し、毎ラウンドベンチが埋まっていれば追加経験値を得る"
+          "augment_name": "Birthday Reunion",
+          "label": "ランダムな★2の2コスト駒を獲得し、レベル到達時に追加報酬を得る"
         },
         {
           "id": "C",
-          "augment_name": "Solo Leveling",
-          "label": "数戦闘の間チームサイズが1になる代わりに大幅なステータス強化を得て後から素材を獲得する"
+          "augment_name": "Double Trouble",
+          "label": "同じチャンピオンを2体並べると追加の攻撃力・魔力・耐久力を獲得する"
         }
       ],
       "choice_homogeneity": {
         "lengths": {
-          "A": 32,
-          "B": 41,
-          "C": 43
+          "A": 33,
+          "B": 32,
+          "C": 33
         },
         "min_len": 32,
-        "max_len": 43,
-        "ratio": 1.34,
+        "max_len": 33,
+        "ratio": 1.03,
         "is_balanced": true
       },
       "standard_judgment": {
         "choice_id": "B",
-        "choice_label": "Cluttered Mind（ベンチ埋め経験値加速）",
-        "reason": "一般的には序盤の経験値ブーストをかけて早い段階でレベルを上げ、高コストへのアクセスを早める標準定石と見なされやすい。"
+        "choice_label": "Birthday Reunionによる長期的なスケーリングとレベル報酬狙い",
+        "reason": "一般GM定石では、将来の高コスト移行を見据えた経験値・レベル連動の報酬オーグメントが安全策と見なされやすい。"
       },
       "pro_choice": {
         "choice_id": "A",
-        "choice_label": "Infinity Protection（即時ゴールドと将来のインフィニティ・フォース獲得）",
-        "rationale": "序盤の利子計算を有利に進めるための即時5Gを獲得し、中盤以降のステージ3-7で強力なインフィニティ・フォースを確実に組み込むことで安定した終盤の強さを確保するため。",
+        "choice_label": "Armed and Generousによる即時アイテム生成と連勝テンポの確立",
+        "rationale": "序盤に即時完成品（ガンブレード）を前衛または後衛のキャリー候補に直結させることで、圧倒的な戦闘力で連勝ストリークを走りつつ利子を前倒しで獲得するため。",
         "evidence_from_screen": [
-          "選択直後のフレームで5ゴールドが即座に加算されている点",
-          "ベンチを圧迫せずに経済力だけで盤面を構築している点",
-          "中盤以降の高コスト運用を見据えたリソース管理が徹底されている点"
+          "取得後の左柱トレイ（3倍拡大）にヘクステック・ガンブレードの図柄アイコンが追加されている",
+          "盤面のインベントリおよびユニットにガンブレードが即時付与されている",
+          "リロール後の最終3択からArmed and Generousが選択されている"
         ]
       },
       "correct_choice_id": "A",
-      "diff_level": "中",
-      "diff_explanation": "AI標準判定は経験値特化によるレベル先行を推奨するが、プロは即時ゴールドによる利子とステージ3-7の強力なアイテム報酬を重視して選択を分けた。",
+      "diff_level": "大",
+      "diff_explanation": "AI標準判定が長期スケーリングや汎用報酬を重視するのに対し、プロは即時の完成品による圧倒的な戦闘力ブーストと利子の両立を優先した。",
+      "fact_gate_evidence": {
+        "fact_gate_verified": true,
+        "confirmed_augment": "Armed and Generous",
+        "final_candidates": [
+          "Armed and Generous",
+          "Birthday Reunion",
+          "Double Trouble"
+        ],
+        "selection_frame_sec": 27,
+        "post_pick_frame_sec": 32,
+        "post_pick_evidence": "取得後の左柱トレイ（3倍拡大）にヘクステックガンブレードの図柄アイコンが追加され、盤面インベントリにもガンブレードが付与されている",
+        "reroll_detected": true,
+        "post_pick_tray_frames": [
+          "late_comp_tray_1210s.jpg",
+          "aug_2_1_verified_post_tray_0032s.jpg",
+          "aug_3_2_verified_post_tray_0534s.jpg"
+        ]
+      },
       "source_patch": "19.2b",
       "is_prev_patch_fallback": false,
       "keyframe_image": {
         "crop_mode": "augment",
-        "caption": "00:12 | Stage 2-1 オーグメント選択画面"
+        "caption": "00:27 | Stage 2-1 オーグメント選択画面"
       },
       "pre_board_image": {
         "crop_mode": "board",
-        "timestamp_sec": 28,
-        "timestamp_label": "00:28",
-        "caption": "00:28 | Stage 2-1 直前盤面（配置・ベンチ・装備・経済・HP）"
+        "timestamp_sec": 4,
+        "timestamp_label": "00:04",
+        "caption": "00:04 | Stage 2-1 直前盤面（配置・ベンチ・装備・経済・HP）"
       }
     },
     {
@@ -151,80 +169,97 @@
       "player_rank": "公式大会実績プロ（TFT 世界大会 / NA Regional Finals 出場プロ）",
       "player_rank_short": "公式大会実績プロ",
       "verification_source": "https://liquipedia.net/tft/Kiyoon",
-      "final_comp": "3 Heartsteel 3 Manager 3 Choreographer (ソナ & エズリアル & アーリ キャリー)",
+      "final_comp": "3 Heartsteel 3 K/DA ソナ＆アーリ",
       "final_placement": "1位",
       "decision_type": "オーグメント選択",
-      "timestamp_sec": 528,
-      "timestamp_label": "08:48",
-      "timestamp_url": "https://www.youtube.com/watch?v=Xd2b-Pvf-MI&t=528s",
+      "timestamp_sec": 529,
+      "timestamp_label": "08:49",
+      "timestamp_url": "https://www.youtube.com/watch?v=Xd2b-Pvf-MI&t=529s",
       "situation": {
         "stage": "3-2",
         "hp": "100 (8人中1位)",
-        "gold": "35G",
-        "level": "Lv6 (4/36)",
-        "streak": "連勝中",
+        "gold": "30G（3-1終盤）",
+        "level": "Lv6",
+        "streak": "6連勝中",
         "situation_tag": "接戦卓・高シナジー転換",
-        "board_summary": "K/DAやプロディジーなどの特性が発動しており、前衛と後衛のバランスが整いつつある。所持金とレベルの状況からさらなる連勝を維持するための戦闘力強化が必要な局面。",
-        "lobby_status": "上位陣のHPが高く、連勝を継続して卓の主導権を握りたい状況",
-        "question_prompt": "ステージ3-2のオーグメント選択で、連勝を維持しつつ中盤を支えるためにプロが選んだものはどれか？"
+        "board_summary": "K/DA 5 / プロディジー 2 / レネゲード 2 / ボディーガード 2 発動中。盤面は安定しており、2枚目のオーグメントでさらなる連勝維持と中盤の伸びを狙う局面。",
+        "lobby_status": "上位陣のHPが高く保たれており、中盤のテンポを落とさずに構成を固める必要がある卓状況。",
+        "question_prompt": "ステージ3-2のオーグメント選択。連勝を維持しつつ、後衛アタッカーのアイテム拡張や戦闘力を補うためにどれを選ぶべきか？"
       },
       "choices": [
         {
           "id": "A",
           "augment_name": "Find Your Center",
-          "label": "前衛中央から戦闘を開始するチャンピオンにダメージ増幅と最大HPのバフを付与する"
+          "label": "前衛中央に配置したチャンピオンのダメージ増幅と最大HPを大きく増加させる"
         },
         {
           "id": "B",
           "augment_name": "Band of Thieves",
-          "label": "盗賊のグローブを1つ獲得し、装備の自由度とアイテム効率を高める"
+          "label": "盗賊のグローブを1つ獲得し、毎ラウンド強力な装備を付与する"
         },
         {
           "id": "C",
-          "augment_name": "Fighter Flight",
-          "label": "ファイターとアサシンの移動速度と攻撃速度を強化し、低HP時に効果を倍増させる"
+          "augment_name": "Corrosion",
+          "label": "戦闘開始時に前衛2列の敵の物理防御と魔法防御を継続的に減少させる"
         }
       ],
       "choice_homogeneity": {
         "lengths": {
-          "A": 39,
-          "B": 31,
-          "C": 38
+          "A": 36,
+          "B": 38,
+          "C": 32
         },
-        "min_len": 31,
-        "max_len": 39,
-        "ratio": 1.26,
+        "min_len": 32,
+        "max_len": 38,
+        "ratio": 1.19,
         "is_balanced": true
       },
       "standard_judgment": {
-        "choice_id": "B",
-        "choice_label": "Band of Thieves（盗賊のグローブ獲得）",
-        "reason": "汎用的なアイテム生成と装備スロットの効率化を図り、任意のチャンピオンに持たせて安定性を高める選択が一般的と見なされやすい。"
+        "choice_id": "A",
+        "choice_label": "Find Your Centerによる特定のタンク強化と耐久力向上",
+        "reason": "一般的には特定のタンクを中央に据えて前衛の硬さを一点突破で補う選択が定石とされやすい。"
       },
       "pro_choice": {
-        "choice_id": "A",
-        "choice_label": "Find Your Center（前衛中央配置のバフ強化）",
-        "rationale": "前衛の主要タンクを中央に配置することで、耐久力とダメージ増幅を同時に得て、連勝を維持するための盤面出力を最大限に高めるため。",
+        "choice_id": "B",
+        "choice_label": "Band of Thievesによる柔軟なアイテム供給と装備スロットの圧縮",
+        "rationale": "ランダムな完成品2つを毎ラウンド提供する盗賊のグローブにより、アイテムの自由度と追加の戦闘力を即座に確保し、Fast9への移行に必要なリソース効率を最大化するため。",
         "evidence_from_screen": [
-          "選択直後の盤面で前衛タンクが中央に位置取りを調整されている点",
-          "付与されたバフにより前衛の耐久時間が延びている点",
-          "後衛のキャリー陣が安全に火力を出せる環境が構築されている点"
+          "取得後左柱トレイ（3倍拡大）の2枠目にBand of Thievesの盗賊のグローブ図柄アイコンが追加されている",
+          "リロール後の最終3択からBand of Thievesが選択されている"
         ]
       },
-      "correct_choice_id": "A",
+      "correct_choice_id": "B",
       "diff_level": "中",
-      "diff_explanation": "AI標準判定はアイテムの柔軟性を評価するが、プロは特定の配置シナジーを最大限に活かして戦闘出力を高める選択肢を優先した。",
+      "diff_explanation": "AIは盤面のタンク性能直結を好むが、プロは汎用的な装備の爆発力とアイテム効率の良さを評価してBand of Thievesを選択した。",
+      "fact_gate_evidence": {
+        "fact_gate_verified": true,
+        "confirmed_augment": "Band of Thieves",
+        "final_candidates": [
+          "Find Your Center",
+          "Band of Thieves",
+          "Corrosion"
+        ],
+        "selection_frame_sec": 529,
+        "post_pick_frame_sec": 534,
+        "post_pick_evidence": "取得後左柱トレイ（3倍拡大）の2枠目に「Band of Thieves」の盗賊のグローブ図柄アイコンが追加されている",
+        "reroll_detected": true,
+        "post_pick_tray_frames": [
+          "late_comp_tray_1210s.jpg",
+          "aug_2_1_verified_post_tray_0032s.jpg",
+          "aug_3_2_verified_post_tray_0534s.jpg"
+        ]
+      },
       "source_patch": "19.2b",
       "is_prev_patch_fallback": false,
       "keyframe_image": {
         "crop_mode": "augment",
-        "caption": "08:48 | Stage 3-2 オーグメント選択画面"
+        "caption": "08:49 | Stage 3-2 オーグメント選択画面"
       },
       "pre_board_image": {
         "crop_mode": "board",
-        "timestamp_sec": 544,
-        "timestamp_label": "09:04",
-        "caption": "09:04 | Stage 3-2 直前盤面（配置・ベンチ・装備・経済・HP）"
+        "timestamp_sec": 516,
+        "timestamp_label": "08:36",
+        "caption": "08:36 | Stage 3-2 直前盤面（配置・ベンチ・装備・経済・HP）"
       }
     }
   ],
@@ -234,19 +269,19 @@
       "order": 1,
       "match_id": "youtube:Xd2b-Pvf-MI",
       "pro": "Kiyoon",
-      "final_comp": "3 Heartsteel 3 Manager 3 Choreographer (ソナ & エズリアル & アーリ キャリー)",
+      "final_comp": "3 Heartsteel 3 K/DA ソナ＆アーリ",
       "stage": "2-1",
-      "timestamp_sec": 44,
-      "timestamp_label": "00:44",
-      "timestamp_url": "https://www.youtube.com/watch?v=Xd2b-Pvf-MI&t=44s",
+      "timestamp_sec": 27,
+      "timestamp_label": "00:27",
+      "timestamp_url": "https://www.youtube.com/watch?v=Xd2b-Pvf-MI&t=27s",
       "category": "経済方針転換",
-      "title": "初動の経済構築とアイテム確保",
-      "state_snapshot": "Lv3 / HP100(1位) / 3G / 0連勝",
-      "trigger_before": "初期オーグメントによる即時ゴールド獲得を活かし、序盤から利子を意識した立ち回りに移行する必要があった。",
-      "change_after": "余剰なコストを抱え込まず、確実に利子ラインを意識しながら最小限の駒で盤面を維持する形を作った。",
+      "title": "即時アイテムArmed and Generousによる連勝の起点作り",
+      "state_snapshot": "Lv3 / HP100(1位) / 開始時",
+      "trigger_before": "初手の盤面は標準的であり、序盤から確実なアドバンテージを得て連勝を走る必要があった。",
+      "change_after": "Armed and Generousを選択してガンブレードを即時入手し、戦闘力と利子収入の完全両立に成功した。",
       "keyframe_image": {
-        "crop_mode": "board",
-        "caption": "00:44 | Stage 2-1 (経済方針転換)"
+        "crop_mode": "augment",
+        "caption": "00:27 | Stage 2-1 (経済方針転換)"
       }
     },
     {
@@ -254,19 +289,19 @@
       "order": 2,
       "match_id": "youtube:Xd2b-Pvf-MI",
       "pro": "Kiyoon",
-      "final_comp": "3 Heartsteel 3 Manager 3 Choreographer (ソナ & エズリアル & アーリ キャリー)",
+      "final_comp": "3 Heartsteel 3 K/DA ソナ＆アーリ",
       "stage": "3-2",
-      "timestamp_sec": 560,
-      "timestamp_label": "09:20",
-      "timestamp_url": "https://www.youtube.com/watch?v=Xd2b-Pvf-MI&t=560s",
-      "category": "配置・テンポ調整",
-      "title": "前衛中央強化による連勝継続",
-      "state_snapshot": "Lv6 / HP100(1位) / 35G / 連勝中",
-      "trigger_before": "ステージ3の中盤に差し掛かり、他家の盤面強化に合わせた前衛の耐久力底上げが急務となった。",
-      "change_after": "特定の配置バフを適用することで前衛の耐久力が大幅に向上し、連勝ストリークを完全に守り抜くことに成功した。",
+      "timestamp_sec": 529,
+      "timestamp_label": "08:49",
+      "timestamp_url": "https://www.youtube.com/watch?v=Xd2b-Pvf-MI&t=529s",
+      "category": "盤面再構築",
+      "title": "Band of Thieves取得による中盤の装備拡張とテンポ維持",
+      "state_snapshot": "Lv6 / HP100(1位) / 30G / 6連勝中",
+      "trigger_before": "K/DA主体の中盤盤面において、さらなる装備の幅を持たせて卓のテンポについていく必要があった。",
+      "change_after": "Band of Thievesにより毎ラウンドのランダム強力装備を確保し、盤面の出力とアイテム効率を大きく底上げした。",
       "keyframe_image": {
-        "crop_mode": "board",
-        "caption": "09:20 | Stage 3-2 (配置・テンポ調整)"
+        "crop_mode": "augment",
+        "caption": "08:49 | Stage 3-2 (盤面再構築)"
       }
     }
   ]
