@@ -1,0 +1,428 @@
+{
+  "schema_version": "3.0",
+  "date": "2026-12-25",
+  "is_daily_digest": false,
+  "is_prev_patch_fallback": false,
+  "fallback_source_patch": "",
+  "ui_config": {
+    "confidence_options": [
+      "自信あり",
+      "やや迷った",
+      "勘"
+    ],
+    "two_stage_reveal": false,
+    "unusualness_levels": [
+      "珍しい",
+      "文脈依存",
+      "標準"
+    ],
+    "hide_match_recap_until_reveal": true
+  },
+  "match": {
+    "match_id": "youtube:kwUAQUbGrZg",
+    "pro": "Wasianiverson",
+    "player_rank": "Set 19 NA Challenger 562 LP (#41) ／ TFT Tactician's Crown ファイナリスト / AMER公式カップ複数優勝",
+    "player_rank_short": "Set 19 NA Challenger 562 LP",
+    "eligibility_basis": "challenger_gm+tournament_pro",
+    "verification_source": "https://tactics.tools/leaderboards/na / https://liquipedia.net/tft/Wasianiverson",
+    "verified_at": "2026-12-25",
+    "video_title": "How I absolutely COOKED with these emblems in a Tournament",
+    "video_url": "https://www.youtube.com/watch?v=kwUAQUbGrZg",
+    "final_comp": "6 Classical 4 Renegade Mel & Graves",
+    "final_placement": "1位",
+    "match_context_note": "直前盤面と選択肢画面から自分ならどれを取るか考えてタップしてください（回答後にプロの選択・盤面文脈からの考察・参考評価・試合概要を表示します）。",
+    "match_recap_after_reveal": "Wasianiverson選手は序盤のチートコードやブラインドボックスによる柔軟なエコ・プリズム拡張を駆使し、最終的に6 Classical 4 Renegadeの構成で圧倒的な盤面を作り上げて見事1位を獲得しました。",
+    "source_patch": "19.2b",
+    "is_prev_patch_fallback": false
+  },
+  "matches": [
+    {
+      "match_id": "youtube:kwUAQUbGrZg",
+      "pro": "Wasianiverson",
+      "player_rank": "Set 19 NA Challenger 562 LP (#41) ／ TFT Tactician's Crown ファイナリスト / AMER公式カップ複数優勝",
+      "player_rank_short": "Set 19 NA Challenger 562 LP",
+      "eligibility_basis": "challenger_gm+tournament_pro",
+      "verification_source": "https://tactics.tools/leaderboards/na / https://liquipedia.net/tft/Wasianiverson",
+      "verified_at": "2026-12-25",
+      "video_title": "How I absolutely COOKED with these emblems in a Tournament",
+      "video_url": "https://www.youtube.com/watch?v=kwUAQUbGrZg",
+      "final_comp": "6 Classical 4 Renegade Mel & Graves",
+      "final_placement": "1位",
+      "match_context_note": "直前盤面と選択肢画面から自分ならどれを取るか考えてタップしてください（回答後にプロの選択・盤面文脈からの考察・参考評価・試合概要を表示します）。",
+      "match_recap_after_reveal": "Wasianiverson選手は序盤のチートコードやブラインドボックスによる柔軟なエコ・プリズム拡張を駆使し、最終的に6 Classical 4 Renegadeの構成で圧倒的な盤面を作り上げて見事1位を獲得しました。",
+      "source_patch": "19.2b",
+      "is_prev_patch_fallback": false
+    }
+  ],
+  "quiz_count": 2,
+  "unusualness_counts": {
+    "珍しい": 1,
+    "文脈依存": 1,
+    "標準": 0
+  },
+  "anti_spoiler_check": {
+    "passed": true,
+    "checked_fields": 17,
+    "checked_answer_aliases_count": 4,
+    "violation_count": 0,
+    "violations": [],
+    "sanitized_actions": [],
+    "rejected_quiz_ids": []
+  },
+  "turning_point_count": 2,
+  "quizzes": [
+    {
+      "quiz_id": "2026-12-25_daily_q01",
+      "order": 1,
+      "match_id": "youtube:kwUAQUbGrZg",
+      "pro": "Wasianiverson",
+      "player_rank": "Set 19 NA Challenger 562 LP (#41) ／ TFT Tactician's Crown ファイナリスト / AMER公式カップ複数優勝",
+      "player_rank_short": "Set 19 NA Challenger 562 LP",
+      "verification_source": "https://tactics.tools/leaderboards/na / https://liquipedia.net/tft/Wasianiverson",
+      "final_comp": "6 Classical 4 Renegade Mel & Graves",
+      "final_placement": "1位",
+      "decision_type": "オーグメント選択",
+      "timestamp_sec": 573,
+      "timestamp_label": "09:33",
+      "timestamp_url": "https://www.youtube.com/watch?v=kwUAQUbGrZg&t=573s",
+      "pre_board_note": "",
+      "situation": {
+        "stage": "3-2",
+        "hp": "62 (8人中7位)",
+        "gold": "50G",
+        "level": "Lv5",
+        "streak": "連敗中",
+        "situation_tag": "劣勢・下位反転",
+        "board_summary": "既存2-1オーグメントあり（直前盤面画像参照）。ゴールドは50Gを保持しつつHPが削れている状態。",
+        "lobby_status": "上位陣とのHP差が開いており、ここでの立て直しが急務な卓状況。",
+        "question_prompt": "ステージ3-2のオーグメント選択において、プロが選択したのはどれでしょうか？"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "augment_name": "Blind Box II",
+          "label": "ランダムなプリズムオーグメントを獲得するが12G失う"
+        },
+        {
+          "id": "B",
+          "augment_name": "Rock All Nite",
+          "label": "ロック系チャンピオンが強化され追加ユニットを獲得"
+        },
+        {
+          "id": "C",
+          "augment_name": "Armor Stand",
+          "label": "タフな防具アイテムを帯びたトレーニングダミーを獲得"
+        }
+      ],
+      "choice_homogeneity": {
+        "lengths": {
+          "A": 26,
+          "B": 24,
+          "C": 25
+        },
+        "min_len": 24,
+        "max_len": 26,
+        "ratio": 1.08,
+        "is_balanced": true
+      },
+      "pro_choice": {
+        "choice_id": "A",
+        "choice_label": "Blind Box II",
+        "rationale": "ゴールドに余裕がある状態からコストを支払ってランダムなプリズムオーグメントを追加し、下位からの逆転要素を狙う選択です。",
+        "evidence_strength": "十分",
+        "evidence_from_screen": [
+          "ステージ3-2のオーグメント選択画面であること",
+          "リロール後の最終3択にBlind Box IIが含まれていること",
+          "取得後の左柱トレイにBlind Box IIの『？』アイコンが追加されていること"
+        ]
+      },
+      "correct_choice_id": "A",
+      "unusualness_level": "珍しい",
+      "unusualness_reason": "ゴールドを代償にランダム要素を取りに行くプリズムオーグメントであり、リスクを取って上振れを狙う大胆な選択となっています。",
+      "metatft_stats_ref": {
+        "stage": "3-2",
+        "stats_available": false,
+        "catalog_available": true,
+        "source": "MetaTFT（数値・ティア未取得／Set 19公式カタログのみ）",
+        "snapshot_patch": "",
+        "snapshot_updated_at": "",
+        "disclaimer": "※参考情報：一般的な評価・統計の平均像であり、公式の正解基準ではありません。",
+        "unavailable_reason": "MetaTFTの平均順位・ピック率・ティア表は公開API未提供のため自動取得不可（未取得のため数値を補完せず記録のみ表示）",
+        "unusualness_hint": "",
+        "candidates": [
+          {
+            "name": "Blind Box II",
+            "en_name": "Blind Box II",
+            "ja_name": "ブラインドボックス II",
+            "rarity": "Gold",
+            "manual_tags": [
+              "misc"
+            ],
+            "tier": null,
+            "avg_place": null,
+            "pick_rate": null,
+            "is_picked": true,
+            "stats_status": "未取得"
+          },
+          {
+            "name": "Rock All Nite",
+            "en_name": "Rock All Nite",
+            "ja_name": "ロックンロール ナイト",
+            "rarity": "Gold",
+            "manual_tags": [
+              "combat",
+              "trait"
+            ],
+            "tier": null,
+            "avg_place": null,
+            "pick_rate": null,
+            "is_picked": false,
+            "stats_status": "未取得"
+          },
+          {
+            "name": "Armor Stand",
+            "en_name": "Armor Stand",
+            "ja_name": "アーマースタンド",
+            "rarity": "Gold",
+            "manual_tags": [
+              "combat",
+              "items"
+            ],
+            "tier": null,
+            "avg_place": null,
+            "pick_rate": null,
+            "is_picked": false,
+            "stats_status": "未取得"
+          }
+        ]
+      },
+      "fact_gate_evidence": {
+        "fact_gate_verified": true,
+        "confirmed_augment": "Blind Box II",
+        "final_candidates": [
+          "Blind Box II",
+          "Rock All Nite",
+          "Armor Stand"
+        ],
+        "selection_frame_sec": 573,
+        "post_pick_frame_sec": 578,
+        "post_pick_evidence": "取得後フレーム（09:38）の左柱トレイ2番目にBlind Box IIの『？』アイコンが追加され、その効果により即座にプリズムオーグメント枠（3番目）が付与されていることを確認。",
+        "reroll_detected": true,
+        "post_pick_tray_frames": [
+          "late_comp_tray_1660s.jpg",
+          "aug_2_1_verified_post_tray_0578s.jpg",
+          "aug_3_2_verified_post_tray_0578s.jpg"
+        ]
+      },
+      "source_patch": "19.2b",
+      "is_prev_patch_fallback": false,
+      "keyframe_image": {
+        "crop_mode": "augment",
+        "caption": "09:33 | Stage 3-2 オーグメント選択画面"
+      },
+      "pre_board_image": {
+        "crop_mode": "board",
+        "timestamp_sec": 554,
+        "timestamp_label": "09:14",
+        "caption": "09:14 | Stage 3-2 直前盤面（配置・ベンチ・装備・経済・HP）"
+      }
+    },
+    {
+      "quiz_id": "2026-12-25_daily_q02",
+      "order": 2,
+      "match_id": "youtube:kwUAQUbGrZg",
+      "pro": "Wasianiverson",
+      "player_rank": "Set 19 NA Challenger 562 LP (#41) ／ TFT Tactician's Crown ファイナリスト / AMER公式カップ複数優勝",
+      "player_rank_short": "Set 19 NA Challenger 562 LP",
+      "verification_source": "https://tactics.tools/leaderboards/na / https://liquipedia.net/tft/Wasianiverson",
+      "final_comp": "6 Classical 4 Renegade Mel & Graves",
+      "final_placement": "1位",
+      "decision_type": "オーグメント選択",
+      "timestamp_sec": 1043,
+      "timestamp_label": "17:23",
+      "timestamp_url": "https://www.youtube.com/watch?v=kwUAQUbGrZg&t=1043s",
+      "pre_board_note": "",
+      "situation": {
+        "stage": "4-2",
+        "hp": "51",
+        "gold": "約30G〜50G",
+        "level": "Lv7",
+        "streak": "戦闘継続中",
+        "situation_tag": "接戦卓・高シナジー転換",
+        "board_summary": "これまでのオーグメントを維持しつつ、前衛と後衛の配置が整えられたステージ4-2の盤面。",
+        "lobby_status": "HPが削られており、終盤に向けた戦闘力の補強が必要な状況。",
+        "question_prompt": "ステージ4-2のオーグメント選択において、最終的に選ばれたものはどれでしょうか？"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "augment_name": "Big Grab Bag",
+          "label": "ランダムなコンポーネントとゴールド、リフォーガーを獲得"
+        },
+        {
+          "id": "B",
+          "augment_name": "Group Hug II",
+          "label": "戦闘開始時、隣接する味方同士の物理・魔法防御力が上昇"
+        },
+        {
+          "id": "C",
+          "augment_name": "Cybernetic Uplink",
+          "label": "アイテム保持チャンピオンの体力とマナ回復が上昇"
+        }
+      ],
+      "choice_homogeneity": {
+        "lengths": {
+          "A": 27,
+          "B": 26,
+          "C": 23
+        },
+        "min_len": 23,
+        "max_len": 27,
+        "ratio": 1.17,
+        "is_balanced": true
+      },
+      "pro_choice": {
+        "choice_id": "B",
+        "choice_label": "Group Hug II",
+        "rationale": "前衛と後衛が密集しやすい配置シナジーを活かし、チーム全体の耐久力を底上げして戦闘を安定させるための選択です。",
+        "evidence_strength": "十分",
+        "evidence_from_screen": [
+          "ステージ4-2のオーグメント選択画面であること",
+          "リロール後の最終3択にGroup Hug IIが含まれていること",
+          "取得後の左柱トレイにGroup Hug IIのアイコンが追加されていること"
+        ]
+      },
+      "correct_choice_id": "B",
+      "unusualness_level": "文脈依存",
+      "unusualness_reason": "配置やユニットの密集度に大きく効果が左右されるため、自身の陣形と噛み合わせた高度な選択といえます。",
+      "metatft_stats_ref": {
+        "stage": "4-2",
+        "stats_available": false,
+        "catalog_available": true,
+        "source": "MetaTFT（数値・ティア未取得／Set 19公式カタログのみ）",
+        "snapshot_patch": "",
+        "snapshot_updated_at": "",
+        "disclaimer": "※参考情報：一般的な評価・統計の平均像であり、公式の正解基準ではありません。",
+        "unavailable_reason": "MetaTFTの平均順位・ピック率・ティア表は公開API未提供のため自動取得不可（未取得のため数値を補完せず記録のみ表示）",
+        "unusualness_hint": "",
+        "candidates": [
+          {
+            "name": "Big Grab Bag",
+            "en_name": "Big Grab Bag",
+            "ja_name": "大きな福袋",
+            "rarity": "Gold",
+            "manual_tags": [
+              "items"
+            ],
+            "tier": null,
+            "avg_place": null,
+            "pick_rate": null,
+            "is_picked": false,
+            "stats_status": "未取得"
+          },
+          {
+            "name": "Group Hug II",
+            "en_name": "Group Hug II",
+            "ja_name": "みんなでハグ II",
+            "rarity": "Gold",
+            "manual_tags": [
+              "combat"
+            ],
+            "tier": null,
+            "avg_place": null,
+            "pick_rate": null,
+            "is_picked": true,
+            "stats_status": "未取得"
+          },
+          {
+            "name": "Cybernetic Uplink",
+            "en_name": "Cybernetic Uplink",
+            "ja_name": "サイバネティック アップリンク",
+            "rarity": "Gold",
+            "manual_tags": [
+              "combat",
+              "items"
+            ],
+            "tier": null,
+            "avg_place": null,
+            "pick_rate": null,
+            "is_picked": false,
+            "stats_status": "未取得"
+          }
+        ]
+      },
+      "fact_gate_evidence": {
+        "fact_gate_verified": true,
+        "confirmed_augment": "Group Hug II",
+        "final_candidates": [
+          "Big Grab Bag",
+          "Group Hug II",
+          "Cybernetic Uplink"
+        ],
+        "selection_frame_sec": 1043,
+        "post_pick_frame_sec": 1048,
+        "post_pick_evidence": "取得後フレーム（17:28）の左柱トレイ末尾にGroup Hug IIと同一の2人が抱き合うアイコンが追加されていることを確認。",
+        "reroll_detected": true,
+        "post_pick_tray_frames": [
+          "late_comp_tray_1660s.jpg",
+          "aug_2_1_verified_post_tray_0578s.jpg",
+          "aug_3_2_verified_post_tray_0578s.jpg"
+        ]
+      },
+      "source_patch": "19.2b",
+      "is_prev_patch_fallback": false,
+      "keyframe_image": {
+        "crop_mode": "augment",
+        "caption": "17:23 | Stage 4-2 オーグメント選択画面"
+      },
+      "pre_board_image": {
+        "crop_mode": "board",
+        "timestamp_sec": 1041,
+        "timestamp_label": "17:21",
+        "caption": "17:21 | Stage 4-2 直前盤面（配置・ベンチ・装備・経済・HP）"
+      }
+    }
+  ],
+  "turning_points": [
+    {
+      "tp_id": "2026-12-25_youtube:kwUAQUbGrZg_tp01",
+      "order": 1,
+      "match_id": "youtube:kwUAQUbGrZg",
+      "pro": "Wasianiverson",
+      "final_comp": "6 Classical 4 Renegade Mel & Graves",
+      "stage": "2-1",
+      "timestamp_sec": 45,
+      "timestamp_label": "00:45",
+      "timestamp_url": "https://www.youtube.com/watch?v=kwUAQUbGrZg&t=45s",
+      "category": "経済方針転換",
+      "title": "チートコードによる早期のリソース確保",
+      "state_snapshot": "Lv2 / HP100 / 10G / 進行初期",
+      "trigger_before": "ゲーム開始直後の最初のオーグメント選択フェーズ。",
+      "change_after": "Cheat Code IIを選択し、毎ステージの追加クエスト報酬で経済と進行を有利に進める体制を構築した。",
+      "keyframe_image": {
+        "crop_mode": "augment",
+        "caption": "00:45 | Stage 2-1 (経済方針転換)"
+      }
+    },
+    {
+      "tp_id": "2026-12-25_youtube:kwUAQUbGrZg_tp02",
+      "order": 2,
+      "match_id": "youtube:kwUAQUbGrZg",
+      "pro": "Wasianiverson",
+      "final_comp": "6 Classical 4 Renegade Mel & Graves",
+      "stage": "3-2",
+      "timestamp_sec": 573,
+      "timestamp_label": "09:33",
+      "timestamp_url": "https://www.youtube.com/watch?v=kwUAQUbGrZg&t=573s",
+      "category": "盤面再構築",
+      "title": "ブラインドボックスによるプリズム追加",
+      "state_snapshot": "Lv5 / HP62 / 50G / 連敗中",
+      "trigger_before": "HPが削られ、下位に沈んでいる状態で中盤を迎えた。",
+      "change_after": "Blind Box IIを選択してゴールドを支払う代わりに強力なプリズム枠を追加し、劣勢からの逆転要素を手に入れた。",
+      "keyframe_image": {
+        "crop_mode": "augment",
+        "caption": "09:33 | Stage 3-2 (盤面再構築)"
+      }
+    }
+  ]
+}
