@@ -1,0 +1,628 @@
+{
+  "schema_version": "3.0",
+  "date": "2026-12-26",
+  "is_daily_digest": true,
+  "is_prev_patch_fallback": false,
+  "fallback_source_patch": "",
+  "ui_config": {
+    "confidence_options": [
+      "自信あり",
+      "やや迷った",
+      "勘"
+    ],
+    "two_stage_reveal": false,
+    "unusualness_levels": [
+      "珍しい",
+      "文脈依存",
+      "標準"
+    ],
+    "hide_match_recap_until_reveal": true
+  },
+  "match": {
+    "match_id": "daily_2026-12-26",
+    "pro": "Kiyoon / Emilyywang",
+    "video_title": "2026-12-26 毎朝オーグメントクイズ（2試合厳選）",
+    "video_url": "https://www.youtube.com/watch?v=XybgtqQOznI",
+    "final_comp": "厳選 2 試合まとめ",
+    "final_placement": "全 2 問",
+    "match_context_note": "直前盤面と選択肢画面から自分ならどれを取るか考えてタップしてください（回答後にプロの選択・盤面文脈からの考察・参考評価・試合概要を表示します）。",
+    "match_recap_after_reveal": "Kiyoon：バロン・ナッショル＆コレオグラファー・K/DA（2位）— 序盤からハートスチールやフロントマンを軸にリソースを蓄え、中盤のアイテム再構築や強力な経済オーグメントで安定した進行を見せました。終盤はバロン・ナッショルとコレオグラファー・K/DAを組み合わせた圧倒的なフロント＆キャリー陣を完成させ、見事2位を勝ち取りました。 / Emilyywang：4 Manager ラカン キャリー（1位）— 序盤からチートコードやマネージメント関連のオーグメントを駆使して経済力と盤面を優位に展開し、最終的に強力なラカンをキャリーに据えた高コスト構成で1位を獲得した試合。"
+  },
+  "matches": [
+    {
+      "match_id": "youtube:XybgtqQOznI",
+      "pro": "Kiyoon",
+      "player_rank": "公式大会実績プロ（TFT 世界大会 / NA Regional Finals 出場プロ）",
+      "player_rank_short": "公式大会実績プロ",
+      "eligibility_basis": "tournament_pro",
+      "verification_source": "https://liquipedia.net/tft/Kiyoon",
+      "verified_at": "2026-12-26",
+      "video_title": "I had a mid-life crisis opener into the strongest Choreographer Board?!",
+      "video_url": "https://www.youtube.com/watch?v=XybgtqQOznI",
+      "final_comp": "バロン・ナッショル＆コレオグラファー・K/DA",
+      "final_placement": "2位",
+      "match_context_note": "直前盤面と選択肢画面から自分ならどれを取るか考えてタップしてください（回答後にプロの選択・盤面文脈からの考察・参考評価・試合概要を表示します）。",
+      "match_recap_after_reveal": "序盤からハートスチールやフロントマンを軸にリソースを蓄え、中盤のアイテム再構築や強力な経済オーグメントで安定した進行を見せました。終盤はバロン・ナッショルとコレオグラファー・K/DAを組み合わせた圧倒的なフロント＆キャリー陣を完成させ、見事2位を勝ち取りました。",
+      "source_patch": "19.2b",
+      "is_prev_patch_fallback": false
+    },
+    {
+      "match_id": "youtube:boc6cQ4IvGI",
+      "pro": "Emilyywang",
+      "player_rank": "Set 19 NA Challenger 524 LP (#54) ／ NA公式大会出場プロ（Team Liquid等）",
+      "player_rank_short": "Set 19 NA Challenger 524 LP",
+      "eligibility_basis": "challenger_gm+tournament_pro",
+      "verification_source": "https://tactics.tools/leaderboards/na / https://liquipedia.net/tft/Emilyywang",
+      "verified_at": "2026-12-26",
+      "video_title": "Is Nidalee THE MOST UNDERRATED CARRY Of Set 19?",
+      "video_url": "https://www.youtube.com/watch?v=boc6cQ4IvGI",
+      "final_comp": "4 Manager ラカン キャリー",
+      "final_placement": "1位",
+      "match_context_note": "直前盤面と選択肢画面から自分ならどれを取るか考えてタップしてください（回答後にプロの選択・盤面文脈からの考察・参考評価・試合概要を表示します）。",
+      "match_recap_after_reveal": "序盤からチートコードやマネージメント関連のオーグメントを駆使して経済力と盤面を優位に展開し、最終的に強力なラカンをキャリーに据えた高コスト構成で1位を獲得した試合。",
+      "source_patch": "19.2b",
+      "is_prev_patch_fallback": false
+    }
+  ],
+  "quiz_count": 2,
+  "unusualness_counts": {
+    "珍しい": 0,
+    "文脈依存": 2,
+    "標準": 0
+  },
+  "anti_spoiler_check": {
+    "passed": true,
+    "checked_fields": 23,
+    "checked_answer_aliases_count": 6,
+    "violation_count": 0,
+    "violations": [],
+    "sanitized_actions": [],
+    "rejected_quiz_ids": []
+  },
+  "turning_point_count": 2,
+  "quizzes": [
+    {
+      "quiz_id": "2026-12-26_daily_q01",
+      "order": 1,
+      "match_id": "youtube:boc6cQ4IvGI",
+      "pro": "Emilyywang",
+      "player_rank": "Set 19 NA Challenger 524 LP (#54) ／ NA公式大会出場プロ（Team Liquid等）",
+      "player_rank_short": "Set 19 NA Challenger 524 LP",
+      "verification_source": "https://tactics.tools/leaderboards/na / https://liquipedia.net/tft/Emilyywang",
+      "final_comp": "4 Manager ラカン キャリー",
+      "final_placement": "1位",
+      "decision_type": "オーグメント選択",
+      "timestamp_sec": 125,
+      "timestamp_label": "02:05",
+      "timestamp_url": "https://www.youtube.com/watch?v=boc6cQ4IvGI&t=125s",
+      "pre_board_note": "",
+      "pre_board_verification": {
+        "status": "visible",
+        "visually_verified": true,
+        "selected_sec": 102,
+        "visible_board_unit_count": 3,
+        "items_and_positioning_readable": true,
+        "reason": "戦闘フェーズ中で盤面ユニットが視認可能。",
+        "checked_candidates": [
+          {
+            "sec": 77,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 3,
+            "reason": "戦闘フェーズ中であり、自陣の盤面にユニットが配置されすべて視認できる。"
+          },
+          {
+            "sec": 83,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 3,
+            "reason": "戦闘フェーズ中で盤面ユニットが視認可能。"
+          },
+          {
+            "sec": 88,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 3,
+            "reason": "戦闘フェーズ中で盤面ユニットが視認可能。"
+          },
+          {
+            "sec": 92,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 3,
+            "reason": "戦闘フェーズ中で盤面ユニットが視認可能。"
+          },
+          {
+            "sec": 96,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 3,
+            "reason": "戦闘フェーズ中で盤面ユニットが視認可能。"
+          },
+          {
+            "sec": 99,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 3,
+            "reason": "戦闘フェーズ中で盤面ユニットが視認可能。"
+          },
+          {
+            "sec": 102,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 3,
+            "reason": "戦闘フェーズ中で盤面ユニットが視認可能。"
+          },
+          {
+            "sec": 110,
+            "visible": false,
+            "portal_or_empty": true,
+            "units": 0,
+            "reason": "戦闘が終了し、次のラウンドへのポータル移動中のため盤上が空である。"
+          }
+        ],
+        "card_start_sec": 112
+      },
+      "situation": {
+        "stage": "2-1",
+        "hp": "100 (8人中1位)",
+        "gold": "2G",
+        "level": "Lv3",
+        "streak": "開始時",
+        "situation_tag": "弱盤面・序盤方針",
+        "board_summary": "既存2-1オーグメント選択直前の初期盤面（Lv3、エリセやカイン等の小ユニット配置）",
+        "lobby_status": "全員HP100の序盤戦",
+        "question_prompt": "リロール後のこの3択から、プロが選択したオーグメントはどれでしょうか？"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "augment_name": "Cheat Code III",
+          "label": "各ステージ開始時に新しいチートコードを獲得し、特定アクション達成で報酬を得る"
+        },
+        {
+          "id": "B",
+          "augment_name": "The Trait Tree",
+          "label": "ランダムなエンブレム3個とゴールド2個を獲得する"
+        },
+        {
+          "id": "C",
+          "augment_name": "Investment Strategy II",
+          "label": "利子に応じた最大HP永久増加と利子上限アップ、即座に6ゴールド獲得"
+        }
+      ],
+      "choice_homogeneity": {
+        "lengths": {
+          "A": 38,
+          "B": 24,
+          "C": 33
+        },
+        "min_len": 24,
+        "max_len": 38,
+        "ratio": 1.58,
+        "is_balanced": false
+      },
+      "pro_choice": {
+        "choice_id": "A",
+        "choice_label": "Cheat Code III",
+        "rationale": "序盤のクエスト達成やステージごとの追加効果を重ねることで、長期的なリソースやテンポアドバンテージを最大化するため。",
+        "evidence_strength": "十分",
+        "evidence_from_screen": [
+          "取得後の左柱トレイに Cheat Code III のアイコンが表示されている",
+          "2-1の選択画面でリロール後に提示された3択である",
+          "選択直後の盤面およびトレイにて獲得が確認できる"
+        ]
+      },
+      "correct_choice_id": "A",
+      "unusualness_level": "文脈依存",
+      "unusualness_reason": "クエスト条件のクリア難易度やプレイスタイルによって評価が分かれるため。",
+      "metatft_stats_ref": {
+        "stage": "2-1",
+        "stats_available": true,
+        "catalog_available": true,
+        "source": "MetaTFT Augment Tier List（非公式・手動更新用ローカル表）",
+        "snapshot_patch": "19.2b",
+        "snapshot_updated_at": "2026-12-25",
+        "disclaimer": "※参考評価（MetaTFTティア、非公式）：一般的な評価の目安であり、公式の正解基準ではありません。",
+        "unavailable_reason": "未登録候補（Cheat Code III, Investment Strategy II）は推測補完せず『ティア不明』として表示",
+        "unusualness_hint": "",
+        "candidates": [
+          {
+            "name": "Cheat Code III",
+            "en_name": "Cheat Code III",
+            "ja_name": "チートコード III",
+            "rarity": "Prismatic",
+            "manual_tags": [
+              "misc"
+            ],
+            "tier": null,
+            "tier_display": "ティア不明",
+            "tier_status": "ティア不明",
+            "is_picked": true,
+            "stats_status": "ティア不明"
+          },
+          {
+            "name": "The Trait Tree",
+            "en_name": "The Trait Tree",
+            "ja_name": "特性の木",
+            "rarity": "Prismatic",
+            "manual_tags": [
+              "items",
+              "econ",
+              "trait"
+            ],
+            "tier": "S",
+            "tier_display": "Sティア",
+            "tier_status": "登録済",
+            "is_picked": false,
+            "stats_status": "取得済"
+          },
+          {
+            "name": "Investment Strategy II",
+            "en_name": "Investment Strategy II",
+            "ja_name": "投資戦略 II",
+            "rarity": "Prismatic",
+            "manual_tags": [
+              "combat",
+              "econ",
+              "scaling"
+            ],
+            "tier": null,
+            "tier_display": "ティア不明",
+            "tier_status": "ティア不明",
+            "is_picked": false,
+            "stats_status": "ティア不明"
+          }
+        ]
+      },
+      "reroll_comparison": {
+        "reroll_detected": true,
+        "pre_reroll_status": "確認済",
+        "pre_reroll_candidates": [
+          "Hedge Fund",
+          "Component Quest",
+          "Beach Pop Crown"
+        ],
+        "pre_reroll_frame_sec": 112,
+        "post_reroll_candidates": [
+          "Cheat Code III",
+          "The Trait Tree",
+          "Investment Strategy II"
+        ],
+        "discarded_candidates": [
+          "Hedge Fund",
+          "Component Quest",
+          "Beach Pop Crown"
+        ],
+        "comparison_text": "リロール前：Hedge Fund ／ Component Quest ／ Beach Pop Crown → リロール後：Cheat Code III ／ The Trait Tree ／ Investment Strategy II"
+      },
+      "fact_gate_evidence": {
+        "fact_gate_verified": true,
+        "confirmed_augment": "Cheat Code III",
+        "final_candidates": [
+          "Cheat Code III",
+          "The Trait Tree",
+          "Investment Strategy II"
+        ],
+        "pre_reroll_candidates": [
+          "Hedge Fund",
+          "Component Quest",
+          "Beach Pop Crown"
+        ],
+        "pre_reroll_status": "確認済",
+        "pre_reroll_frame_sec": 112,
+        "selection_frame_sec": 125,
+        "post_pick_frame_sec": 130,
+        "post_pick_evidence": "取得後の左柱トレイおよびホバーツールチップに『Cheat Code III』が表示されていることを確認",
+        "reroll_detected": true,
+        "post_pick_tray_frames": [
+          "late_comp_tray_1285s.jpg",
+          "aug_2_1_verified_post_tray_0130s.jpg",
+          "aug_3_2_verified_post_tray_0544s.jpg"
+        ]
+      },
+      "source_patch": "19.2b",
+      "is_prev_patch_fallback": false,
+      "keyframe_image": {
+        "crop_mode": "augment",
+        "caption": "02:05 | Stage 2-1 オーグメント選択画面"
+      },
+      "pre_board_image": {
+        "crop_mode": "board",
+        "timestamp_sec": 102,
+        "timestamp_label": "01:42",
+        "caption": "01:42 | Stage 2-1 直前盤面（配置・ベンチ・装備・経済・HP）"
+      }
+    },
+    {
+      "quiz_id": "2026-12-26_daily_q02",
+      "order": 2,
+      "match_id": "youtube:XybgtqQOznI",
+      "pro": "Kiyoon",
+      "player_rank": "公式大会実績プロ（TFT 世界大会 / NA Regional Finals 出場プロ）",
+      "player_rank_short": "公式大会実績プロ",
+      "verification_source": "https://liquipedia.net/tft/Kiyoon",
+      "final_comp": "バロン・ナッショル＆コレオグラファー・K/DA",
+      "final_placement": "2位",
+      "decision_type": "オーグメント選択",
+      "timestamp_sec": 1013,
+      "timestamp_label": "16:53",
+      "timestamp_url": "https://www.youtube.com/watch?v=XybgtqQOznI&t=1013s",
+      "pre_board_note": "",
+      "pre_board_verification": {
+        "status": "visible",
+        "visually_verified": true,
+        "selected_sec": 1010,
+        "visible_board_unit_count": 8,
+        "items_and_positioning_readable": true,
+        "reason": "1008よりさらにオーグメント選択に近く、ユニットも完全に盤面に戻り揃っている最高のフレーム。",
+        "checked_candidates": [
+          {
+            "sec": 977,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 7,
+            "reason": "戦闘中のため盤面は確認できるが、オーグメント選択直前のフレームではない。"
+          },
+          {
+            "sec": 980,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 7,
+            "reason": "戦闘中のフレーム。"
+          },
+          {
+            "sec": 982,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 7,
+            "reason": "戦闘中のフレーム。"
+          },
+          {
+            "sec": 984,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 5,
+            "reason": "戦闘中のフレーム。"
+          },
+          {
+            "sec": 987,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 5,
+            "reason": "戦闘終盤のフレーム。"
+          },
+          {
+            "sec": 989,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 5,
+            "reason": "ラウンド終了直前フレーム。"
+          },
+          {
+            "sec": 1008,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 7,
+            "reason": "Stage 4-2でポータルから自陣に駒が戻った直後であり、配置と装備が完全にクリアに視認できる最適フレーム。"
+          },
+          {
+            "sec": 1010,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 8,
+            "reason": "1008よりさらにオーグメント選択に近く、ユニットも完全に盤面に戻り揃っている最高のフレーム。"
+          }
+        ],
+        "card_start_sec": 990
+      },
+      "situation": {
+        "stage": "4-2",
+        "hp": "78 (8人中上位圏)",
+        "gold": "45G",
+        "level": "Lv7",
+        "streak": "安定進行中",
+        "situation_tag": "終盤キャップ・経済拡張",
+        "board_summary": "Lv7でComposer 1、Prodigy 4、Collab 3、Heartsteel 2、Frontman 2、K/DA 2、Encore 1、Illbeats 1を発動中。前衛・後衛のバランスが整い、高コストユニットへの移行準備段階。",
+        "lobby_status": "終盤に向けたレベル上げと強力な構成へのピボットが求められる重要なラウンド。",
+        "question_prompt": "ステージ4-2のプリズムオーグメント選択です。ここから一気に盤面を強化するためのリソースを得るため、どれを選択すべきでしょうか？"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "augment_name": "Heroic Grab Bag++",
+          "label": "小チャンピオン複製器2個と14ゴールドを獲得する"
+        },
+        {
+          "id": "B",
+          "augment_name": "Cybernetic Implants",
+          "label": "アイテム保持者に体力と攻撃力を付与し、B.F.ソードを獲得する"
+        },
+        {
+          "id": "C",
+          "augment_name": "Strange Duet II",
+          "label": "戦闘開始時に孤立しているペアの味方に耐久力とダメージ増幅を付与する"
+        }
+      ],
+      "choice_homogeneity": {
+        "lengths": {
+          "A": 24,
+          "B": 31,
+          "C": 33
+        },
+        "min_len": 24,
+        "max_len": 33,
+        "ratio": 1.38,
+        "is_balanced": false
+      },
+      "pro_choice": {
+        "choice_id": "A",
+        "choice_label": "Heroic Grab Bag++",
+        "rationale": "大量のゴールドとチャンピオン複製器を手に入れることで、高コストキャリーやタンクのアップグレードを急ぎ、レベル8・9への移行を圧倒的な経済力で支えることができます。",
+        "evidence_strength": "十分",
+        "evidence_from_screen": [
+          "取得後の左柱トレイ（late_comp_tray_1140s.jpg）の第3スロットにゴールド・複製器系のアイコンを確認",
+          "所持金が14G増加し小複製器が手に入っている事実を確認"
+        ]
+      },
+      "correct_choice_id": "A",
+      "unusualness_level": "文脈依存",
+      "unusualness_reason": "戦闘ステータスを直接上げるのではなく、複製器とゴールドによる拡張性を最優先して構成の完成度を極限まで高めるための合理的な判断です。",
+      "metatft_stats_ref": {
+        "stage": "4-2",
+        "stats_available": false,
+        "catalog_available": true,
+        "source": "MetaTFT Augment Tier List（非公式・手動更新用ローカル表）",
+        "snapshot_patch": "19.2b",
+        "snapshot_updated_at": "2026-12-25",
+        "disclaimer": "※参考評価（MetaTFTティア、非公式）：一般的な評価の目安であり、公式の正解基準ではありません。",
+        "unavailable_reason": "ローカルティア表（knowledge/metatft_augment_tiers.json）に未登録のため『ティア不明』と表示（数値やティアの推測補完は行いません）",
+        "unusualness_hint": "",
+        "candidates": [
+          {
+            "name": "Heroic Grab Bag++",
+            "en_name": "Heroic Grab Bag++",
+            "ja_name": "英雄のラッキーバッグ++",
+            "rarity": "Gold",
+            "manual_tags": [
+              "econ"
+            ],
+            "tier": null,
+            "tier_display": "ティア不明",
+            "tier_status": "ティア不明",
+            "is_picked": true,
+            "stats_status": "ティア不明"
+          },
+          {
+            "name": "Cybernetic Implants",
+            "en_name": "Cybernetic Implants",
+            "ja_name": "サイバネティック インプラント",
+            "rarity": "Gold",
+            "manual_tags": [
+              "combat",
+              "items"
+            ],
+            "tier": null,
+            "tier_display": "ティア不明",
+            "tier_status": "ティア不明",
+            "is_picked": false,
+            "stats_status": "ティア不明"
+          },
+          {
+            "name": "Strange Duet II",
+            "en_name": "Strange Duet II",
+            "ja_name": "奇妙なデュエット II",
+            "rarity": "Gold",
+            "manual_tags": [
+              "combat"
+            ],
+            "tier": null,
+            "tier_display": "ティア不明",
+            "tier_status": "ティア不明",
+            "is_picked": false,
+            "stats_status": "ティア不明"
+          }
+        ]
+      },
+      "reroll_comparison": {
+        "reroll_detected": true,
+        "pre_reroll_status": "確認済",
+        "pre_reroll_candidates": [
+          "Heroic Grab Bag++",
+          "Verticality II",
+          "Randuin's Omen"
+        ],
+        "pre_reroll_frame_sec": 1011,
+        "post_reroll_candidates": [
+          "Heroic Grab Bag++",
+          "Cybernetic Implants",
+          "Strange Duet II"
+        ],
+        "discarded_candidates": [
+          "Verticality II",
+          "Randuin's Omen"
+        ],
+        "comparison_text": "リロール前：Heroic Grab Bag++ ／ Verticality II ／ Randuin's Omen → リロール後：Heroic Grab Bag++ ／ Cybernetic Implants ／ Strange Duet II"
+      },
+      "fact_gate_evidence": {
+        "fact_gate_verified": true,
+        "confirmed_augment": "Heroic Grab Bag++",
+        "final_candidates": [
+          "Heroic Grab Bag++",
+          "Cybernetic Implants",
+          "Strange Duet II"
+        ],
+        "pre_reroll_candidates": [
+          "Heroic Grab Bag++",
+          "Verticality II",
+          "Randuin's Omen"
+        ],
+        "pre_reroll_status": "確認済",
+        "pre_reroll_frame_sec": 1011,
+        "selection_frame_sec": 1013,
+        "post_pick_frame_sec": 1018,
+        "post_pick_evidence": "取得後トレイ（16:58）の第3スロットにHeroic Grab Bagのバッグ/小複製器アイコンが表示され、所持ゴールドが14G増加および小複製器が付与されていることを確認",
+        "reroll_detected": true,
+        "post_pick_tray_frames": [
+          "late_comp_tray_1140s.jpg",
+          "aug_2_1_verified_post_tray_0057s.jpg",
+          "aug_3_2_verified_post_tray_0610s.jpg"
+        ]
+      },
+      "source_patch": "19.2b",
+      "is_prev_patch_fallback": false,
+      "keyframe_image": {
+        "crop_mode": "augment",
+        "caption": "16:53 | Stage 4-2 オーグメント選択画面"
+      },
+      "pre_board_image": {
+        "crop_mode": "board",
+        "timestamp_sec": 1010,
+        "timestamp_label": "16:50",
+        "caption": "16:50 | Stage 4-2 直前盤面（配置・ベンチ・装備・経済・HP）"
+      }
+    }
+  ],
+  "turning_points": [
+    {
+      "tp_id": "2026-12-26_youtube:XybgtqQOznI_tp01",
+      "order": 1,
+      "match_id": "youtube:XybgtqQOznI",
+      "pro": "Kiyoon",
+      "final_comp": "バロン・ナッショル＆コレオグラファー・K/DA",
+      "stage": "2-1",
+      "timestamp_sec": 52,
+      "timestamp_label": "00:52",
+      "timestamp_url": "https://www.youtube.com/watch?v=XybgtqQOznI&t=52s",
+      "category": "経済方針転換",
+      "title": "初期オーグメントによるマナ・アイテム基盤の確立",
+      "state_snapshot": "Lv3 / HP100 / 4G / 開始時",
+      "trigger_before": "序盤の低コストユニットが並ぶ中、今後のスキル回転とアイテム拡張性をどう担保するかという課題があった。",
+      "change_after": "Flowing Tearsを選択し、女神の涙と追加のマナ報酬を見据えた安定したリソース運用を開始した。",
+      "keyframe_image": {
+        "crop_mode": "augment",
+        "caption": "00:52 | Stage 2-1 (経済方針転換)"
+      }
+    },
+    {
+      "tp_id": "2026-12-26_youtube:XybgtqQOznI_tp02",
+      "order": 2,
+      "match_id": "youtube:XybgtqQOznI",
+      "pro": "Kiyoon",
+      "final_comp": "バロン・ナッショル＆コレオグラファー・K/DA",
+      "stage": "3-2",
+      "timestamp_sec": 604,
+      "timestamp_label": "10:04",
+      "timestamp_url": "https://www.youtube.com/watch?v=XybgtqQOznI&t=604s",
+      "category": "盤面再構築",
+      "title": "パンドラのアイテムによるアイテム最適化の導入",
+      "state_snapshot": "Lv5 / HP87 / 49G / 3連勝前後",
+      "trigger_before": "ベンチに溜まったコンポーネントやアイテムを効率よく消化し、理想的な装備構成を作る必要があった。",
+      "change_after": "Pandora's Items II+を選択し、毎ラウンドのアイテム変化を利用してキャリー・タンクの装備を完璧に揃える方針に舵を切った。",
+      "keyframe_image": {
+        "crop_mode": "augment",
+        "caption": "10:04 | Stage 3-2 (盤面再構築)"
+      }
+    }
+  ]
+}
