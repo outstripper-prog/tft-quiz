@@ -1,0 +1,611 @@
+{
+  "schema_version": "3.0",
+  "date": "2026-12-27",
+  "is_daily_digest": true,
+  "is_prev_patch_fallback": false,
+  "fallback_source_patch": "",
+  "ui_config": {
+    "confidence_options": [
+      "自信あり",
+      "やや迷った",
+      "勘"
+    ],
+    "two_stage_reveal": false,
+    "unusualness_levels": [
+      "珍しい",
+      "文脈依存",
+      "標準"
+    ],
+    "hide_match_recap_until_reveal": true
+  },
+  "match": {
+    "match_id": "daily_2026-12-27",
+    "pro": "yatsuhashi / Kurumx",
+    "video_title": "2026-12-27 毎朝オーグメントクイズ（2試合厳選）",
+    "video_url": "https://www.twitch.tv/videos/2968174153",
+    "final_comp": "厳選 2 試合まとめ",
+    "final_placement": "全 2 問",
+    "match_context_note": "直前盤面と選択肢画面から自分ならどれを取るか考えてタップしてください（回答後にプロの選択・盤面文脈からの考察・参考評価・試合概要を表示します）。",
+    "match_recap_after_reveal": "yatsuhashi：K/DA ジャズ アーリ＆ソナ（6位）— 序盤に黄金の輝きを獲得して経済とアイテムを補強し、中盤以降はゴールドの運命+やバフが1つ、バフが2つで構成を伸ばしたものの、最終的に6位で着地した試合。 / Kurumx：7 Heartsteel アフェリオス/ヨネ（4位）— 序盤にHeartsteelバイアスを活かすオーグメントを選択し、中盤以降のダイスやカスタム要素で経済と構成を補強しながら、最終的に7 Heartsteel軸のアフェリオスとヨネを主軸に据えた編成で4位に着地した試合。"
+  },
+  "matches": [
+    {
+      "match_id": "twitch:2968174153",
+      "pro": "yatsuhashi",
+      "player_rank": "Set 19 NA Challenger 556 LP (#57) ／ ZETA DIVISION / TFT Fates 世界大会日本代表・APAC公式大会出場",
+      "player_rank_short": "Set 19 NA Challenger 556 LP",
+      "eligibility_basis": "challenger_gm+tournament_pro",
+      "verification_source": "https://tactics.tools/leaderboards/na / https://liquipedia.net/tft/Yatsuhashi",
+      "verified_at": "2026-12-27",
+      "video_title": "ぎっくり腰リハビリTFT2 短時間",
+      "video_url": "https://www.twitch.tv/videos/2968174153",
+      "final_comp": "K/DA ジャズ アーリ＆ソナ",
+      "final_placement": "6位",
+      "match_context_note": "直前盤面と選択肢画面から自分ならどれを取るか考えてタップしてください（回答後にプロの選択・盤面文脈からの考察・参考評価・試合概要を表示します）。",
+      "match_recap_after_reveal": "序盤に黄金の輝きを獲得して経済とアイテムを補強し、中盤以降はゴールドの運命+やバフが1つ、バフが2つで構成を伸ばしたものの、最終的に6位で着地した試合。",
+      "source_patch": "19.2b",
+      "is_prev_patch_fallback": false
+    },
+    {
+      "match_id": "twitch:2968490999",
+      "pro": "Kurumx",
+      "player_rank": "Set 19 NA Challenger 578 LP (#49) ／ TFT 世界大会 / NA Regional Finals 出場プロ",
+      "player_rank_short": "Set 19 NA Challenger 578 LP",
+      "eligibility_basis": "challenger_gm+tournament_pro",
+      "verification_source": "https://tactics.tools/leaderboards/na / https://liquipedia.net/tft/Kurumx",
+      "verified_at": "2026-12-27",
+      "video_title": "415 start | 12+ HOUR KURUMX CHRISTMAS SPECIAL 🎅 ALL I WANT FOR CHRISTMAS IS my bard to lock tf in and stay alive with my void staff !YT",
+      "video_url": "https://www.twitch.tv/videos/2968490999",
+      "final_comp": "7 Heartsteel アフェリオス/ヨネ",
+      "final_placement": "4位",
+      "match_context_note": "直前盤面と選択肢画面から自分ならどれを取るか考えてタップしてください（回答後にプロの選択・盤面文脈からの考察・参考評価・試合概要を表示します）。",
+      "match_recap_after_reveal": "序盤にHeartsteelバイアスを活かすオーグメントを選択し、中盤以降のダイスやカスタム要素で経済と構成を補強しながら、最終的に7 Heartsteel軸のアフェリオスとヨネを主軸に据えた編成で4位に着地した試合。",
+      "source_patch": "19.2b",
+      "is_prev_patch_fallback": false
+    }
+  ],
+  "quiz_count": 2,
+  "unusualness_counts": {
+    "珍しい": 1,
+    "文脈依存": 1,
+    "標準": 0
+  },
+  "anti_spoiler_check": {
+    "passed": true,
+    "checked_fields": 23,
+    "checked_answer_aliases_count": 6,
+    "violation_count": 0,
+    "violations": [],
+    "sanitized_actions": [],
+    "rejected_quiz_ids": []
+  },
+  "turning_point_count": 2,
+  "quizzes": [
+    {
+      "quiz_id": "2026-12-27_daily_q01",
+      "order": 1,
+      "match_id": "twitch:2968490999",
+      "pro": "Kurumx",
+      "player_rank": "Set 19 NA Challenger 578 LP (#49) ／ TFT 世界大会 / NA Regional Finals 出場プロ",
+      "player_rank_short": "Set 19 NA Challenger 578 LP",
+      "verification_source": "https://tactics.tools/leaderboards/na / https://liquipedia.net/tft/Kurumx",
+      "final_comp": "7 Heartsteel アフェリオス/ヨネ",
+      "final_placement": "4位",
+      "decision_type": "オーグメント選択",
+      "timestamp_sec": 168,
+      "timestamp_label": "02:48",
+      "timestamp_url": "https://www.twitch.tv/videos/2968490999",
+      "pre_board_note": "",
+      "pre_board_verification": {
+        "status": "visible",
+        "visually_verified": true,
+        "selected_sec": 124,
+        "visible_board_unit_count": 5,
+        "items_and_positioning_readable": true,
+        "reason": "戦闘直後であり、自陣盤上のユニットやアイテムが視認可能",
+        "checked_candidates": [
+          {
+            "sec": 111,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 5,
+            "reason": "戦闘中であり、自陣盤上のユニットやアイテムがすべて視認可能"
+          },
+          {
+            "sec": 114,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 5,
+            "reason": "戦闘中であり、自陣盤上のユニットやアイテムがすべて視認可能"
+          },
+          {
+            "sec": 117,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 5,
+            "reason": "戦闘中であり、自陣盤上のユニットやアイテムがすべて視認可能"
+          },
+          {
+            "sec": 119,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 5,
+            "reason": "戦闘中であり、自陣盤上のユニットやアイテムがすべて視認可能"
+          },
+          {
+            "sec": 121,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 5,
+            "reason": "戦闘中であり、自陣盤上のユニットやアイテムがすべて視認可能"
+          },
+          {
+            "sec": 124,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 5,
+            "reason": "戦闘直後であり、自陣盤上のユニットやアイテムが視認可能"
+          }
+        ],
+        "card_start_sec": 127
+      },
+      "situation": {
+        "stage": "3-2",
+        "hp": "84 (8人中5位)",
+        "gold": "43G",
+        "level": "Lv5",
+        "streak": "3連敗直後",
+        "situation_tag": "劣勢・下位反転",
+        "board_summary": "K/DAやトゥルーダメージなどのシナジーが混ざりつつあり、アイテムを保持したユニットが前衛・後衛に分かれている。所持金は43Gと一定の余裕がある。",
+        "lobby_status": "1位は100HP、下位は70HP台と徐々に差が開き始めている",
+        "question_prompt": "ステージ3-2のオーグメント選択において、この盤面と経済状況からプロが選択したものはどれか？"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "augment_name": "Armor Stand",
+          "label": "盗賊のグローブ付き訓練用人形を獲得する"
+        },
+        {
+          "id": "B",
+          "augment_name": "Gain 21 Gold",
+          "label": "21ゴールドを獲得する"
+        },
+        {
+          "id": "C",
+          "augment_name": "Magic Roll",
+          "label": "3つのダイスを振り合計に応じた報酬を得る"
+        }
+      ],
+      "choice_homogeneity": {
+        "lengths": {
+          "A": 19,
+          "B": 11,
+          "C": 20
+        },
+        "min_len": 11,
+        "max_len": 20,
+        "ratio": 1.82,
+        "is_balanced": false
+      },
+      "pro_choice": {
+        "choice_id": "C",
+        "choice_label": "Magic Roll（魔法のダイス）",
+        "rationale": "中盤の盤面強化やアイテム・ゴールドのランダムな上振れを狙い、ダイス報酬によってリソースを大きく拡張する選択をしている。",
+        "evidence_strength": "十分",
+        "evidence_from_screen": [
+          "取得後トレイにMagic Rollのサイコロ型アイコンが追加されている",
+          "画面中央にサイコロ演出が発生している",
+          "リロール後の最終3択画面で右側に提示されている"
+        ]
+      },
+      "correct_choice_id": "C",
+      "unusualness_level": "珍しい",
+      "unusualness_reason": "確実なゴールド獲得ではなく、出目に左右されるダイス系を選んで上振れを狙うアグレッシブな選択であるため。",
+      "metatft_stats_ref": {
+        "stage": "3-2",
+        "stats_available": true,
+        "catalog_available": true,
+        "source": "MetaTFT Augment Tier List（非公式・手動更新用ローカル表）",
+        "snapshot_patch": "19.2b",
+        "snapshot_updated_at": "2026-12-25",
+        "disclaimer": "※参考評価（MetaTFTティア、非公式）：一般的な評価の目安であり、公式の正解基準ではありません。",
+        "unavailable_reason": "未登録候補（Gain 21 Gold）は推測補完せず『ティア不明』として表示",
+        "unusualness_hint": "",
+        "candidates": [
+          {
+            "name": "Armor Stand",
+            "en_name": "Armor Stand",
+            "ja_name": "アーマースタンド",
+            "rarity": "Gold",
+            "manual_tags": [
+              "combat",
+              "items"
+            ],
+            "tier": "B",
+            "tier_display": "Bティア",
+            "tier_status": "登録済",
+            "is_picked": false,
+            "stats_status": "取得済"
+          },
+          {
+            "name": "Gain 21 Gold",
+            "en_name": "Knowledge Download II",
+            "ja_name": "知識のダウンロード II",
+            "rarity": "Gold",
+            "manual_tags": [
+              "econ"
+            ],
+            "tier": null,
+            "tier_display": "ティア不明",
+            "tier_status": "ティア不明",
+            "is_picked": false,
+            "stats_status": "ティア不明"
+          },
+          {
+            "name": "Magic Roll",
+            "en_name": "Magic Roll",
+            "ja_name": "魔法のダイス",
+            "rarity": "Gold",
+            "manual_tags": [
+              "econ",
+              "misc"
+            ],
+            "tier": "S",
+            "tier_display": "Sティア",
+            "tier_status": "登録済",
+            "is_picked": true,
+            "stats_status": "取得済"
+          }
+        ]
+      },
+      "reroll_comparison": {
+        "reroll_detected": true,
+        "pre_reroll_status": "確認済",
+        "pre_reroll_candidates": [
+          "Cry Me A River",
+          "Gain 21 Gold",
+          "Magic Roll"
+        ],
+        "pre_reroll_frame_sec": 165,
+        "post_reroll_candidates": [
+          "Armor Stand",
+          "Gain 21 Gold",
+          "Magic Roll"
+        ],
+        "discarded_candidates": [
+          "Cry Me A River"
+        ],
+        "comparison_text": "リロール前：Cry Me A River ／ Gain 21 Gold ／ Magic Roll → リロール後：Armor Stand ／ Gain 21 Gold ／ Magic Roll"
+      },
+      "fact_gate_evidence": {
+        "fact_gate_verified": true,
+        "confirmed_augment": "Magic Roll",
+        "final_candidates": [
+          "Armor Stand",
+          "Gain 21 Gold",
+          "Magic Roll"
+        ],
+        "pre_reroll_candidates": [
+          "Cry Me A River",
+          "Gain 21 Gold",
+          "Magic Roll"
+        ],
+        "pre_reroll_status": "確認済",
+        "pre_reroll_frame_sec": 165,
+        "selection_frame_sec": 168,
+        "post_pick_frame_sec": 173,
+        "post_pick_evidence": "取得後トレイ2番目にMagic Rollのサイコロ型アイコンが追加され、盤面中央にサイコロ演出が発生している",
+        "reroll_detected": true,
+        "post_pick_tray_frames": [
+          "late_comp_tray_2926s.jpg",
+          "aug_3_2_verified_post_tray_0173s.jpg",
+          "aug_4_2_verified_post_tray_0659s.jpg"
+        ]
+      },
+      "source_patch": "19.2b",
+      "is_prev_patch_fallback": false,
+      "keyframe_image": {
+        "crop_mode": "augment",
+        "caption": "02:48 | Stage 3-2 オーグメント選択画面"
+      },
+      "pre_board_image": {
+        "crop_mode": "board",
+        "timestamp_sec": 124,
+        "timestamp_label": "02:04",
+        "caption": "02:04 | Stage 3-2 直前盤面（配置・ベンチ・装備・経済・HP）"
+      }
+    },
+    {
+      "quiz_id": "2026-12-27_daily_q02",
+      "order": 2,
+      "match_id": "twitch:2968174153",
+      "pro": "yatsuhashi",
+      "player_rank": "Set 19 NA Challenger 556 LP (#57) ／ ZETA DIVISION / TFT Fates 世界大会日本代表・APAC公式大会出場",
+      "player_rank_short": "Set 19 NA Challenger 556 LP",
+      "verification_source": "https://tactics.tools/leaderboards/na / https://liquipedia.net/tft/Yatsuhashi",
+      "final_comp": "K/DA ジャズ アーリ＆ソナ",
+      "final_placement": "6位",
+      "decision_type": "オーグメント選択",
+      "timestamp_sec": 73,
+      "timestamp_label": "01:13",
+      "timestamp_url": "https://www.twitch.tv/videos/2968174153",
+      "pre_board_note": "",
+      "pre_board_verification": {
+        "status": "visible",
+        "visually_verified": true,
+        "selected_sec": 58,
+        "visible_board_unit_count": 5,
+        "items_and_positioning_readable": true,
+        "reason": "ステージ3-2の戦闘準備フェーズであり、オーグメント選択直前の最終盤面が完全に確認できる",
+        "checked_candidates": [
+          {
+            "sec": 13,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 5,
+            "reason": "戦闘前で自陣盤面にユニットが配置されており、ポータルやオーバーレイによる遮蔽もない"
+          },
+          {
+            "sec": 20,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 5,
+            "reason": "戦闘中だが自陣盤面のユニットが視認可能"
+          },
+          {
+            "sec": 26,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 5,
+            "reason": "戦闘中の盤面であり、ユニットと装備が確認できる"
+          },
+          {
+            "sec": 31,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 5,
+            "reason": "戦闘中、ポップアップ表示はあるが盤面の視認性に大きな支障はない"
+          },
+          {
+            "sec": 35,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 5,
+            "reason": "戦闘中、右側にチャンピオン詳細パネルが表示されているが盤面中央のユニットは視認可能"
+          },
+          {
+            "sec": 39,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 5,
+            "reason": "戦闘中、自陣盤面の配置と装備が確認できる"
+          },
+          {
+            "sec": 42,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 5,
+            "reason": "戦闘中、自陣盤面のユニットが明確に視認できる"
+          },
+          {
+            "sec": 58,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 5,
+            "reason": "ステージ3-2の戦闘準備フェーズであり、オーグメント選択直前の最終盤面が完全に確認できる"
+          }
+        ],
+        "card_start_sec": 55
+      },
+      "situation": {
+        "stage": "3-2",
+        "hp": "67 (8人中7位)",
+        "gold": "67G",
+        "level": "Lv6",
+        "streak": "連敗中",
+        "situation_tag": "劣勢・下位反転",
+        "board_summary": "ステージ3-2の戦闘準備段階。所持金が豊富でレベル6、既存2-1オーグメントありの状態でリロールを行い選択肢を決定している。",
+        "lobby_status": "上位陣はHP90〜100付近、プロは67で下位に位置している。",
+        "question_prompt": "ステージ3-2のゴールドオーグメント選択。リロール後の3択からプロが選択したのはどれか？"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "augment_name": "ゴールドの運命+",
+          "label": "ランダムなゴールドオーグメントを1個と5ゴールドを獲得する。"
+        },
+        {
+          "id": "B",
+          "augment_name": "好きなだけ泣くがいい",
+          "label": "「女神の涙」を1個獲得する。味方チームがマナ自動回復を得て、戦闘開始12秒後に効果が3倍になる。"
+        },
+        {
+          "id": "C",
+          "augment_name": "リデンプションの魂",
+          "label": "「スピリット ビサージュ」を1個獲得する。5秒ごとに周囲の味方の減少体力を回復する。"
+        }
+      ],
+      "choice_homogeneity": {
+        "lengths": {
+          "A": 30,
+          "B": 48,
+          "C": 42
+        },
+        "min_len": 30,
+        "max_len": 48,
+        "ratio": 1.6,
+        "is_balanced": false
+      },
+      "pro_choice": {
+        "choice_id": "A",
+        "choice_label": "ゴールドの運命+",
+        "rationale": "豊富な所持金を活かした経済系の選択肢であり、追加のゴールドとランダムオーグメントによって下位からの巻き返しを図る意図がある。",
+        "evidence_strength": "十分",
+        "evidence_from_screen": [
+          "リロール後の最終3択画面から選択",
+          "取得直後の左柱トレイ拡大にゴールドの運命+のアイコンが追加されていることを確認"
+        ]
+      },
+      "correct_choice_id": "A",
+      "unusualness_level": "文脈依存",
+      "unusualness_reason": "HPが削られている状況下で直接的な戦闘力ではなく追加オーグメントと経済を引く選択。",
+      "metatft_stats_ref": {
+        "stage": "3-2",
+        "stats_available": false,
+        "catalog_available": true,
+        "source": "MetaTFT Augment Tier List（非公式・手動更新用ローカル表）",
+        "snapshot_patch": "19.2b",
+        "snapshot_updated_at": "2026-12-25",
+        "disclaimer": "※参考評価（MetaTFTティア、非公式）：一般的な評価の目安であり、公式の正解基準ではありません。",
+        "unavailable_reason": "ローカルティア表（knowledge/metatft_augment_tiers.json）に未登録のため『ティア不明』と表示（数値やティアの推測補完は行いません）",
+        "unusualness_hint": "",
+        "candidates": [
+          {
+            "name": "ゴールドの運命+",
+            "en_name": "Gold Destiny+",
+            "ja_name": "ゴールドの運命+",
+            "rarity": "Gold",
+            "manual_tags": [
+              "econ",
+              "misc"
+            ],
+            "tier": null,
+            "tier_display": "ティア不明",
+            "tier_status": "ティア不明",
+            "is_picked": true,
+            "stats_status": "ティア不明"
+          },
+          {
+            "name": "好きなだけ泣くがいい",
+            "en_name": "Cry Me A River",
+            "ja_name": "好きなだけ泣くがいい",
+            "rarity": "Gold",
+            "manual_tags": [
+              "combat",
+              "items"
+            ],
+            "tier": null,
+            "tier_display": "ティア不明",
+            "tier_status": "ティア不明",
+            "is_picked": false,
+            "stats_status": "ティア不明"
+          },
+          {
+            "name": "リデンプションの魂",
+            "en_name": "Spirit Of Redemption",
+            "ja_name": "リデンプションの魂",
+            "rarity": "Gold",
+            "manual_tags": [
+              "combat",
+              "items"
+            ],
+            "tier": null,
+            "tier_display": "ティア不明",
+            "tier_status": "ティア不明",
+            "is_picked": false,
+            "stats_status": "ティア不明"
+          }
+        ]
+      },
+      "reroll_comparison": {
+        "reroll_detected": true,
+        "pre_reroll_status": "確認済",
+        "pre_reroll_candidates": [
+          "ゴールドの運命+",
+          "ブラインドボックスⅡ",
+          "リデンプションの魂"
+        ],
+        "pre_reroll_frame_sec": 71,
+        "post_reroll_candidates": [
+          "ゴールドの運命+",
+          "好きなだけ泣くがいい",
+          "リデンプションの魂"
+        ],
+        "discarded_candidates": [
+          "ブラインドボックスⅡ"
+        ],
+        "comparison_text": "リロール前：ゴールドの運命+ ／ ブラインドボックスⅡ ／ リデンプションの魂 → リロール後：ゴールドの運命+ ／ 好きなだけ泣くがいい ／ リデンプションの魂"
+      },
+      "fact_gate_evidence": {
+        "fact_gate_verified": true,
+        "confirmed_augment": "ゴールドの運命+",
+        "final_candidates": [
+          "ゴールドの運命+",
+          "好きなだけ泣くがいい",
+          "リデンプションの魂"
+        ],
+        "pre_reroll_candidates": [
+          "ゴールドの運命+",
+          "ブラインドボックスⅡ",
+          "リデンプションの魂"
+        ],
+        "pre_reroll_status": "確認済",
+        "pre_reroll_frame_sec": 71,
+        "selection_frame_sec": 73,
+        "post_pick_frame_sec": 78,
+        "post_pick_evidence": "取得直後にゴールドが噴出し、左柱トレイ拡大に「ゴールドの運命+」のダイスアイコンおよびランダム付与されたオーグメントアイコンが追加されていることを確認",
+        "reroll_detected": true,
+        "post_pick_tray_frames": [
+          "late_comp_tray_2821s.jpg",
+          "aug_3_2_verified_post_tray_0078s.jpg",
+          "aug_4_2_verified_post_tray_2361s.jpg"
+        ]
+      },
+      "source_patch": "19.2b",
+      "is_prev_patch_fallback": false,
+      "keyframe_image": {
+        "crop_mode": "augment",
+        "caption": "01:13 | Stage 3-2 オーグメント選択画面"
+      },
+      "pre_board_image": {
+        "crop_mode": "board",
+        "timestamp_sec": 58,
+        "timestamp_label": "00:58",
+        "caption": "00:58 | Stage 3-2 直前盤面（配置・ベンチ・装備・経済・HP）"
+      }
+    }
+  ],
+  "turning_points": [
+    {
+      "tp_id": "2026-12-27_twitch:2968174153_tp01",
+      "order": 1,
+      "match_id": "twitch:2968174153",
+      "pro": "yatsuhashi",
+      "final_comp": "K/DA ジャズ アーリ＆ソナ",
+      "stage": "3-2",
+      "timestamp_sec": 73,
+      "timestamp_label": "01:13",
+      "timestamp_url": "https://www.twitch.tv/videos/2968174153",
+      "category": "経済方針転換",
+      "title": "ゴールドの運命+による経済加速",
+      "state_snapshot": "Lv6 / HP67(7位) / 67G",
+      "trigger_before": "連敗によりHPが削られ、中盤の立て直しが急務となった局面。",
+      "change_after": "豊富な所持金にさらにゴールドとランダムオーグメントを追加し、レベルやリロールへの投資資金を確保した。",
+      "keyframe_image": {
+        "crop_mode": "augment",
+        "caption": "01:13 | Stage 3-2 (経済方針転換)"
+      }
+    },
+    {
+      "tp_id": "2026-12-27_twitch:2968174153_tp02",
+      "order": 2,
+      "match_id": "twitch:2968174153",
+      "pro": "yatsuhashi",
+      "final_comp": "K/DA ジャズ アーリ＆ソナ",
+      "stage": "4-2",
+      "timestamp_sec": 2357,
+      "timestamp_label": "39:17",
+      "timestamp_url": "https://www.twitch.tv/videos/2968174153",
+      "category": "盤面再構築",
+      "title": "バフ連打によるキャリー装備の急造",
+      "state_snapshot": "Lv7 / HP39(8位) / 約40G",
+      "trigger_before": "HPが39まで落ち込み、下位からの脱出のために強力なアイテムが必要な局面。",
+      "change_after": "レッドバフとブルーバフ、複製器を獲得し、メインキャリーの装備を急速に整えてボードの戦闘力を底上げした。",
+      "keyframe_image": {
+        "crop_mode": "augment",
+        "caption": "39:17 | Stage 4-2 (盤面再構築)"
+      }
+    }
+  ]
+}
