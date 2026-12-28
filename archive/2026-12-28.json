@@ -1,0 +1,625 @@
+{
+  "schema_version": "3.0",
+  "date": "2026-12-28",
+  "is_daily_digest": true,
+  "is_prev_patch_fallback": false,
+  "fallback_source_patch": "",
+  "ui_config": {
+    "confidence_options": [
+      "自信あり",
+      "やや迷った",
+      "勘"
+    ],
+    "two_stage_reveal": false,
+    "unusualness_levels": [
+      "珍しい",
+      "文脈依存",
+      "標準"
+    ],
+    "hide_match_recap_until_reveal": true
+  },
+  "match": {
+    "match_id": "daily_2026-12-28",
+    "pro": "PommeDeTFTerre / Kiyoon",
+    "video_title": "2026-12-28 毎朝オーグメントクイズ（2試合厳選）",
+    "video_url": "https://www.youtube.com/watch?v=0J5t-xz_PvU",
+    "final_comp": "厳選 2 試合まとめ",
+    "final_placement": "全 2 問",
+    "match_context_note": "直前盤面と選択肢画面から自分ならどれを取るか考えてタップしてください（回答後にプロの選択・盤面文脈からの考察・参考評価・試合概要を表示します）。",
+    "match_recap_after_reveal": "PommeDeTFTerre：5 True Damage 4 Gu Feng ヤスオ＆セナキャリー（1位）— 序盤のPrismatic DestinyからTrue Damage軸への移行を経て、最終的に5 True Damageと4 Gu Fengを組み合わせた強力なヤスオ＆セナキャリー盤面を構築し、1位を獲得した試合。 / Kiyoon：Level 10 Legendary (Producer Sona & Jhin Carry)（1位）— プロプレイヤーのKiyoonは、序盤の「Promised Protection」による堅実な前衛の耐久力確保を起点に、中盤の「Cybernetic Uplink」で総合的なマナ供給とステータスを補強。最終盤には豊富な経済力とアイテムを活用してレベル10に到達し、Producer SonaとJhinを軸とする圧倒的なレジェンダリー構成を完成させて見事1位を獲得した。"
+  },
+  "matches": [
+    {
+      "match_id": "youtube:0J5t-xz_PvU",
+      "pro": "PommeDeTFTerre",
+      "player_rank": "Set 19 EUW Grandmaster 258 LP (#356)",
+      "player_rank_short": "Set 19 EUW Grandmaster 258 LP",
+      "eligibility_basis": "challenger_gm",
+      "verification_source": "https://tactics.tools/leaderboards/euw",
+      "verified_at": "2026-12-29",
+      "video_title": "Je joue parfaitement l'augment Pain Into Passion ! - TFT Set 19",
+      "video_url": "https://www.youtube.com/watch?v=0J5t-xz_PvU",
+      "final_comp": "5 True Damage 4 Gu Feng ヤスオ＆セナキャリー",
+      "final_placement": "1位",
+      "match_context_note": "直前盤面と選択肢画面から自分ならどれを取るか考えてタップしてください（回答後にプロの選択・盤面文脈からの考察・参考評価・試合概要を表示します）。",
+      "match_recap_after_reveal": "序盤のPrismatic DestinyからTrue Damage軸への移行を経て、最終的に5 True Damageと4 Gu Fengを組み合わせた強力なヤスオ＆セナキャリー盤面を構築し、1位を獲得した試合。",
+      "source_patch": "19.2b",
+      "is_prev_patch_fallback": false
+    },
+    {
+      "match_id": "youtube:aBkB5c5tkps",
+      "pro": "Kiyoon",
+      "player_rank": "公式大会実績プロ（TFT 世界大会 / NA Regional Finals 出場プロ）",
+      "player_rank_short": "公式大会実績プロ",
+      "eligibility_basis": "tournament_pro",
+      "verification_source": "https://liquipedia.net/tft/Kiyoon",
+      "verified_at": "2026-12-29",
+      "video_title": "I rolled EVERYTHING on one life to hit this INSANE FAST 10 Comp!",
+      "video_url": "https://www.youtube.com/watch?v=aBkB5c5tkps",
+      "final_comp": "Level 10 Legendary (Producer Sona & Jhin Carry)",
+      "final_placement": "1位",
+      "match_context_note": "直前盤面と選択肢画面から自分ならどれを取るか考えてタップしてください（回答後にプロの選択・盤面文脈からの考察・参考評価・試合概要を表示します）。",
+      "match_recap_after_reveal": "プロプレイヤーのKiyoonは、序盤の「Promised Protection」による堅実な前衛の耐久力確保を起点に、中盤の「Cybernetic Uplink」で総合的なマナ供給とステータスを補強。最終盤には豊富な経済力とアイテムを活用してレベル10に到達し、Producer SonaとJhinを軸とする圧倒的なレジェンダリー構成を完成させて見事1位を獲得した。",
+      "source_patch": "19.2b",
+      "is_prev_patch_fallback": false
+    }
+  ],
+  "quiz_count": 2,
+  "unusualness_counts": {
+    "珍しい": 0,
+    "文脈依存": 2,
+    "標準": 0
+  },
+  "anti_spoiler_check": {
+    "passed": true,
+    "checked_fields": 23,
+    "checked_answer_aliases_count": 4,
+    "violation_count": 0,
+    "violations": [],
+    "sanitized_actions": [],
+    "rejected_quiz_ids": []
+  },
+  "turning_point_count": 2,
+  "quizzes": [
+    {
+      "quiz_id": "2026-12-28_daily_q01",
+      "order": 1,
+      "match_id": "youtube:0J5t-xz_PvU",
+      "pro": "PommeDeTFTerre",
+      "player_rank": "Set 19 EUW Grandmaster 258 LP (#356)",
+      "player_rank_short": "Set 19 EUW Grandmaster 258 LP",
+      "verification_source": "https://tactics.tools/leaderboards/euw",
+      "final_comp": "5 True Damage 4 Gu Feng ヤスオ＆セナキャリー",
+      "final_placement": "1位",
+      "decision_type": "オーグメント選択",
+      "timestamp_sec": 1069,
+      "timestamp_label": "17:49",
+      "timestamp_url": "https://www.youtube.com/watch?v=0J5t-xz_PvU&t=1069s",
+      "pre_board_note": "",
+      "pre_board_verification": {
+        "status": "visible",
+        "visually_verified": true,
+        "selected_sec": 1064,
+        "visible_board_unit_count": 6,
+        "items_and_positioning_readable": true,
+        "reason": "ステージ4-2の盤面が完全に視認できる最も直前のフレーム",
+        "checked_candidates": [
+          {
+            "sec": 1041,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 6,
+            "reason": "自陣の盤面にユニットが配置されており、オーグメントやポータルの阻害もない"
+          },
+          {
+            "sec": 1044,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 6,
+            "reason": "盤面のユニットとアイテムが確認できる"
+          },
+          {
+            "sec": 1047,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 6,
+            "reason": "盤面のユニットが視認可能"
+          },
+          {
+            "sec": 1049,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 6,
+            "reason": "盤面のユニットが視認可能"
+          },
+          {
+            "sec": 1051,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 6,
+            "reason": "盤面のユニットが視認可能"
+          },
+          {
+            "sec": 1054,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 6,
+            "reason": "盤面のユニットが視認可能"
+          },
+          {
+            "sec": 1060,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 6,
+            "reason": "ステージ4-2に移行し、ポータルから戻った後の盤面が綺麗に映っている"
+          },
+          {
+            "sec": 1064,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 6,
+            "reason": "ステージ4-2の盤面が完全に視認できる最も直前のフレーム"
+          }
+        ],
+        "card_start_sec": 1057
+      },
+      "situation": {
+        "stage": "4-2",
+        "hp": "29 (8人中下位)",
+        "gold": "約36G",
+        "level": "Lv7",
+        "streak": "連敗・調整中",
+        "situation_tag": "劣勢・下位反転",
+        "board_summary": "5 True Damageが発動しており、前衛と後衛のバランスを整えながらさらなる火力や戦闘力の底上げが求められる局面です。",
+        "lobby_status": "卓全体のライフが削れ始めており、ここからの立て直しが重要な場面",
+        "question_prompt": "ステージ4-2のプリズムオーグメント選択。リロール後の3択からプロが選択したのはどれか？"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "augment_name": "Call To Chaos",
+          "label": "強力でランダムな報酬のパッケージを1つ獲得する"
+        },
+        {
+          "id": "B",
+          "augment_name": "TONS of Stats!",
+          "label": "チーム全体の体力、攻撃力、魔力、物理/魔法防御、攻撃速度、マナが上昇する"
+        },
+        {
+          "id": "C",
+          "augment_name": "Jeweled Lotus II",
+          "label": "チーム全体のクリティカル率とクリティカルダメージが増加し、スキルがクリティカル発動するようになる"
+        }
+      ],
+      "choice_homogeneity": {
+        "lengths": {
+          "A": 23,
+          "B": 36,
+          "C": 48
+        },
+        "min_len": 23,
+        "max_len": 48,
+        "ratio": 2.09,
+        "is_balanced": false
+      },
+      "pro_choice": {
+        "choice_id": "C",
+        "choice_label": "Jeweled Lotus II（チーム全体のクリティカル率とクリティカルダメージが増加し、スキルがクリティカル発動するようになる）",
+        "rationale": "ヤスオやセナといったキャリー陣のスキル火力を安定して底上げし、戦闘力を確実に高めるために選択されています。",
+        "evidence_strength": "十分",
+        "evidence_from_screen": [
+          "リロール後の最終3択画面でJeweled Lotus IIを確認",
+          "取得後に左柱トレイの末尾に蓮の花アイコンが追加されていることを確認"
+        ]
+      },
+      "correct_choice_id": "C",
+      "unusualness_level": "文脈依存",
+      "unusualness_reason": "一般的な上位評価の選択肢ではなく、現在のキャリー構成のダメージ効率を最大化する堅実な戦闘系オーグメントをチョイスしています。",
+      "metatft_stats_ref": {
+        "stage": "4-2",
+        "stats_available": true,
+        "catalog_available": true,
+        "source": "MetaTFT Augment Tier List（非公式・手動更新用ローカル表）",
+        "snapshot_patch": "19.2b",
+        "snapshot_updated_at": "2026-12-25",
+        "disclaimer": "※参考評価（MetaTFTティア、非公式）：一般的な評価の目安であり、公式の正解基準ではありません。",
+        "unavailable_reason": "未登録候補（TONS of Stats!）は推測補完せず『ティア不明』として表示",
+        "unusualness_hint": "参考ティア表では Call To Chaos（Aティア）が上位評価だが、プロは Jeweled Lotus II（Bティア）を選択",
+        "candidates": [
+          {
+            "name": "Call To Chaos",
+            "en_name": "Call To Chaos",
+            "ja_name": "混沌への呼び声",
+            "rarity": "Prismatic",
+            "manual_tags": [
+              "misc"
+            ],
+            "tier": "A",
+            "tier_display": "Aティア",
+            "tier_status": "登録済",
+            "is_picked": false,
+            "stats_status": "取得済"
+          },
+          {
+            "name": "TONS of Stats!",
+            "en_name": "TONS of Stats!",
+            "ja_name": "ステータス超マシマシ",
+            "rarity": "Prismatic",
+            "manual_tags": [
+              "combat"
+            ],
+            "tier": null,
+            "tier_display": "ティア不明",
+            "tier_status": "ティア不明",
+            "is_picked": false,
+            "stats_status": "ティア不明"
+          },
+          {
+            "name": "Jeweled Lotus II",
+            "en_name": "Jeweled Lotus II",
+            "ja_name": "ジュエル ロータス II",
+            "rarity": "Prismatic",
+            "manual_tags": [
+              "combat"
+            ],
+            "tier": "B",
+            "tier_display": "Bティア",
+            "tier_status": "登録済",
+            "is_picked": true,
+            "stats_status": "取得済"
+          }
+        ]
+      },
+      "reroll_comparison": {
+        "reroll_detected": true,
+        "pre_reroll_status": "確認済",
+        "pre_reroll_candidates": [
+          "Radiant Rascal",
+          "Wand Overflow",
+          "Royalties"
+        ],
+        "pre_reroll_frame_sec": 1057,
+        "post_reroll_candidates": [
+          "Call To Chaos",
+          "TONS of Stats!",
+          "Jeweled Lotus II"
+        ],
+        "discarded_candidates": [
+          "Radiant Rascal",
+          "Wand Overflow",
+          "Royalties"
+        ],
+        "comparison_text": "リロール前：Radiant Rascal ／ Wand Overflow ／ Royalties → リロール後：Call To Chaos ／ TONS of Stats! ／ Jeweled Lotus II"
+      },
+      "fact_gate_evidence": {
+        "fact_gate_verified": true,
+        "confirmed_augment": "Jeweled Lotus II",
+        "final_candidates": [
+          "Call To Chaos",
+          "TONS of Stats!",
+          "Jeweled Lotus II"
+        ],
+        "pre_reroll_candidates": [
+          "Radiant Rascal",
+          "Wand Overflow",
+          "Royalties"
+        ],
+        "pre_reroll_status": "確認済",
+        "pre_reroll_frame_sec": 1057,
+        "selection_frame_sec": 1069,
+        "post_pick_frame_sec": 1075,
+        "post_pick_evidence": "右上に『LOTUS PRÉCIEUX II』（Jeweled Lotus II）のツールチップが表示され、左柱3倍拡大トレイ末尾に蓮の花アイコンが追加",
+        "reroll_detected": true,
+        "post_pick_tray_frames": [
+          "late_comp_tray_1660s.jpg",
+          "aug_2_1_verified_post_tray_0147s.jpg",
+          "aug_3_2_verified_post_tray_0631s.jpg"
+        ]
+      },
+      "source_patch": "19.2b",
+      "is_prev_patch_fallback": false,
+      "keyframe_image": {
+        "crop_mode": "augment",
+        "caption": "17:49 | Stage 4-2 オーグメント選択画面"
+      },
+      "pre_board_image": {
+        "crop_mode": "board",
+        "timestamp_sec": 1064,
+        "timestamp_label": "17:44",
+        "caption": "17:44 | Stage 4-2 直前盤面（配置・ベンチ・装備・経済・HP）"
+      }
+    },
+    {
+      "quiz_id": "2026-12-28_daily_q02",
+      "order": 2,
+      "match_id": "youtube:aBkB5c5tkps",
+      "pro": "Kiyoon",
+      "player_rank": "公式大会実績プロ（TFT 世界大会 / NA Regional Finals 出場プロ）",
+      "player_rank_short": "公式大会実績プロ",
+      "verification_source": "https://liquipedia.net/tft/Kiyoon",
+      "final_comp": "Level 10 Legendary (Producer Sona & Jhin Carry)",
+      "final_placement": "1位",
+      "decision_type": "オーグメント選択",
+      "timestamp_sec": 565,
+      "timestamp_label": "09:25",
+      "timestamp_url": "https://www.youtube.com/watch?v=aBkB5c5tkps&t=565s",
+      "pre_board_note": "",
+      "pre_board_verification": {
+        "status": "visible",
+        "visually_verified": true,
+        "selected_sec": 558,
+        "visible_board_unit_count": 5,
+        "items_and_positioning_readable": true,
+        "reason": "オーグメント選択直前の最終盤面フレーム",
+        "checked_candidates": [
+          {
+            "sec": 535,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 4,
+            "reason": "戦闘中かつ盤面の駒とアイテムが完全に視認できる"
+          },
+          {
+            "sec": 537,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 4,
+            "reason": "戦闘中だが右側に特性情報ウィンドウが開いているだけで盤面は読める"
+          },
+          {
+            "sec": 539,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 4,
+            "reason": "戦闘中の正常なフレーム"
+          },
+          {
+            "sec": 542,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 4,
+            "reason": "戦闘中で右側にチャンピオン詳細ウィンドウが出ているが盤面はクリア"
+          },
+          {
+            "sec": 546,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 5,
+            "reason": "ステージ3-2になり盤面にユニットが配置され、オーグメント選択前。"
+          },
+          {
+            "sec": 550,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 5,
+            "reason": "ステージ3-2の準備フェーズで盤面の配置と装備が鮮明に確認できる"
+          },
+          {
+            "sec": 556,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 5,
+            "reason": "オーグメント選択直前で盤面の状態が最も新しい状態"
+          },
+          {
+            "sec": 558,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 5,
+            "reason": "オーグメント選択直前の最終盤面フレーム"
+          }
+        ],
+        "card_start_sec": 545
+      },
+      "situation": {
+        "stage": "3-2",
+        "hp": "100 (8人中1位)",
+        "gold": "29G",
+        "level": "Lv5",
+        "streak": "連勝中",
+        "situation_tag": "接戦卓・高シナジー転換",
+        "board_summary": "JuggernautやBeach Popなどの特性が発動しており、前衛と後衛のバランスが整いつつある状態。アイテムを保持したユニットが複数配置されている。",
+        "lobby_status": "上位を維持しているが、他家のレベルやボード強化も進んでおり油断できない卓状況。",
+        "question_prompt": "ステージ3-2のオーグメント選択。リロール後の3択の中から、現在のアイテム保持状況や盤面シナジーを最も活かせるものを1つ選べ。"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "augment_name": "Cybernetic Uplink",
+          "label": "アイテム保持者にHPとマナリジェネを付与し、女神の涙を獲得する"
+        },
+        {
+          "id": "B",
+          "augment_name": "Gain 21 Gold",
+          "label": "21ゴールドを獲得して経済力を大きく伸ばす"
+        },
+        {
+          "id": "C",
+          "augment_name": "Epoch+",
+          "label": "各ステージ開始時にXPと無料リロールを獲得する"
+        }
+      ],
+      "choice_homogeneity": {
+        "lengths": {
+          "A": 31,
+          "B": 21,
+          "C": 23
+        },
+        "min_len": 21,
+        "max_len": 31,
+        "ratio": 1.48,
+        "is_balanced": false
+      },
+      "pro_choice": {
+        "choice_id": "A",
+        "choice_label": "Cybernetic Uplink",
+        "rationale": "盤面の複数のユニットにアイテムが分散して装備されているため、サイバネティック・アップリンクによるステータス上昇とマナリジェネの恩恵を最大限に受けられる。女神の涙によるアイテムの自由度向上も噛み合っている。",
+        "evidence_strength": "十分",
+        "evidence_from_screen": [
+          "リロール後の最終3択でCybernetic Uplinkを選択している",
+          "取得後の左柱トレイにサイバネティック系のアイコンが追加されている",
+          "直前盤面で複数ユニットにアイテムが装備されている事実と合致している"
+        ]
+      },
+      "correct_choice_id": "A",
+      "unusualness_level": "文脈依存",
+      "unusualness_reason": "経済系オーグメントではなく戦闘補助系を選択しており、アイテム保持数や今後の構成へのシナジー理解が強く試される場面。",
+      "metatft_stats_ref": {
+        "stage": "3-2",
+        "stats_available": true,
+        "catalog_available": true,
+        "source": "MetaTFT Augment Tier List（非公式・手動更新用ローカル表）",
+        "snapshot_patch": "19.2b",
+        "snapshot_updated_at": "2026-12-25",
+        "disclaimer": "※参考評価（MetaTFTティア、非公式）：一般的な評価の目安であり、公式の正解基準ではありません。",
+        "unavailable_reason": "未登録候補（Gain 21 Gold, Epoch+）は推測補完せず『ティア不明』として表示",
+        "unusualness_hint": "",
+        "candidates": [
+          {
+            "name": "Cybernetic Uplink",
+            "en_name": "Cybernetic Uplink",
+            "ja_name": "サイバネティック アップリンク",
+            "rarity": "Gold",
+            "manual_tags": [
+              "combat",
+              "items"
+            ],
+            "tier": "A",
+            "tier_display": "Aティア",
+            "tier_status": "登録済",
+            "is_picked": true,
+            "stats_status": "取得済"
+          },
+          {
+            "name": "Gain 21 Gold",
+            "en_name": "Knowledge Download II",
+            "ja_name": "知識のダウンロード II",
+            "rarity": "Gold",
+            "manual_tags": [
+              "econ"
+            ],
+            "tier": null,
+            "tier_display": "ティア不明",
+            "tier_status": "ティア不明",
+            "is_picked": false,
+            "stats_status": "ティア不明"
+          },
+          {
+            "name": "Epoch+",
+            "en_name": "Epoch+",
+            "ja_name": "エポック+",
+            "rarity": "Gold",
+            "manual_tags": [
+              "econ"
+            ],
+            "tier": null,
+            "tier_display": "ティア不明",
+            "tier_status": "ティア不明",
+            "is_picked": false,
+            "stats_status": "ティア不明"
+          }
+        ]
+      },
+      "reroll_comparison": {
+        "reroll_detected": true,
+        "pre_reroll_status": "確認済",
+        "pre_reroll_candidates": [
+          "U.R.F",
+          "Spirit Of Redemption",
+          "Trade Sector+"
+        ],
+        "pre_reroll_frame_sec": 545,
+        "post_reroll_candidates": [
+          "Cybernetic Uplink",
+          "Gain 21 Gold",
+          "Epoch+"
+        ],
+        "discarded_candidates": [
+          "U.R.F",
+          "Spirit Of Redemption",
+          "Trade Sector+"
+        ],
+        "comparison_text": "リロール前：U.R.F ／ Spirit Of Redemption ／ Trade Sector+ → リロール後：Cybernetic Uplink ／ Gain 21 Gold ／ Epoch+"
+      },
+      "fact_gate_evidence": {
+        "fact_gate_verified": true,
+        "confirmed_augment": "Cybernetic Uplink",
+        "final_candidates": [
+          "Cybernetic Uplink",
+          "Gain 21 Gold",
+          "Epoch+"
+        ],
+        "pre_reroll_candidates": [
+          "U.R.F",
+          "Spirit Of Redemption",
+          "Trade Sector+"
+        ],
+        "pre_reroll_status": "確認済",
+        "pre_reroll_frame_sec": 545,
+        "selection_frame_sec": 565,
+        "post_pick_frame_sec": 570,
+        "post_pick_evidence": "取得後左柱トレイ2番目に Cybernetic Uplink のサイバネティック（キューブ＋十字）アイコンが追加されている",
+        "reroll_detected": true,
+        "post_pick_tray_frames": [
+          "late_comp_tray_1810s.jpg",
+          "aug_2_1_verified_post_tray_0048s.jpg",
+          "aug_3_2_verified_post_tray_0570s.jpg"
+        ]
+      },
+      "source_patch": "19.2b",
+      "is_prev_patch_fallback": false,
+      "keyframe_image": {
+        "crop_mode": "augment",
+        "caption": "09:25 | Stage 3-2 オーグメント選択画面"
+      },
+      "pre_board_image": {
+        "crop_mode": "board",
+        "timestamp_sec": 558,
+        "timestamp_label": "09:18",
+        "caption": "09:18 | Stage 3-2 直前盤面（配置・ベンチ・装備・経済・HP）"
+      }
+    }
+  ],
+  "turning_points": [
+    {
+      "tp_id": "2026-12-28_youtube:0J5t-xz_PvU_tp01",
+      "order": 1,
+      "match_id": "youtube:0J5t-xz_PvU",
+      "pro": "PommeDeTFTerre",
+      "final_comp": "5 True Damage 4 Gu Feng ヤスオ＆セナキャリー",
+      "stage": "2-1",
+      "timestamp_sec": 142,
+      "timestamp_label": "02:22",
+      "timestamp_url": "https://www.youtube.com/watch?v=0J5t-xz_PvU&t=142s",
+      "category": "経済方針転換",
+      "title": "Prismatic Destinyの獲得",
+      "state_snapshot": "Lv3 / HP100(1位) / 21G / 開始時",
+      "trigger_before": "初期の低コスト並びから今後の方向性を決める段階",
+      "change_after": "ランダムなプリズムオーグメントにより幅広い選択肢と上振れ要素を確保",
+      "keyframe_image": {
+        "crop_mode": "augment",
+        "caption": "02:22 | Stage 2-1 (経済方針転換)"
+      }
+    },
+    {
+      "tp_id": "2026-12-28_youtube:0J5t-xz_PvU_tp02",
+      "order": 2,
+      "match_id": "youtube:0J5t-xz_PvU",
+      "pro": "PommeDeTFTerre",
+      "final_comp": "5 True Damage 4 Gu Feng ヤスオ＆セナキャリー",
+      "stage": "3-2",
+      "timestamp_sec": 626,
+      "timestamp_label": "10:26",
+      "timestamp_url": "https://www.youtube.com/watch?v=0J5t-xz_PvU&t=626s",
+      "category": "構成ピボット",
+      "title": "True Damage Circletによる軸の固定",
+      "state_snapshot": "Lv6 / HP58(6位) / 87G / 連勝中",
+      "trigger_before": "シナジーを伸ばしつつ中盤の戦闘力を一気に引き上げる必要がある状況",
+      "change_after": "True Damageエンブレムとエッコ・キヤナの加入により構成の核が完全に定まる",
+      "keyframe_image": {
+        "crop_mode": "augment",
+        "caption": "10:26 | Stage 3-2 (構成ピボット)"
+      }
+    }
+  ]
+}
