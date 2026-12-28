@@ -1,0 +1,484 @@
+{
+  "schema_version": "3.0",
+  "date": "2026-12-29",
+  "is_daily_digest": false,
+  "is_prev_patch_fallback": false,
+  "fallback_source_patch": "",
+  "ui_config": {
+    "confidence_options": [
+      "自信あり",
+      "やや迷った",
+      "勘"
+    ],
+    "two_stage_reveal": false,
+    "unusualness_levels": [
+      "珍しい",
+      "文脈依存",
+      "標準"
+    ],
+    "hide_match_recap_until_reveal": true
+  },
+  "match": {
+    "match_id": "youtube:0J5t-xz_PvU",
+    "pro": "PommeDeTFTerre",
+    "player_rank": "Set 19 EUW Grandmaster 258 LP (#356)",
+    "player_rank_short": "Set 19 EUW Grandmaster 258 LP",
+    "eligibility_basis": "challenger_gm",
+    "verification_source": "https://tactics.tools/leaderboards/euw",
+    "verified_at": "2026-12-29",
+    "video_title": "Je joue parfaitement l'augment Pain Into Passion ! - TFT Set 19",
+    "video_url": "https://www.youtube.com/watch?v=0J5t-xz_PvU",
+    "final_comp": "5 True Damage 4 Gu Feng（エコー＆セナ★3キャリー）",
+    "final_placement": "1位",
+    "match_context_note": "直前盤面と選択肢画面から自分ならどれを取るか考えてタップしてください（回答後にプロの選択・盤面文脈からの考察・参考評価・試合概要を表示します）。",
+    "match_recap_after_reveal": "プロは初手プリズムの運命からTrue Damage軸を構築し、中盤でサークレットやジュエルロータスを重ねることで圧倒的な火力を発揮し1位を勝ち取りました。",
+    "source_patch": "19.2b",
+    "is_prev_patch_fallback": false
+  },
+  "matches": [
+    {
+      "match_id": "youtube:0J5t-xz_PvU",
+      "pro": "PommeDeTFTerre",
+      "player_rank": "Set 19 EUW Grandmaster 258 LP (#356)",
+      "player_rank_short": "Set 19 EUW Grandmaster 258 LP",
+      "eligibility_basis": "challenger_gm",
+      "verification_source": "https://tactics.tools/leaderboards/euw",
+      "verified_at": "2026-12-29",
+      "video_title": "Je joue parfaitement l'augment Pain Into Passion ! - TFT Set 19",
+      "video_url": "https://www.youtube.com/watch?v=0J5t-xz_PvU",
+      "final_comp": "5 True Damage 4 Gu Feng（エコー＆セナ★3キャリー）",
+      "final_placement": "1位",
+      "match_context_note": "直前盤面と選択肢画面から自分ならどれを取るか考えてタップしてください（回答後にプロの選択・盤面文脈からの考察・参考評価・試合概要を表示します）。",
+      "match_recap_after_reveal": "プロは初手プリズムの運命からTrue Damage軸を構築し、中盤でサークレットやジュエルロータスを重ねることで圧倒的な火力を発揮し1位を勝ち取りました。",
+      "source_patch": "19.2b",
+      "is_prev_patch_fallback": false
+    }
+  ],
+  "quiz_count": 2,
+  "unusualness_counts": {
+    "珍しい": 1,
+    "文脈依存": 1,
+    "標準": 0
+  },
+  "anti_spoiler_check": {
+    "passed": true,
+    "checked_fields": 23,
+    "checked_answer_aliases_count": 4,
+    "violation_count": 0,
+    "violations": [],
+    "sanitized_actions": [],
+    "rejected_quiz_ids": []
+  },
+  "turning_point_count": 2,
+  "quizzes": [
+    {
+      "quiz_id": "2026-12-29_daily_q01",
+      "order": 1,
+      "match_id": "youtube:0J5t-xz_PvU",
+      "pro": "PommeDeTFTerre",
+      "player_rank": "Set 19 EUW Grandmaster 258 LP (#356)",
+      "player_rank_short": "Set 19 EUW Grandmaster 258 LP",
+      "verification_source": "https://tactics.tools/leaderboards/euw",
+      "final_comp": "5 True Damage 4 Gu Feng（エコー＆セナ★3キャリー）",
+      "final_placement": "1位",
+      "decision_type": "オーグメント選択",
+      "timestamp_sec": 140,
+      "timestamp_label": "02:20",
+      "timestamp_url": "https://www.youtube.com/watch?v=0J5t-xz_PvU&t=140s",
+      "pre_board_note": "選択前の候補フレームが存在しなかったため未添付",
+      "pre_board_verification": {
+        "status": "unavailable_no_visible_board",
+        "visually_verified": true,
+        "note": "選択前の候補フレームが存在しなかったため未添付",
+        "card_start_sec": 142
+      },
+      "situation": {
+        "stage": "2-1",
+        "hp": "100 (8人中1位)",
+        "gold": "10G",
+        "level": "Lv3",
+        "streak": "連勝・初期",
+        "situation_tag": "弱盤面・序盤方針",
+        "board_summary": "初期チャンピオンといくつかの基本素材アイテムを所持し、ここから構成の方向性を決定するステージ2-1の初期盤面。",
+        "lobby_status": "全プレイヤーHP100の序盤戦、ロビー全体のテンポは標準的",
+        "question_prompt": "初手プリズムオーグメントのリロール後、この盤面と進行においてプロが選択したオーグメントはどれか？"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "augment_name": "Prismatic Ticket",
+          "label": "ショップ更新時に一定確率で無料更新が発生する効果"
+        },
+        {
+          "id": "B",
+          "augment_name": "Hedge Fund",
+          "label": "最大利子上限が引き上げられ大量のゴールドを獲得する効果"
+        },
+        {
+          "id": "C",
+          "augment_name": "Prismatic Destiny",
+          "label": "ランダムなプリズムオーグメント1個と少量のゴールドを獲得"
+        }
+      ],
+      "choice_homogeneity": {
+        "lengths": {
+          "A": 24,
+          "B": 27,
+          "C": 28
+        },
+        "min_len": 24,
+        "max_len": 28,
+        "ratio": 1.17,
+        "is_balanced": true
+      },
+      "pro_choice": {
+        "choice_id": "C",
+        "choice_label": "Prismatic Destiny（プリズムの運命）",
+        "rationale": "初手での上振れ要素と即座の経済・追加オーグメントの獲得を狙い、ランダムなプリズム効果によって序盤の構成自由度を大きく広げるためこの選択がなされています。",
+        "evidence_strength": "十分",
+        "evidence_from_screen": [
+          "右上のツールチップに『DESTIN PRISMATIQUE』が表示されている",
+          "左柱のトレイにプリズムオーグメントアイコンが記録されている",
+          "リロール後の最終3択フレームの右側に該当カードが存在する"
+        ]
+      },
+      "correct_choice_id": "C",
+      "unusualness_level": "文脈依存",
+      "unusualness_reason": "経済系やリロール補助系の強力なプリズム選択肢が存在する中で、あえてランダム性を伴うプリズム運命を選択して方向性を模索する点に特徴があります。",
+      "metatft_stats_ref": {
+        "stage": "2-1",
+        "stats_available": true,
+        "catalog_available": true,
+        "source": "MetaTFT Augment Tier List（非公式・手動更新用ローカル表）",
+        "snapshot_patch": "19.2b",
+        "snapshot_updated_at": "2026-12-25",
+        "disclaimer": "※参考評価（MetaTFTティア、非公式）：一般的な評価の目安であり、公式の正解基準ではありません。",
+        "unavailable_reason": "未登録候補（Hedge Fund, Prismatic Destiny）は推測補完せず『ティア不明』として表示",
+        "unusualness_hint": "",
+        "candidates": [
+          {
+            "name": "Prismatic Ticket",
+            "en_name": "Prismatic Ticket",
+            "ja_name": "プリズムチケット",
+            "rarity": "Prismatic",
+            "manual_tags": [
+              "econ"
+            ],
+            "tier": "S",
+            "tier_display": "Sティア",
+            "tier_status": "登録済",
+            "is_picked": false,
+            "stats_status": "取得済"
+          },
+          {
+            "name": "Hedge Fund",
+            "en_name": "Hedge Fund",
+            "ja_name": "ヘッジファンド",
+            "rarity": "Prismatic",
+            "manual_tags": [
+              "econ"
+            ],
+            "tier": null,
+            "tier_display": "ティア不明",
+            "tier_status": "ティア不明",
+            "is_picked": false,
+            "stats_status": "ティア不明"
+          },
+          {
+            "name": "Prismatic Destiny",
+            "en_name": "Prismatic Destiny",
+            "ja_name": "プリズムの運命",
+            "rarity": "Prismatic",
+            "manual_tags": [
+              "econ",
+              "misc"
+            ],
+            "tier": null,
+            "tier_display": "ティア不明",
+            "tier_status": "ティア不明",
+            "is_picked": true,
+            "stats_status": "ティア不明"
+          }
+        ]
+      },
+      "reroll_comparison": {
+        "reroll_detected": true,
+        "pre_reroll_status": "確認済",
+        "pre_reroll_candidates": [
+          "Prismatic Ticket",
+          "The Trait Tree",
+          "Forged In Strength"
+        ],
+        "pre_reroll_frame_sec": 136,
+        "post_reroll_candidates": [
+          "Prismatic Ticket",
+          "Hedge Fund",
+          "Prismatic Destiny"
+        ],
+        "discarded_candidates": [
+          "The Trait Tree",
+          "Forged In Strength"
+        ],
+        "comparison_text": "リロール前：Prismatic Ticket ／ The Trait Tree ／ Forged In Strength → リロール後：Prismatic Ticket ／ Hedge Fund ／ Prismatic Destiny"
+      },
+      "fact_gate_evidence": {
+        "fact_gate_verified": true,
+        "confirmed_augment": "Prismatic Destiny",
+        "final_candidates": [
+          "Prismatic Ticket",
+          "Hedge Fund",
+          "Prismatic Destiny"
+        ],
+        "pre_reroll_candidates": [
+          "Prismatic Ticket",
+          "The Trait Tree",
+          "Forged In Strength"
+        ],
+        "pre_reroll_status": "確認済",
+        "pre_reroll_frame_sec": 136,
+        "selection_frame_sec": 142,
+        "post_pick_frame_sec": 147,
+        "post_pick_evidence": "右上に『DESTIN PRISMATIQUE』(Prismatic Destiny)のツールチップが表示され、左柱トレイにサイコロアイコンおよび付与されたプリズムオーグメントアイコンが記録されている。",
+        "reroll_detected": true,
+        "post_pick_tray_frames": [
+          "late_comp_tray_1810s.jpg",
+          "aug_2_1_after_tray_0172s.jpg",
+          "aug_3_2_after_tray_0656s.jpg"
+        ]
+      },
+      "source_patch": "19.2b",
+      "is_prev_patch_fallback": false,
+      "keyframe_image": {
+        "crop_mode": "augment",
+        "caption": "02:20 | Stage 2-1 オーグメント選択画面"
+      },
+      "pre_board_image": null
+    },
+    {
+      "quiz_id": "2026-12-29_daily_q02",
+      "order": 2,
+      "match_id": "youtube:0J5t-xz_PvU",
+      "pro": "PommeDeTFTerre",
+      "player_rank": "Set 19 EUW Grandmaster 258 LP (#356)",
+      "player_rank_short": "Set 19 EUW Grandmaster 258 LP",
+      "verification_source": "https://tactics.tools/leaderboards/euw",
+      "final_comp": "5 True Damage 4 Gu Feng（エコー＆セナ★3キャリー）",
+      "final_placement": "1位",
+      "decision_type": "オーグメント選択",
+      "timestamp_sec": 624,
+      "timestamp_label": "10:24",
+      "timestamp_url": "https://www.youtube.com/watch?v=0J5t-xz_PvU&t=624s",
+      "pre_board_note": "選択前の候補フレームが存在しなかったため未添付",
+      "pre_board_verification": {
+        "status": "unavailable_no_visible_board",
+        "visually_verified": true,
+        "note": "選択前の候補フレームが存在しなかったため未添付",
+        "card_start_sec": 626
+      },
+      "situation": {
+        "stage": "3-2",
+        "hp": "58 (8人中8位)",
+        "gold": "87G",
+        "level": "Lv6",
+        "streak": "連敗中",
+        "situation_tag": "劣勢・下位反転",
+        "board_summary": "既存2-1オーグメントあり（直前盤面画像参照）。True Damageを中心にシナジーを構成しつつ、HPが大きく削られた状態でステージ3-2の選択を迎えている。",
+        "lobby_status": "上位陣とのHP差があり、リソースを蓄えつつ盤面を急ピッチで強化する必要がある卓状況",
+        "question_prompt": "ステージ3-2の選択において、特定のシナジー拡張と即座の戦力補強を狙ったプロの選択肢はどれか？"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "augment_name": "Luxury Subscription",
+          "label": "数ステージにわたり高コストチャンピオンやゴールドを獲得"
+        },
+        {
+          "id": "B",
+          "augment_name": "True Damage Circlet",
+          "label": "紋章と関連チャンピオンを獲得して特性を大きく強化する"
+        },
+        {
+          "id": "C",
+          "augment_name": "Giant and Mighty",
+          "label": "特定の装備や耐久ステータスを大幅に強化する戦闘系効果"
+        }
+      ],
+      "choice_homogeneity": {
+        "lengths": {
+          "A": 27,
+          "B": 26,
+          "C": 26
+        },
+        "min_len": 26,
+        "max_len": 27,
+        "ratio": 1.04,
+        "is_balanced": true
+      },
+      "pro_choice": {
+        "choice_id": "B",
+        "choice_label": "True Damage Circlet（True Damageのサークレット）",
+        "rationale": "HPが削られた劣勢の状況下で、即座にTrue Damageの特性人数を増やし、キーチャンピオンを直ちに盤面に供給して連敗を止めるために最適な選択肢となっています。",
+        "evidence_strength": "十分",
+        "evidence_from_screen": [
+          "右上のツールチップに『DIADÈME DE TRUE DAMAGE』が表示されている",
+          "左柱のトレイにTrue Damageの紋章アイコンが追加されている",
+          "リロール後の最終3択フレーム中央に該当カードが配置されている"
+        ]
+      },
+      "correct_choice_id": "B",
+      "unusualness_level": "珍しい",
+      "unusualness_reason": "HPが非常に低い危機的な状況において、経済系や汎用戦闘系ではなく特定の特性特化エンブレム・ユニット複合を選択して一気に盤面を立て直すアグレッシブな判断です。",
+      "metatft_stats_ref": {
+        "stage": "3-2",
+        "stats_available": true,
+        "catalog_available": true,
+        "source": "MetaTFT Augment Tier List（非公式・手動更新用ローカル表）",
+        "snapshot_patch": "19.2b",
+        "snapshot_updated_at": "2026-12-25",
+        "disclaimer": "※参考評価（MetaTFTティア、非公式）：一般的な評価の目安であり、公式の正解基準ではありません。",
+        "unavailable_reason": "未登録候補（Luxury Subscription, True Damage Circlet）は推測補完せず『ティア不明』として表示",
+        "unusualness_hint": "",
+        "candidates": [
+          {
+            "name": "Luxury Subscription",
+            "en_name": "Luxury Subscription",
+            "ja_name": "豪華なサブスク",
+            "rarity": "Prismatic",
+            "manual_tags": [
+              "econ",
+              "scaling"
+            ],
+            "tier": null,
+            "tier_display": "ティア不明",
+            "tier_status": "ティア不明",
+            "is_picked": false,
+            "stats_status": "ティア不明"
+          },
+          {
+            "name": "True Damage Circlet",
+            "en_name": "True Damage Circlet",
+            "ja_name": "True Damageのサークレット",
+            "rarity": "Prismatic",
+            "manual_tags": [
+              "items",
+              "trait"
+            ],
+            "tier": null,
+            "tier_display": "ティア不明",
+            "tier_status": "ティア不明",
+            "is_picked": true,
+            "stats_status": "ティア不明"
+          },
+          {
+            "name": "Giant and Mighty",
+            "en_name": "Giant and Mighty",
+            "ja_name": "ジャイアント&マイティ",
+            "rarity": "Prismatic",
+            "manual_tags": [
+              "combat"
+            ],
+            "tier": "A",
+            "tier_display": "Aティア",
+            "tier_status": "登録済",
+            "is_picked": false,
+            "stats_status": "取得済"
+          }
+        ]
+      },
+      "reroll_comparison": {
+        "reroll_detected": true,
+        "pre_reroll_status": "確認済",
+        "pre_reroll_candidates": [
+          "Celestial Blessing III",
+          "True Damage Circlet",
+          "Belt Overflow"
+        ],
+        "pre_reroll_frame_sec": 609,
+        "post_reroll_candidates": [
+          "Luxury Subscription",
+          "True Damage Circlet",
+          "Giant and Mighty"
+        ],
+        "discarded_candidates": [
+          "Celestial Blessing III",
+          "Belt Overflow"
+        ],
+        "comparison_text": "リロール前：Celestial Blessing III ／ True Damage Circlet ／ Belt Overflow → リロール後：Luxury Subscription ／ True Damage Circlet ／ Giant and Mighty"
+      },
+      "fact_gate_evidence": {
+        "fact_gate_verified": true,
+        "confirmed_augment": "True Damage Circlet",
+        "final_candidates": [
+          "Luxury Subscription",
+          "True Damage Circlet",
+          "Giant and Mighty"
+        ],
+        "pre_reroll_candidates": [
+          "Celestial Blessing III",
+          "True Damage Circlet",
+          "Belt Overflow"
+        ],
+        "pre_reroll_status": "確認済",
+        "pre_reroll_frame_sec": 609,
+        "selection_frame_sec": 626,
+        "post_pick_frame_sec": 631,
+        "post_pick_evidence": "画面右上に『DIADÈME DE TRUE DAMAGE』(True Damage Circlet)のツールチップが表示され、左柱トレイにTrue Damage紋章アイコンが追加されている。",
+        "reroll_detected": true,
+        "post_pick_tray_frames": [
+          "late_comp_tray_1810s.jpg",
+          "aug_2_1_after_tray_0172s.jpg",
+          "aug_3_2_after_tray_0656s.jpg"
+        ]
+      },
+      "source_patch": "19.2b",
+      "is_prev_patch_fallback": false,
+      "keyframe_image": {
+        "crop_mode": "augment",
+        "caption": "10:24 | Stage 3-2 オーグメント選択画面"
+      },
+      "pre_board_image": null
+    }
+  ],
+  "turning_points": [
+    {
+      "tp_id": "2026-12-29_youtube:0J5t-xz_PvU_tp01",
+      "order": 1,
+      "match_id": "youtube:0J5t-xz_PvU",
+      "pro": "PommeDeTFTerre",
+      "final_comp": "5 True Damage 4 Gu Feng（エコー＆セナ★3キャリー）",
+      "stage": "2-1",
+      "timestamp_sec": 172,
+      "timestamp_label": "02:52",
+      "timestamp_url": "https://www.youtube.com/watch?v=0J5t-xz_PvU&t=172s",
+      "category": "経済方針転換",
+      "title": "初手プリズムからTrue Damage軸の始動",
+      "state_snapshot": "Lv3 / HP100(1位) / 10G / 連勝",
+      "trigger_before": "初期の配給とプリズム選択によってゲームプランを早期に固める必要があった。",
+      "change_after": "True Damage関連の基盤を作り、連勝を狙うアグレッシブな進行へと移行した。",
+      "keyframe_image": {
+        "crop_mode": "augment",
+        "caption": "02:52 | Stage 2-1 (経済方針転換)"
+      }
+    },
+    {
+      "tp_id": "2026-12-29_youtube:0J5t-xz_PvU_tp02",
+      "order": 2,
+      "match_id": "youtube:0J5t-xz_PvU",
+      "pro": "PommeDeTFTerre",
+      "final_comp": "5 True Damage 4 Gu Feng（エコー＆セナ★3キャリー）",
+      "stage": "3-2",
+      "timestamp_sec": 656,
+      "timestamp_label": "10:56",
+      "timestamp_url": "https://www.youtube.com/watch?v=0J5t-xz_PvU&t=656s",
+      "category": "盤面再構築",
+      "title": "サークレット追加による大幅なボード強化",
+      "state_snapshot": "Lv6 / HP58(8位) / 87G / 連敗中",
+      "trigger_before": "序盤の劣勢でHPが大きく削られており、一気に戦力を補強しなければならない危機的状況だった。",
+      "change_after": "紋章と追加ユニットにより特性が一気に活性化し、反撃の体制が整った。",
+      "keyframe_image": {
+        "crop_mode": "board",
+        "caption": "10:56 | Stage 3-2 (盤面再構築)"
+      }
+    }
+  ]
+}
