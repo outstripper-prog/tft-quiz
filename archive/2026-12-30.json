@@ -1,0 +1,615 @@
+{
+  "schema_version": "3.0",
+  "date": "2026-12-30",
+  "is_daily_digest": false,
+  "is_prev_patch_fallback": false,
+  "fallback_source_patch": "",
+  "ui_config": {
+    "confidence_options": [
+      "自信あり",
+      "やや迷った",
+      "勘"
+    ],
+    "two_stage_reveal": false,
+    "unusualness_levels": [
+      "珍しい",
+      "文脈依存",
+      "標準"
+    ],
+    "hide_match_recap_until_reveal": true
+  },
+  "match": {
+    "match_id": "youtube:9GswpnGymSA",
+    "pro": "yatsuhashi",
+    "player_rank": "Set 19 NA Challenger 624 LP (#67) ／ ZETA DIVISION / TFT Fates 世界大会日本代表・APAC公式大会出場",
+    "player_rank_short": "Set 19 NA Challenger 624 LP",
+    "eligibility_basis": "challenger_gm+tournament_pro",
+    "verification_source": "https://tactics.tools/leaderboards/na / https://liquipedia.net/tft/Yatsuhashi",
+    "verified_at": "2026-12-30",
+    "video_title": "2ステで20G稼ぐ！？ぶっ壊れ最強コンボ「ギャンブラーの剣×カイ＝サ」【yatsuhashi / TFT set19】",
+    "video_url": "https://www.youtube.com/watch?v=9GswpnGymSA",
+    "final_comp": "4トリックショット 3ロック ヴェイン",
+    "final_placement": "1位",
+    "match_context_note": "直前盤面と選択肢画面から自分ならどれを取るか考えてタップしてください（回答後にプロの選択・盤面文脈からの考察・参考評価・試合概要を表示します）。",
+    "match_recap_after_reveal": "序盤の黄金の輝きによるアーティファクト活用と的確なファイターの見習いの選択を経て、最終的に4トリックショット3ロック構成を完成させ見事1位を獲得した試合。",
+    "source_patch": "19.2b",
+    "is_prev_patch_fallback": false
+  },
+  "matches": [
+    {
+      "match_id": "youtube:9GswpnGymSA",
+      "pro": "yatsuhashi",
+      "player_rank": "Set 19 NA Challenger 624 LP (#67) ／ ZETA DIVISION / TFT Fates 世界大会日本代表・APAC公式大会出場",
+      "player_rank_short": "Set 19 NA Challenger 624 LP",
+      "eligibility_basis": "challenger_gm+tournament_pro",
+      "verification_source": "https://tactics.tools/leaderboards/na / https://liquipedia.net/tft/Yatsuhashi",
+      "verified_at": "2026-12-30",
+      "video_title": "2ステで20G稼ぐ！？ぶっ壊れ最強コンボ「ギャンブラーの剣×カイ＝サ」【yatsuhashi / TFT set19】",
+      "video_url": "https://www.youtube.com/watch?v=9GswpnGymSA",
+      "final_comp": "4トリックショット 3ロック ヴェイン",
+      "final_placement": "1位",
+      "match_context_note": "直前盤面と選択肢画面から自分ならどれを取るか考えてタップしてください（回答後にプロの選択・盤面文脈からの考察・参考評価・試合概要を表示します）。",
+      "match_recap_after_reveal": "序盤の黄金の輝きによるアーティファクト活用と的確なファイターの見習いの選択を経て、最終的に4トリックショット3ロック構成を完成させ見事1位を獲得した試合。",
+      "source_patch": "19.2b",
+      "is_prev_patch_fallback": false
+    }
+  ],
+  "quiz_count": 2,
+  "unusualness_counts": {
+    "珍しい": 1,
+    "文脈依存": 1,
+    "標準": 0
+  },
+  "anti_spoiler_check": {
+    "passed": true,
+    "checked_fields": 23,
+    "checked_answer_aliases_count": 4,
+    "violation_count": 0,
+    "violations": [],
+    "sanitized_actions": [],
+    "rejected_quiz_ids": []
+  },
+  "turning_point_count": 2,
+  "quizzes": [
+    {
+      "quiz_id": "2026-12-30_daily_q01",
+      "order": 1,
+      "match_id": "youtube:9GswpnGymSA",
+      "pro": "yatsuhashi",
+      "player_rank": "Set 19 NA Challenger 624 LP (#67) ／ ZETA DIVISION / TFT Fates 世界大会日本代表・APAC公式大会出場",
+      "player_rank_short": "Set 19 NA Challenger 624 LP",
+      "verification_source": "https://tactics.tools/leaderboards/na / https://liquipedia.net/tft/Yatsuhashi",
+      "final_comp": "4トリックショット 3ロック ヴェイン",
+      "final_placement": "1位",
+      "decision_type": "オーグメント選択",
+      "timestamp_sec": 71,
+      "timestamp_label": "01:11",
+      "timestamp_url": "https://www.youtube.com/watch?v=9GswpnGymSA&t=71s",
+      "pre_board_note": "",
+      "pre_board_verification": {
+        "status": "visible",
+        "visually_verified": true,
+        "selected_sec": 46,
+        "visible_board_unit_count": 3,
+        "items_and_positioning_readable": true,
+        "reason": "盤面の駒とアイテムが十分に確認可能",
+        "checked_candidates": [
+          {
+            "sec": 43,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 3,
+            "reason": "戦闘中または通常時の盤面で、駒の配置とアイテムが確認できる"
+          },
+          {
+            "sec": 46,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 3,
+            "reason": "盤面の駒とアイテムが十分に確認可能"
+          },
+          {
+            "sec": 48,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 3,
+            "reason": "右側に大きなUI情報ウィンドウが重なっており不合格"
+          },
+          {
+            "sec": 52,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 3,
+            "reason": "戦闘中の様子だが盤面上の駒は確認可能"
+          },
+          {
+            "sec": 54,
+            "visible": false,
+            "portal_or_empty": true,
+            "units": 0,
+            "reason": "戦闘終了後のポータル吸い込み演出で盤上が空になっている"
+          },
+          {
+            "sec": 56,
+            "visible": false,
+            "portal_or_empty": true,
+            "units": 0,
+            "reason": "ポータルにより自陣盤面が空になっている"
+          },
+          {
+            "sec": 64,
+            "visible": false,
+            "portal_or_empty": true,
+            "units": 0,
+            "reason": "ステージ2-1移行直後で盤上が空"
+          },
+          {
+            "sec": 66,
+            "visible": false,
+            "portal_or_empty": true,
+            "units": 0,
+            "reason": "ステージ2-1でまだ盤面に駒が戻っていない"
+          }
+        ],
+        "card_start_sec": 49
+      },
+      "situation": {
+        "stage": "2-1",
+        "hp": "100 (8人中1位タイ)",
+        "gold": "1G",
+        "level": "Lv3",
+        "streak": "開始時",
+        "situation_tag": "弱盤面・序盤方針",
+        "board_summary": "既存2-1オーグメントあり（直前盤面画像参照）",
+        "lobby_status": "全員100HPの静かな立ち上がり",
+        "question_prompt": "ステージ2-1のオーグメント選択肢において、リロール後の3択の中からプロが実際に選択したものはどれか？"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "augment_name": "黄金の輝き",
+          "label": "ゴールド生成アーティファクトを1個選択する。「磁力式除去装置」を1個獲得する。"
+        },
+        {
+          "id": "B",
+          "augment_name": "俺だけレベルアップ",
+          "label": "次の5回の対戦で、味方のサイズが1になるが、ステータスが増加しキルで経験値を得る。"
+        },
+        {
+          "id": "C",
+          "augment_name": "叩きつけ",
+          "label": "ランダムな素材アイテムとゴールドを獲得し、特定の戦闘ボーナスを得る。"
+        }
+      ],
+      "choice_homogeneity": {
+        "lengths": {
+          "A": 39,
+          "B": 41,
+          "C": 34
+        },
+        "min_len": 34,
+        "max_len": 41,
+        "ratio": 1.21,
+        "is_balanced": true
+      },
+      "pro_choice": {
+        "choice_id": "A",
+        "choice_label": "黄金の輝き",
+        "rationale": "初期のアイテムや盤面の状況から、早期に強力なアーティファクトを獲得して経済と戦闘力を両立させるため選択された。",
+        "evidence_strength": "限定的",
+        "evidence_from_screen": [
+          "取得後トレイ拡大表示（01:15）にて黄金の輝きアイコンを確認",
+          "直後にアーティファクト金床の選択肢が出現"
+        ]
+      },
+      "correct_choice_id": "A",
+      "unusualness_level": "文脈依存",
+      "unusualness_reason": "アーティファクトの引きや序盤の連勝・連敗戦略に大きく依存する選択。",
+      "metatft_stats_ref": {
+        "stage": "2-1",
+        "stats_available": true,
+        "catalog_available": true,
+        "source": "MetaTFT Augment Tier List（非公式・手動更新用ローカル表）",
+        "snapshot_patch": "19.2b",
+        "snapshot_updated_at": "2026-12-25",
+        "disclaimer": "※参考評価（MetaTFTティア、非公式）：一般的な評価の目安であり、公式の正解基準ではありません。",
+        "unavailable_reason": "未登録候補（俺だけレベルアップ, 叩きつけ）は推測補完せず『ティア不明』として表示",
+        "unusualness_hint": "",
+        "candidates": [
+          {
+            "name": "黄金の輝き",
+            "en_name": "All That Shimmers",
+            "ja_name": "黄金の輝き",
+            "rarity": "Gold",
+            "manual_tags": [
+              "items",
+              "econ"
+            ],
+            "tier": "S",
+            "tier_display": "Sティア",
+            "tier_status": "登録済",
+            "is_picked": true,
+            "stats_status": "取得済"
+          },
+          {
+            "name": "俺だけレベルアップ",
+            "en_name": "Solo Leveling",
+            "ja_name": "俺だけレベルアップ",
+            "rarity": "Gold",
+            "manual_tags": [
+              "combat",
+              "econ",
+              "misc"
+            ],
+            "tier": null,
+            "tier_display": "ティア不明",
+            "tier_status": "ティア不明",
+            "is_picked": false,
+            "stats_status": "ティア不明"
+          },
+          {
+            "name": "叩きつけ",
+            "en_name": "Slammin'",
+            "ja_name": "叩きつけ",
+            "rarity": "Gold",
+            "manual_tags": [
+              "items",
+              "econ"
+            ],
+            "tier": null,
+            "tier_display": "ティア不明",
+            "tier_status": "ティア不明",
+            "is_picked": false,
+            "stats_status": "ティア不明"
+          }
+        ]
+      },
+      "reroll_comparison": {
+        "reroll_detected": true,
+        "pre_reroll_status": "確認済",
+        "pre_reroll_candidates": [
+          "インフィニティの守護",
+          "チャンピオン投下",
+          "トレードセクター"
+        ],
+        "pre_reroll_frame_sec": 68,
+        "post_reroll_candidates": [
+          "黄金の輝き",
+          "俺だけレベルアップ",
+          "叩きつけ"
+        ],
+        "discarded_candidates": [
+          "インフィニティの守護",
+          "チャンピオン投下",
+          "トレードセクター"
+        ],
+        "comparison_text": "リロール前：インフィニティの守護 ／ チャンピオン投下 ／ トレードセクター → リロール後：黄金の輝き ／ 俺だけレベルアップ ／ 叩きつけ"
+      },
+      "fact_gate_evidence": {
+        "fact_gate_verified": true,
+        "confirmed_augment": "黄金の輝き",
+        "final_candidates": [
+          "黄金の輝き",
+          "俺だけレベルアップ",
+          "叩きつけ"
+        ],
+        "pre_reroll_candidates": [
+          "インフィニティの守護",
+          "チャンピオン投下",
+          "トレードセクター"
+        ],
+        "pre_reroll_status": "確認済",
+        "pre_reroll_frame_sec": 68,
+        "selection_frame_sec": 71,
+        "post_pick_frame_sec": 75,
+        "post_pick_evidence": "取得後トレイ拡大表示（01:15）にて『黄金の輝き』のアイコン（金床とコイン）を確認。また直後にアーティファクト金床の選択肢が出現。",
+        "reroll_detected": true,
+        "post_pick_tray_frames": [
+          "late_comp_tray_1180s.jpg",
+          "aug_2_1_verified_post_tray_0075s.jpg",
+          "aug_3_2_verified_post_tray_0436s.jpg"
+        ]
+      },
+      "source_patch": "19.2b",
+      "is_prev_patch_fallback": false,
+      "keyframe_image": {
+        "crop_mode": "augment",
+        "caption": "01:11 | Stage 2-1 オーグメント選択画面"
+      },
+      "pre_board_image": {
+        "crop_mode": "board",
+        "timestamp_sec": 46,
+        "timestamp_label": "00:46",
+        "caption": "00:46 | Stage 2-1 直前盤面（配置・ベンチ・装備・経済・HP）"
+      }
+    },
+    {
+      "quiz_id": "2026-12-30_daily_q02",
+      "order": 2,
+      "match_id": "youtube:9GswpnGymSA",
+      "pro": "yatsuhashi",
+      "player_rank": "Set 19 NA Challenger 624 LP (#67) ／ ZETA DIVISION / TFT Fates 世界大会日本代表・APAC公式大会出場",
+      "player_rank_short": "Set 19 NA Challenger 624 LP",
+      "verification_source": "https://tactics.tools/leaderboards/na / https://liquipedia.net/tft/Yatsuhashi",
+      "final_comp": "4トリックショット 3ロック ヴェイン",
+      "final_placement": "1位",
+      "decision_type": "オーグメント選択",
+      "timestamp_sec": 431,
+      "timestamp_label": "07:11",
+      "timestamp_url": "https://www.youtube.com/watch?v=9GswpnGymSA&t=431s",
+      "pre_board_note": "",
+      "pre_board_verification": {
+        "status": "visible",
+        "visually_verified": true,
+        "selected_sec": 428,
+        "visible_board_unit_count": 5,
+        "items_and_positioning_readable": true,
+        "reason": "ラウンド終了後の自陣盤面。中央にレベルアップ表示があるが、全チャンピオンと装備が明確に見えている。",
+        "checked_candidates": [
+          {
+            "sec": 394,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 5,
+            "reason": "戦闘中の自陣盤面であり、チャンピオンの配置と装備が明確に確認できる。"
+          },
+          {
+            "sec": 398,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 5,
+            "reason": "戦闘中の自陣盤面であり、チャンピオンが視認可能。"
+          },
+          {
+            "sec": 402,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 5,
+            "reason": "戦闘中の自陣盤面であり、ユニットとアイテムが確認できる。"
+          },
+          {
+            "sec": 405,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 5,
+            "reason": "戦闘中の自陣盤面。スキルエフェクトがあるものの配置と装備は読み取れる。"
+          },
+          {
+            "sec": 408,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 4,
+            "reason": "戦闘継続中、自陣盤面のユニットとアイテムが確認可能。"
+          },
+          {
+            "sec": 412,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 4,
+            "reason": "戦闘終盤の自陣盤面、ユニットと装備が確認できる。"
+          },
+          {
+            "sec": 417,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 4,
+            "reason": "戦闘終了直後の自陣盤面。右側にダメージ統計UIが出ているが盤面の駒と装備は完全に視認可能。"
+          },
+          {
+            "sec": 428,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 5,
+            "reason": "ラウンド終了後の自陣盤面。中央にレベルアップ表示があるが、全チャンピオンと装備が明確に見えている。"
+          }
+        ],
+        "card_start_sec": 418
+      },
+      "situation": {
+        "stage": "3-2",
+        "hp": "71 (8人中7位)",
+        "gold": "約24G",
+        "level": "Lv5 / Lv6",
+        "streak": "連敗中",
+        "situation_tag": "劣勢・下位反転",
+        "board_summary": "既存2-1オーグメントあり（直前盤面画像参照）",
+        "lobby_status": "上位陣はHP100を維持、下位での削り合い",
+        "question_prompt": "ステージ3-2のオーグメント選択肢において、リロール後の3択の中からプロが実際に選択したものはどれか？"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "augment_name": "ローリングデイズ",
+          "label": "10回分のショップ無料リロールを獲得する。"
+        },
+        {
+          "id": "B",
+          "augment_name": "小さな福袋",
+          "label": "ランダムな素材アイテムを2個獲得する。"
+        },
+        {
+          "id": "C",
+          "augment_name": "ファイターの見習い",
+          "label": "「スパーリンググローブ」を1個獲得する。対戦を3回行ったあと、「チェインベスト」を1個獲得する。"
+        }
+      ],
+      "choice_homogeneity": {
+        "lengths": {
+          "A": 21,
+          "B": 19,
+          "C": 48
+        },
+        "min_len": 19,
+        "max_len": 48,
+        "ratio": 2.53,
+        "is_balanced": false
+      },
+      "pro_choice": {
+        "choice_id": "C",
+        "choice_label": "ファイターの見習い",
+        "rationale": "HPが削れており、中盤以降の耐久力とアイテム拡張を確実に補うために選択された。",
+        "evidence_strength": "十分",
+        "evidence_from_screen": [
+          "取得後トレイ拡大表示（07:16）にてファイターの見習いアイコンを確認",
+          "終盤トレイ2枠目での保持を確認"
+        ]
+      },
+      "correct_choice_id": "C",
+      "unusualness_level": "珍しい",
+      "unusualness_reason": "一般的な高ティア評価のオーグメントよりも、現在のアイテム不足や耐久補強を優先した実戦的な選択。",
+      "metatft_stats_ref": {
+        "stage": "3-2",
+        "stats_available": true,
+        "catalog_available": true,
+        "source": "MetaTFT Augment Tier List（非公式・手動更新用ローカル表）",
+        "snapshot_patch": "19.2b",
+        "snapshot_updated_at": "2026-12-25",
+        "disclaimer": "※参考評価（MetaTFTティア、非公式）：一般的な評価の目安であり、公式の正解基準ではありません。",
+        "unavailable_reason": "",
+        "unusualness_hint": "参考ティア表では ローリングデイズ（Sティア）が上位評価だが、プロは ファイターの見習い（Aティア）を選択",
+        "candidates": [
+          {
+            "name": "ローリングデイズ",
+            "en_name": "Rolling For Days",
+            "ja_name": "ローリングデイズ",
+            "rarity": "Silver",
+            "manual_tags": [
+              "econ"
+            ],
+            "tier": "S",
+            "tier_display": "Sティア",
+            "tier_status": "登録済",
+            "is_picked": false,
+            "stats_status": "取得済"
+          },
+          {
+            "name": "小さな福袋",
+            "en_name": "Small Grab Bag",
+            "ja_name": "小さな福袋",
+            "rarity": "Silver",
+            "manual_tags": [
+              "items"
+            ],
+            "tier": "S",
+            "tier_display": "Sティア",
+            "tier_status": "登録済",
+            "is_picked": false,
+            "stats_status": "取得済"
+          },
+          {
+            "name": "ファイターの見習い",
+            "en_name": "Fighter Apprentice",
+            "ja_name": "ファイターの見習い",
+            "rarity": "Silver",
+            "manual_tags": [
+              "items"
+            ],
+            "tier": "A",
+            "tier_display": "Aティア",
+            "tier_status": "登録済",
+            "is_picked": true,
+            "stats_status": "取得済"
+          }
+        ]
+      },
+      "reroll_comparison": {
+        "reroll_detected": true,
+        "pre_reroll_status": "確認済",
+        "pre_reroll_candidates": [
+          "ツインガーディアン",
+          "小さな福袋",
+          "ファイターの見習い"
+        ],
+        "pre_reroll_frame_sec": 429,
+        "post_reroll_candidates": [
+          "ローリングデイズ",
+          "小さな福袋",
+          "ファイターの見習い"
+        ],
+        "discarded_candidates": [
+          "ツインガーディアン"
+        ],
+        "comparison_text": "リロール前：ツインガーディアン ／ 小さな福袋 ／ ファイターの見習い → リロール後：ローリングデイズ ／ 小さな福袋 ／ ファイターの見習い"
+      },
+      "fact_gate_evidence": {
+        "fact_gate_verified": true,
+        "confirmed_augment": "ファイターの見習い",
+        "final_candidates": [
+          "ローリングデイズ",
+          "小さな福袋",
+          "ファイターの見習い"
+        ],
+        "pre_reroll_candidates": [
+          "ツインガーディアン",
+          "小さな福袋",
+          "ファイターの見習い"
+        ],
+        "pre_reroll_status": "確認済",
+        "pre_reroll_frame_sec": 429,
+        "selection_frame_sec": 431,
+        "post_pick_frame_sec": 436,
+        "post_pick_evidence": "取得後トレイ拡大表示（07:16）および終盤トレイ2枠目にて『ファイターの見習い』のアイコン（チェインベストとグローブの意匠）を確認。",
+        "reroll_detected": true,
+        "post_pick_tray_frames": [
+          "late_comp_tray_1180s.jpg",
+          "aug_2_1_verified_post_tray_0075s.jpg",
+          "aug_3_2_verified_post_tray_0436s.jpg"
+        ]
+      },
+      "source_patch": "19.2b",
+      "is_prev_patch_fallback": false,
+      "keyframe_image": {
+        "crop_mode": "augment",
+        "caption": "07:11 | Stage 3-2 オーグメント選択画面"
+      },
+      "pre_board_image": {
+        "crop_mode": "board",
+        "timestamp_sec": 428,
+        "timestamp_label": "07:08",
+        "caption": "07:08 | Stage 3-2 直前盤面（配置・ベンチ・装備・経済・HP）"
+      }
+    }
+  ],
+  "turning_points": [
+    {
+      "tp_id": "2026-12-30_youtube:9GswpnGymSA_tp01",
+      "order": 1,
+      "match_id": "youtube:9GswpnGymSA",
+      "pro": "yatsuhashi",
+      "final_comp": "4トリックショット 3ロック ヴェイン",
+      "stage": "2-1",
+      "timestamp_sec": 71,
+      "timestamp_label": "01:11",
+      "timestamp_url": "https://www.youtube.com/watch?v=9GswpnGymSA&t=71s",
+      "category": "経済方針転換",
+      "title": "黄金の輝きによるアーティファクト確保",
+      "state_snapshot": "Lv3 / HP100 / 1G / 開始時",
+      "trigger_before": "序盤の方向性を決める最初のオーグメント選択",
+      "change_after": "強力なアーティファクトと除去装置を得て、戦闘力とアイテム運用の柔軟性が向上",
+      "keyframe_image": {
+        "crop_mode": "augment",
+        "caption": "01:11 | Stage 2-1 (経済方針転換)"
+      }
+    },
+    {
+      "tp_id": "2026-12-30_youtube:9GswpnGymSA_tp02",
+      "order": 2,
+      "match_id": "youtube:9GswpnGymSA",
+      "pro": "yatsuhashi",
+      "final_comp": "4トリックショット 3ロック ヴェイン",
+      "stage": "3-2",
+      "timestamp_sec": 431,
+      "timestamp_label": "07:11",
+      "timestamp_url": "https://www.youtube.com/watch?v=9GswpnGymSA&t=431s",
+      "category": "盤面再構築",
+      "title": "ファイターの見習いによる耐久補強",
+      "state_snapshot": "Lv5 / HP71 / 24G / 連敗中",
+      "trigger_before": "中盤戦に向けてHPが削れており、アイテムと前衛の強化が急務であった",
+      "change_after": "スパーリンググローブとチェインベストの予約により、アイテムの自由度が上がり盤面が安定",
+      "keyframe_image": {
+        "crop_mode": "augment",
+        "caption": "07:11 | Stage 3-2 (盤面再構築)"
+      }
+    }
+  ]
+}
