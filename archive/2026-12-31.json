@@ -1,0 +1,582 @@
+{
+  "schema_version": "3.0",
+  "date": "2026-12-31",
+  "is_daily_digest": false,
+  "is_prev_patch_fallback": false,
+  "fallback_source_patch": "",
+  "ui_config": {
+    "confidence_options": [
+      "自信あり",
+      "やや迷った",
+      "勘"
+    ],
+    "two_stage_reveal": false,
+    "unusualness_levels": [
+      "珍しい",
+      "文脈依存",
+      "標準"
+    ],
+    "hide_match_recap_until_reveal": true
+  },
+  "match": {
+    "match_id": "youtube:8egziL8YLig",
+    "pro": "Emilyywang",
+    "player_rank": "Set 19 NA Challenger 524 LP (#107) ／ NA公式大会出場プロ（Team Liquid等）",
+    "player_rank_short": "Set 19 NA Challenger 524 LP",
+    "eligibility_basis": "challenger_gm+tournament_pro",
+    "verification_source": "https://tactics.tools/leaderboards/na / https://liquipedia.net/tft/Emilyywang",
+    "verified_at": "2026-12-31",
+    "video_title": "This Might Be THE MOST VILE Alistar Board Yet",
+    "video_url": "https://www.youtube.com/watch?v=8egziL8YLig",
+    "final_comp": "3 Rock 2 Jazz オーロラ キャリー",
+    "final_placement": "1位",
+    "match_context_note": "直前盤面と選択肢画面から自分ならどれを取るか考えてタップしてください（回答後にプロの選択・盤面文脈からの考察・参考評価・試合概要を表示します）。",
+    "match_recap_after_reveal": "序盤のLiving Forgeから強力なアーティファクトと経済系オーグメントを重ね、安定した進行からオーロラを軸としたジャズ・ロック構成で見事に1位を獲得した試合。",
+    "source_patch": "19.2b",
+    "is_prev_patch_fallback": false
+  },
+  "matches": [
+    {
+      "match_id": "youtube:8egziL8YLig",
+      "pro": "Emilyywang",
+      "player_rank": "Set 19 NA Challenger 524 LP (#107) ／ NA公式大会出場プロ（Team Liquid等）",
+      "player_rank_short": "Set 19 NA Challenger 524 LP",
+      "eligibility_basis": "challenger_gm+tournament_pro",
+      "verification_source": "https://tactics.tools/leaderboards/na / https://liquipedia.net/tft/Emilyywang",
+      "verified_at": "2026-12-31",
+      "video_title": "This Might Be THE MOST VILE Alistar Board Yet",
+      "video_url": "https://www.youtube.com/watch?v=8egziL8YLig",
+      "final_comp": "3 Rock 2 Jazz オーロラ キャリー",
+      "final_placement": "1位",
+      "match_context_note": "直前盤面と選択肢画面から自分ならどれを取るか考えてタップしてください（回答後にプロの選択・盤面文脈からの考察・参考評価・試合概要を表示します）。",
+      "match_recap_after_reveal": "序盤のLiving Forgeから強力なアーティファクトと経済系オーグメントを重ね、安定した進行からオーロラを軸としたジャズ・ロック構成で見事に1位を獲得した試合。",
+      "source_patch": "19.2b",
+      "is_prev_patch_fallback": false
+    }
+  ],
+  "quiz_count": 2,
+  "unusualness_counts": {
+    "珍しい": 1,
+    "文脈依存": 1,
+    "標準": 0
+  },
+  "anti_spoiler_check": {
+    "passed": true,
+    "checked_fields": 23,
+    "checked_answer_aliases_count": 8,
+    "violation_count": 0,
+    "violations": [],
+    "sanitized_actions": [],
+    "rejected_quiz_ids": []
+  },
+  "turning_point_count": 2,
+  "quizzes": [
+    {
+      "quiz_id": "2026-12-31_daily_q01",
+      "order": 1,
+      "match_id": "youtube:8egziL8YLig",
+      "pro": "Emilyywang",
+      "player_rank": "Set 19 NA Challenger 524 LP (#107) ／ NA公式大会出場プロ（Team Liquid等）",
+      "player_rank_short": "Set 19 NA Challenger 524 LP",
+      "verification_source": "https://tactics.tools/leaderboards/na / https://liquipedia.net/tft/Emilyywang",
+      "final_comp": "3 Rock 2 Jazz オーロラ キャリー",
+      "final_placement": "1位",
+      "decision_type": "オーグメント選択",
+      "timestamp_sec": 586,
+      "timestamp_label": "09:46",
+      "timestamp_url": "https://www.youtube.com/watch?v=8egziL8YLig&t=586s",
+      "pre_board_note": "",
+      "pre_board_verification": {
+        "status": "visible",
+        "visually_verified": true,
+        "selected_sec": 556,
+        "visible_board_unit_count": 4,
+        "items_and_positioning_readable": true,
+        "reason": "戦闘中のため自陣の駒が配置されている。",
+        "checked_candidates": [
+          {
+            "sec": 549,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 4,
+            "reason": "戦闘中で自陣の駒や装備が明確に視認できる。"
+          },
+          {
+            "sec": 553,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 4,
+            "reason": "戦闘中で自陣の盤面と駒がよく見えている。"
+          },
+          {
+            "sec": 556,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 4,
+            "reason": "戦闘中のため自陣の駒が配置されている。"
+          },
+          {
+            "sec": 559,
+            "visible": false,
+            "portal_or_empty": true,
+            "units": 0,
+            "reason": "戦闘終了後に駒がポータルに吸い込まれて空盤面になっている。"
+          },
+          {
+            "sec": 561,
+            "visible": false,
+            "portal_or_empty": true,
+            "units": 0,
+            "reason": "ポータルに吸い込まれた後の空盤面状態。"
+          },
+          {
+            "sec": 563,
+            "visible": false,
+            "portal_or_empty": true,
+            "units": 0,
+            "reason": "ポータルによる移動演出中で自陣盤面が空。"
+          },
+          {
+            "sec": 565,
+            "visible": false,
+            "portal_or_empty": true,
+            "units": 0,
+            "reason": "まだ自陣盤面に駒が戻っていない空の状態。"
+          },
+          {
+            "sec": 567,
+            "visible": false,
+            "portal_or_empty": true,
+            "units": 0,
+            "reason": "ラウンド終了後の移動中で自陣盤面が空。"
+          }
+        ],
+        "card_start_sec": 569
+      },
+      "situation": {
+        "stage": "3-2",
+        "hp": "96 (8人中2位)",
+        "gold": "40G",
+        "level": "Lv5",
+        "streak": "連勝中",
+        "situation_tag": "接戦卓・高シナジー転換",
+        "board_summary": "既存2-1オーグメントあり（直前盤面画像参照）。ハートスチールやアイオニックスパークを組み込んだ盤面。",
+        "lobby_status": "上位陣のHPが高く接戦状態",
+        "question_prompt": "ステージ3-2のオーグメント選択で、プロが選択したのはどれか？"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "augment_name": "Nesting Anvils",
+          "label": "アーティファクト金床を獲得し開封後にコンポーネント金床とゴールドを得る"
+        },
+        {
+          "id": "B",
+          "augment_name": "Prismatic Destiny+",
+          "label": "ランダムなプリズムオーグメントと一定のゴールドを獲得する"
+        },
+        {
+          "id": "C",
+          "augment_name": "Luxury Subscription",
+          "label": "高コストチャンピオンとゴールド入りのパッケージを複数回にわたり獲得する"
+        }
+      ],
+      "choice_homogeneity": {
+        "lengths": {
+          "A": 35,
+          "B": 28,
+          "C": 35
+        },
+        "min_len": 28,
+        "max_len": 35,
+        "ratio": 1.25,
+        "is_balanced": true
+      },
+      "pro_choice": {
+        "choice_id": "B",
+        "choice_label": "Prismatic Destiny+",
+        "rationale": "連勝を維持しつつ更なる上振れを狙うため、プリズムオーグメントを追加で獲得する選択を取っている。",
+        "evidence_strength": "十分",
+        "evidence_from_screen": [
+          "左柱トレイ2番目にPrismatic Destiny+のアイコンが確認できる",
+          "追加のプリズムオーグメント効果が有効化されている"
+        ]
+      },
+      "correct_choice_id": "B",
+      "unusualness_level": "珍しい",
+      "unusualness_reason": "金床やサブスクリプションといった堅実なリソース系ではなく、ランダム要素を含むプリズムオーグメントで爆発力を狙うアグレッシブな選択。",
+      "metatft_stats_ref": {
+        "stage": "3-2",
+        "stats_available": true,
+        "catalog_available": true,
+        "source": "MetaTFT Augment Tier List（非公式・手動更新用ローカル表）",
+        "snapshot_patch": "19.2b",
+        "snapshot_updated_at": "2026-12-25",
+        "disclaimer": "※参考評価（MetaTFTティア、非公式）：一般的な評価の目安であり、公式の正解基準ではありません。",
+        "unavailable_reason": "未登録候補（Nesting Anvils, Luxury Subscription）は推測補完せず『ティア不明』として表示",
+        "unusualness_hint": "",
+        "candidates": [
+          {
+            "name": "Nesting Anvils",
+            "en_name": "Nesting Anvils",
+            "ja_name": "入れ子の金床",
+            "rarity": "Prismatic",
+            "manual_tags": [
+              "items",
+              "econ"
+            ],
+            "tier": null,
+            "tier_display": "ティア不明",
+            "tier_status": "ティア不明",
+            "is_picked": false,
+            "stats_status": "ティア不明"
+          },
+          {
+            "name": "Prismatic Destiny+",
+            "en_name": "Prismatic Destiny+",
+            "ja_name": "プリズムの運命+",
+            "rarity": "Prismatic",
+            "manual_tags": [
+              "econ",
+              "misc"
+            ],
+            "tier": "C",
+            "tier_display": "Cティア",
+            "tier_status": "登録済",
+            "is_picked": true,
+            "stats_status": "取得済"
+          },
+          {
+            "name": "Luxury Subscription",
+            "en_name": "Luxury Subscription",
+            "ja_name": "豪華なサブスク",
+            "rarity": "Prismatic",
+            "manual_tags": [
+              "econ",
+              "scaling"
+            ],
+            "tier": null,
+            "tier_display": "ティア不明",
+            "tier_status": "ティア不明",
+            "is_picked": false,
+            "stats_status": "ティア不明"
+          }
+        ]
+      },
+      "reroll_comparison": {
+        "reroll_detected": false,
+        "pre_reroll_status": "リロールなし",
+        "pre_reroll_candidates": [],
+        "pre_reroll_frame_sec": -1,
+        "post_reroll_candidates": [
+          "Nesting Anvils",
+          "Prismatic Destiny+",
+          "Luxury Subscription"
+        ],
+        "discarded_candidates": [],
+        "comparison_text": ""
+      },
+      "fact_gate_evidence": {
+        "fact_gate_verified": true,
+        "confirmed_augment": "Prismatic Destiny+",
+        "final_candidates": [
+          "Nesting Anvils",
+          "Prismatic Destiny+",
+          "Luxury Subscription"
+        ],
+        "pre_reroll_candidates": [],
+        "pre_reroll_status": "リロールなし",
+        "pre_reroll_frame_sec": -1,
+        "selection_frame_sec": 586,
+        "post_pick_frame_sec": 591,
+        "post_pick_evidence": "左柱トレイ2番目にPrismatic Destiny+のサイコロアイコンが表示され、その効果によりランダムなプリズムオーグメントが3番目に追加されている",
+        "reroll_detected": false,
+        "post_pick_tray_frames": [
+          "late_comp_tray_1285s.jpg",
+          "aug_2_1_verified_post_tray_0131s.jpg",
+          "aug_3_2_verified_post_tray_0591s.jpg"
+        ]
+      },
+      "source_patch": "19.2b",
+      "is_prev_patch_fallback": false,
+      "keyframe_image": {
+        "crop_mode": "augment",
+        "caption": "09:46 | Stage 3-2 オーグメント選択画面"
+      },
+      "pre_board_image": {
+        "crop_mode": "board",
+        "timestamp_sec": 556,
+        "timestamp_label": "09:16",
+        "caption": "09:16 | Stage 3-2 直前盤面（配置・ベンチ・装備・経済・HP）"
+      }
+    },
+    {
+      "quiz_id": "2026-12-31_daily_q02",
+      "order": 2,
+      "match_id": "youtube:8egziL8YLig",
+      "pro": "Emilyywang",
+      "player_rank": "Set 19 NA Challenger 524 LP (#107) ／ NA公式大会出場プロ（Team Liquid等）",
+      "player_rank_short": "Set 19 NA Challenger 524 LP",
+      "verification_source": "https://tactics.tools/leaderboards/na / https://liquipedia.net/tft/Emilyywang",
+      "final_comp": "3 Rock 2 Jazz オーロラ キャリー",
+      "final_placement": "1位",
+      "decision_type": "オーグメント選択",
+      "timestamp_sec": 938,
+      "timestamp_label": "15:38",
+      "timestamp_url": "https://www.youtube.com/watch?v=8egziL8YLig&t=938s",
+      "pre_board_note": "",
+      "pre_board_verification": {
+        "status": "visible",
+        "visually_verified": true,
+        "selected_sec": 890,
+        "visible_board_unit_count": 3,
+        "items_and_positioning_readable": true,
+        "reason": "盤面チャンピオンと配置、アイテムが明確に確認できる合格フレーム",
+        "checked_candidates": [
+          {
+            "sec": 884,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 6,
+            "reason": "オーグメント選択カードが盤面中央を大きく覆っているため不合格"
+          },
+          {
+            "sec": 890,
+            "visible": true,
+            "portal_or_empty": false,
+            "units": 3,
+            "reason": "盤面チャンピオンと配置、アイテムが明確に確認できる合格フレーム"
+          },
+          {
+            "sec": 908,
+            "visible": false,
+            "portal_or_empty": true,
+            "units": 0,
+            "reason": "戦闘中のため自陣盤面のメインユニットがいないか戦闘フェーズ"
+          },
+          {
+            "sec": 912,
+            "visible": false,
+            "portal_or_empty": true,
+            "units": 0,
+            "reason": "戦闘フェーズ中であり直前盤面としては不適切"
+          },
+          {
+            "sec": 916,
+            "visible": false,
+            "portal_or_empty": true,
+            "units": 0,
+            "reason": "戦闘フェーズ中のフレーム"
+          }
+        ],
+        "card_start_sec": 932
+      },
+      "situation": {
+        "stage": "4-2",
+        "hp": "53 (8人中5位)",
+        "gold": "82G",
+        "level": "Lv7",
+        "streak": "連敗中",
+        "situation_tag": "劣勢・下位反転",
+        "board_summary": "既存オーグメント複数保持。ゴールドを多く抱え、レベルアップや構成変更の準備を進めている状態。",
+        "lobby_status": "HPが削られており後半に向けた立て直しが急務",
+        "question_prompt": "ステージ4-2のオーグメント選択で、プロが選択したのはどれか？"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "augment_name": "Call To Chaos",
+          "label": "強力でランダムな報酬のパッケージを獲得する"
+        },
+        {
+          "id": "B",
+          "augment_name": "Invested++",
+          "label": "大量のゴールドを獲得し高所持金に応じて毎ラウンドショップリロールを得る"
+        },
+        {
+          "id": "C",
+          "augment_name": "Hold the Line",
+          "label": "前衛ユニット数に応じて後衛のAPとADを強化する"
+        }
+      ],
+      "choice_homogeneity": {
+        "lengths": {
+          "A": 21,
+          "B": 35,
+          "C": 24
+        },
+        "min_len": 21,
+        "max_len": 35,
+        "ratio": 1.67,
+        "is_balanced": false
+      },
+      "pro_choice": {
+        "choice_id": "B",
+        "choice_label": "Invested++",
+        "rationale": "すでに十分なゴールドを保有している経済状況を活かし、大量の追加ゴールドと毎ラウンドのリロール回数を獲得して一気に盤面を強化する狙い。",
+        "evidence_strength": "十分",
+        "evidence_from_screen": [
+          "左柱トレイ末尾にInvested++のアイコンが確認できる",
+          "画面上に多額のゴールドがドロップしている"
+        ]
+      },
+      "correct_choice_id": "B",
+      "unusualness_level": "文脈依存",
+      "unusualness_reason": "戦闘力を直接上げるHold the Line等ではなく、高所持金を前提とした経済・リロール強化オーグメントを選択する高度な判断。",
+      "metatft_stats_ref": {
+        "stage": "4-2",
+        "stats_available": true,
+        "catalog_available": true,
+        "source": "MetaTFT Augment Tier List（非公式・手動更新用ローカル表）",
+        "snapshot_patch": "19.2b",
+        "snapshot_updated_at": "2026-12-25",
+        "disclaimer": "※参考評価（MetaTFTティア、非公式）：一般的な評価の目安であり、公式の正解基準ではありません。",
+        "unavailable_reason": "",
+        "unusualness_hint": "参考ティア表では Hold the Line（Sティア）が上位評価だが、プロは Invested++（Bティア）を選択",
+        "candidates": [
+          {
+            "name": "Call To Chaos",
+            "en_name": "Call To Chaos",
+            "ja_name": "混沌への呼び声",
+            "rarity": "Prismatic",
+            "manual_tags": [
+              "misc"
+            ],
+            "tier": "A",
+            "tier_display": "Aティア",
+            "tier_status": "登録済",
+            "is_picked": false,
+            "stats_status": "取得済"
+          },
+          {
+            "name": "Invested++",
+            "en_name": "Invested++",
+            "ja_name": "投資完了++",
+            "rarity": "Prismatic",
+            "manual_tags": [
+              "econ"
+            ],
+            "tier": "B",
+            "tier_display": "Bティア",
+            "tier_status": "登録済",
+            "is_picked": true,
+            "stats_status": "取得済"
+          },
+          {
+            "name": "Hold the Line",
+            "en_name": "Hold the Line",
+            "ja_name": "前線維持",
+            "rarity": "Prismatic",
+            "manual_tags": [
+              "combat"
+            ],
+            "tier": "S",
+            "tier_display": "Sティア",
+            "tier_status": "登録済",
+            "is_picked": false,
+            "stats_status": "取得済"
+          }
+        ]
+      },
+      "reroll_comparison": {
+        "reroll_detected": true,
+        "pre_reroll_status": "確認済",
+        "pre_reroll_candidates": [
+          "Nesting Anvils+",
+          "Invested++",
+          "Band of Thieves II++"
+        ],
+        "pre_reroll_frame_sec": 936,
+        "post_reroll_candidates": [
+          "Call To Chaos",
+          "Invested++",
+          "Hold the Line"
+        ],
+        "discarded_candidates": [
+          "Nesting Anvils+",
+          "Band of Thieves II++"
+        ],
+        "comparison_text": "リロール前：Nesting Anvils+ ／ Invested++ ／ Band of Thieves II++ → リロール後：Call To Chaos ／ Invested++ ／ Hold the Line"
+      },
+      "fact_gate_evidence": {
+        "fact_gate_verified": true,
+        "confirmed_augment": "Invested++",
+        "final_candidates": [
+          "Call To Chaos",
+          "Invested++",
+          "Hold the Line"
+        ],
+        "pre_reroll_candidates": [
+          "Nesting Anvils+",
+          "Invested++",
+          "Band of Thieves II++"
+        ],
+        "pre_reroll_status": "確認済",
+        "pre_reroll_frame_sec": 936,
+        "selection_frame_sec": 938,
+        "post_pick_frame_sec": 943,
+        "post_pick_evidence": "左柱トレイ末尾にInvested++の惑星リングアイコンが追加され、盤面に45ゴールドの金貨がドロップしている",
+        "reroll_detected": true,
+        "post_pick_tray_frames": [
+          "late_comp_tray_1285s.jpg",
+          "aug_2_1_verified_post_tray_0131s.jpg",
+          "aug_3_2_verified_post_tray_0591s.jpg"
+        ]
+      },
+      "source_patch": "19.2b",
+      "is_prev_patch_fallback": false,
+      "keyframe_image": {
+        "crop_mode": "augment",
+        "caption": "15:38 | Stage 4-2 オーグメント選択画面"
+      },
+      "pre_board_image": {
+        "crop_mode": "board",
+        "timestamp_sec": 890,
+        "timestamp_label": "14:50",
+        "caption": "14:50 | Stage 4-2 直前盤面（配置・ベンチ・装備・経済・HP）"
+      }
+    }
+  ],
+  "turning_points": [
+    {
+      "tp_id": "2026-12-31_youtube:8egziL8YLig_tp01",
+      "order": 1,
+      "match_id": "youtube:8egziL8YLig",
+      "pro": "Emilyywang",
+      "final_comp": "3 Rock 2 Jazz オーロラ キャリー",
+      "stage": "2-1",
+      "timestamp_sec": 126,
+      "timestamp_label": "02:06",
+      "timestamp_url": "https://www.youtube.com/watch?v=8egziL8YLig&t=126s",
+      "category": "経済方針転換",
+      "title": "Living Forgeによるアーティファクト確保",
+      "state_snapshot": "Lv3 / HP100(1位) / 0G / 開始時",
+      "trigger_before": "序盤の選択肢から将来の装備基盤を構築する必要があった。",
+      "change_after": "Living Forgeを取得し、強力なアーティファクト金床を確保して進行の軸を作った。",
+      "keyframe_image": {
+        "crop_mode": "augment",
+        "caption": "02:06 | Stage 2-1 (経済方針転換)"
+      }
+    },
+    {
+      "tp_id": "2026-12-31_youtube:8egziL8YLig_tp02",
+      "order": 2,
+      "match_id": "youtube:8egziL8YLig",
+      "pro": "Emilyywang",
+      "final_comp": "3 Rock 2 Jazz オーロラ キャリー",
+      "stage": "3-2",
+      "timestamp_sec": 586,
+      "timestamp_label": "09:46",
+      "timestamp_url": "https://www.youtube.com/watch?v=8egziL8YLig&t=586s",
+      "category": "終盤キャップ",
+      "title": "Prismatic Destiny+による上振れ狙い",
+      "state_snapshot": "Lv5 / HP96(2位) / 40G / 連勝中",
+      "trigger_before": "連勝を重ねる中で卓のテンポについていくためのリソースが必要だった。",
+      "change_after": "ランダムなプリズムオーグメントを追加し、戦闘力とリソースを大きく底上げした。",
+      "keyframe_image": {
+        "crop_mode": "augment",
+        "caption": "09:46 | Stage 3-2 (終盤キャップ)"
+      }
+    }
+  ]
+}
