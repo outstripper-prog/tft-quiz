@@ -1,0 +1,504 @@
+{
+  "schema_version": "3.1",
+  "date": "2027-01-02",
+  "is_daily_digest": false,
+  "is_prev_patch_fallback": false,
+  "fallback_source_patch": "",
+  "ui_config": {
+    "confidence_options": [
+      "自信あり",
+      "やや迷った",
+      "勘"
+    ],
+    "two_stage_reveal": false,
+    "unusualness_levels": [
+      "珍しい",
+      "文脈依存",
+      "標準"
+    ],
+    "hide_match_recap_until_reveal": true
+  },
+  "match": {
+    "match_id": "youtube:Ju1-vFSQNWg",
+    "pro": "GrindHard",
+    "player_rank": "Set 19 EUW Grandmaster 265 LP (#431)",
+    "player_rank_short": "Set 19 EUW Grandmaster 265 LP",
+    "eligibility_basis": "challenger_gm",
+    "verification_source": "https://tactics.tools/leaderboards/euw",
+    "verified_at": "2027-01-02",
+    "video_title": "Kayle vs Qiyana | TFT Patch 19.2b",
+    "video_url": "https://www.youtube.com/watch?v=Ju1-vFSQNWg",
+    "match_context_note": "直前盤面と選択肢画面から自分ならどれを取るか考えてタップしてください（回答後にプロの選択・盤面文脈からの考察・参考評価・試合概要を表示します）。",
+    "match_recap_after_reveal": "プロプレイヤーは序盤からキノコや固有オーグメントを駆使しつつ、ステージ4-2で混沌への呼び声を選択して柔軟な勝負手を選びました。",
+    "source_patch": "19.2b",
+    "is_prev_patch_fallback": false
+  },
+  "matches": [
+    {
+      "match_id": "youtube:Ju1-vFSQNWg",
+      "pro": "GrindHard",
+      "player_rank": "Set 19 EUW Grandmaster 265 LP (#431)",
+      "player_rank_short": "Set 19 EUW Grandmaster 265 LP",
+      "eligibility_basis": "challenger_gm",
+      "verification_source": "https://tactics.tools/leaderboards/euw",
+      "verified_at": "2027-01-02",
+      "video_title": "Kayle vs Qiyana | TFT Patch 19.2b",
+      "video_url": "https://www.youtube.com/watch?v=Ju1-vFSQNWg",
+      "match_context_note": "直前盤面と選択肢画面から自分ならどれを取るか考えてタップしてください（回答後にプロの選択・盤面文脈からの考察・参考評価・試合概要を表示します）。",
+      "match_recap_after_reveal": "プロプレイヤーは序盤からキノコや固有オーグメントを駆使しつつ、ステージ4-2で混沌への呼び声を選択して柔軟な勝負手を選びました。",
+      "source_patch": "19.2b",
+      "is_prev_patch_fallback": false
+    }
+  ],
+  "quiz_count": 2,
+  "unusualness_counts": {
+    "珍しい": 1,
+    "文脈依存": 1,
+    "標準": 0
+  },
+  "anti_spoiler_check": {
+    "passed": true,
+    "checked_fields": 23,
+    "checked_answer_aliases_count": 4,
+    "violation_count": 0,
+    "violations": [],
+    "sanitized_actions": [],
+    "rejected_quiz_ids": []
+  },
+  "quizzes": [
+    {
+      "quiz_id": "2027-01-02_daily_q01",
+      "order": 1,
+      "match_id": "youtube:Ju1-vFSQNWg",
+      "pro": "GrindHard",
+      "player_rank": "Set 19 EUW Grandmaster 265 LP (#431)",
+      "player_rank_short": "Set 19 EUW Grandmaster 265 LP",
+      "verification_source": "https://tactics.tools/leaderboards/euw",
+      "decision_type": "オーグメント選択",
+      "timestamp_sec": 144,
+      "timestamp_label": "02:24",
+      "timestamp_url": "https://www.youtube.com/watch?v=Ju1-vFSQNWg&t=144s",
+      "pre_board_note": "",
+      "pre_board_verification": {
+        "status": "visible",
+        "visually_verified": true,
+        "selected_sec": 115,
+        "visible_board_unit_count": 2,
+        "items_and_positioning_readable": true,
+        "gold_and_level_bar_visible": true,
+        "reason": "中央にアンロック演出のポップアップがあるが、自陣盤面や下部バーは十分に読み取れる。",
+        "checked_candidates": [
+          {
+            "sec": 109,
+            "visible": true,
+            "portal_or_empty": false,
+            "gold_bar": true,
+            "units": 2,
+            "reason": "盤上のチャンピオンと装備、下部の所持金バーがすべて明瞭に確認できる。"
+          },
+          {
+            "sec": 111,
+            "visible": true,
+            "portal_or_empty": false,
+            "gold_bar": true,
+            "units": 2,
+            "reason": "sec=109よりもオーグメント選択に近く、盤面と下部バーが完全に確認できる合格フレーム。"
+          },
+          {
+            "sec": 115,
+            "visible": true,
+            "portal_or_empty": false,
+            "gold_bar": true,
+            "units": 2,
+            "reason": "中央にアンロック演出のポップアップがあるが、自陣盤面や下部バーは十分に読み取れる。"
+          },
+          {
+            "sec": 141,
+            "visible": false,
+            "portal_or_empty": true,
+            "gold_bar": false,
+            "units": 0,
+            "reason": "戦闘中またはポータル移動後で自陣盤面が空のため不合格。"
+          }
+        ],
+        "card_start_sec": 117
+      },
+      "situation": {
+        "stage": "2-1",
+        "hp": "100 (8人中1位)",
+        "level": "Lv3",
+        "situation_tag": "高HP・上限判断",
+        "board_summary": "Lv3の盤面にユニットが配置されており、ステージ2-1の最初のオーグメント選択を迎えた状況です。",
+        "lobby_status": "全プレイヤーがHP100の序盤戦です。",
+        "question_prompt": "ステージ2-1の最初のオーグメント選択で、プロが選択したものはどれでしょうか？"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "augment_name": "Quick Streaks",
+          "label": "連勝・連敗の進行が2倍になり金銭を獲得する"
+        },
+        {
+          "id": "B",
+          "augment_name": "Band of Thieves",
+          "label": "盗賊の手袋を1つ獲得する"
+        },
+        {
+          "id": "C",
+          "augment_name": "Bundle o' Shrooms",
+          "label": "キノコを獲得し、リロールや経験値や体力に変換する"
+        }
+      ],
+      "choice_homogeneity": {
+        "lengths": {
+          "A": 21,
+          "B": 12,
+          "C": 24
+        },
+        "min_len": 12,
+        "max_len": 24,
+        "ratio": 2.0,
+        "is_balanced": false
+      },
+      "pro_choice": {
+        "choice_id": "C",
+        "choice_label": "Bundle o' Shrooms - キノコを獲得し、リロールや経験値や体力に変換する",
+        "rationale": "序盤の選択肢において、キノコによる追加のリロールや経験値獲得の選択肢を確保し、リソースの柔軟性を高めるために選択されています。",
+        "evidence_strength": "十分",
+        "evidence_from_screen": [
+          "ステージ2-1のオーグメント選択画面である",
+          "取得後の左柱トレイにキノコと回転矢印のアイコンが確認できる"
+        ]
+      },
+      "correct_choice_id": "C",
+      "unusualness_level": "文脈依存",
+      "unusualness_reason": "通常の戦闘系オーグメントではなくリソース拡張型を選択しており、序盤の進行方針に合わせた判断となっています。",
+      "metatft_stats_ref": {
+        "stage": "2-1",
+        "stats_available": true,
+        "catalog_available": true,
+        "source": "MetaTFT Augment Tier List（非公式・手動更新用ローカル表）",
+        "snapshot_patch": "19.2b",
+        "snapshot_updated_at": "2026-12-25",
+        "disclaimer": "※参考評価（MetaTFTティア、非公式）：一般的な評価の目安であり、公式の正解基準ではありません。",
+        "unavailable_reason": "未登録候補（Quick Streaks）は推測補完せず『ティア不明』として表示",
+        "unusualness_hint": "",
+        "candidates": [
+          {
+            "name": "Quick Streaks",
+            "en_name": "Quick Streaks",
+            "ja_name": "クイックストリーク",
+            "rarity": "Silver",
+            "manual_tags": [
+              "econ"
+            ],
+            "tier": null,
+            "tier_display": "ティア不明",
+            "tier_status": "ティア不明",
+            "is_picked": false,
+            "stats_status": "ティア不明"
+          },
+          {
+            "name": "Band of Thieves",
+            "en_name": "Band of Thieves",
+            "ja_name": "盗賊団",
+            "rarity": "Silver",
+            "manual_tags": [
+              "items"
+            ],
+            "tier": "A",
+            "tier_display": "Aティア",
+            "tier_status": "登録済",
+            "is_picked": false,
+            "stats_status": "取得済"
+          },
+          {
+            "name": "Bundle o' Shrooms",
+            "en_name": "Bundle o' Shrooms",
+            "ja_name": "どっさりキノコ",
+            "rarity": "Silver",
+            "manual_tags": [
+              "econ"
+            ],
+            "tier": "A",
+            "tier_display": "Aティア",
+            "tier_status": "登録済",
+            "is_picked": true,
+            "stats_status": "取得済"
+          }
+        ]
+      },
+      "reroll_comparison": {
+        "reroll_detected": true,
+        "pre_reroll_status": "リロール前不明",
+        "pre_reroll_candidates": [],
+        "pre_reroll_frame_sec": -1,
+        "post_reroll_candidates": [
+          "Quick Streaks",
+          "Band of Thieves",
+          "Bundle o' Shrooms"
+        ],
+        "discarded_candidates": [],
+        "comparison_text": "リロール前：リロール前不明 → リロール後：Quick Streaks ／ Band of Thieves ／ Bundle o' Shrooms"
+      },
+      "fact_gate_evidence": {
+        "fact_gate_verified": true,
+        "confirmed_augment": "Bundle o' Shrooms",
+        "final_candidates": [
+          "Quick Streaks",
+          "Band of Thieves",
+          "Bundle o' Shrooms"
+        ],
+        "pre_reroll_candidates": [],
+        "pre_reroll_status": "リロール前不明",
+        "pre_reroll_frame_sec": -1,
+        "selection_frame_sec": 144,
+        "post_pick_frame_sec": 149,
+        "post_pick_evidence": "取得後トレイ1枠目にキノコと回転矢印の銀色アイコン（Bundle o' Shroomsと一致）を確認",
+        "reroll_detected": true,
+        "post_pick_tray_frames": [
+          "aug_2_1_verified_post_tray_0149s.jpg",
+          "aug_3_2_verified_post_tray_0681s.jpg",
+          "aug_4_2_verified_post_tray_1176s.jpg"
+        ]
+      },
+      "source_patch": "19.2b",
+      "is_prev_patch_fallback": false,
+      "keyframe_image": {
+        "crop_mode": "augment",
+        "caption": "02:24 | Stage 2-1 オーグメント選択画面"
+      },
+      "pre_board_image": {
+        "crop_mode": "board",
+        "timestamp_sec": 115,
+        "timestamp_label": "01:55",
+        "caption": "01:55 | Stage 2-1 直前盤面（配置・ベンチ・装備・経済・HP）"
+      }
+    },
+    {
+      "quiz_id": "2027-01-02_daily_q02",
+      "order": 2,
+      "match_id": "youtube:Ju1-vFSQNWg",
+      "pro": "GrindHard",
+      "player_rank": "Set 19 EUW Grandmaster 265 LP (#431)",
+      "player_rank_short": "Set 19 EUW Grandmaster 265 LP",
+      "verification_source": "https://tactics.tools/leaderboards/euw",
+      "decision_type": "オーグメント選択",
+      "timestamp_sec": 1171,
+      "timestamp_label": "19:31",
+      "timestamp_url": "https://www.youtube.com/watch?v=Ju1-vFSQNWg&t=1171s",
+      "pre_board_note": "",
+      "pre_board_verification": {
+        "status": "visible",
+        "visually_verified": true,
+        "selected_sec": 1144,
+        "visible_board_unit_count": 6,
+        "items_and_positioning_readable": true,
+        "gold_and_level_bar_visible": true,
+        "reason": "戦闘中だが盤面ユニット、装備、下部バーがすべて明確に視認できる。",
+        "checked_candidates": [
+          {
+            "sec": 1139,
+            "visible": true,
+            "portal_or_empty": false,
+            "gold_bar": true,
+            "units": 6,
+            "reason": "戦闘中だが盤面ユニット、装備、下部バーがすべて明確に視認できる。"
+          },
+          {
+            "sec": 1142,
+            "visible": true,
+            "portal_or_empty": false,
+            "gold_bar": true,
+            "units": 6,
+            "reason": "戦闘中だが盤面ユニット、装備、下部バーがすべて明確に視認できる。"
+          },
+          {
+            "sec": 1144,
+            "visible": true,
+            "portal_or_empty": false,
+            "gold_bar": true,
+            "units": 6,
+            "reason": "戦闘中だが盤面ユニット、装備、下部バーがすべて明確に視認できる。"
+          },
+          {
+            "sec": 1160,
+            "visible": true,
+            "portal_or_empty": false,
+            "gold_bar": false,
+            "units": 8,
+            "reason": "Stage 4-2開始直後で戦闘終了後の盤面。ユニットと配置・装備が綺麗に並んでいるが下部バーが非表示。"
+          }
+        ],
+        "card_start_sec": 1145
+      },
+      "situation": {
+        "stage": "4-2",
+        "hp": "81 (8人中3位)",
+        "gold": "35G",
+        "level": "Lv8",
+        "situation_tag": "高HP・上限判断",
+        "board_summary": "Lv8に到達し、複数の特性が発動している状態でステージ4-2のプリズムオーグメント選択を迎えています。",
+        "lobby_status": "卓全体のHPが削られつつあり、中盤から終盤への移行期です。",
+        "question_prompt": "ステージ4-2のプリズムオーグメント選択で、プロが選択したものはどれでしょうか？"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "augment_name": "Call To Chaos",
+          "label": "強力でランダムな報酬を獲得する"
+        },
+        {
+          "id": "B",
+          "augment_name": "Commerce Core",
+          "label": "無料ショップリロールと毎ラウンドのリロールを獲得する"
+        },
+        {
+          "id": "C",
+          "augment_name": "The Golden Egg",
+          "label": "数ラウンド後に大量の戦利品を孵化させるタマゴを獲得する"
+        }
+      ],
+      "choice_homogeneity": {
+        "lengths": {
+          "A": 15,
+          "B": 26,
+          "C": 27
+        },
+        "min_len": 15,
+        "max_len": 27,
+        "ratio": 1.8,
+        "is_balanced": false
+      },
+      "pro_choice": {
+        "choice_id": "A",
+        "choice_label": "Call To Chaos - 強力でランダムな報酬を獲得する",
+        "rationale": "安定したタマゴよりも即座にボードの強さを補強できる可能性を重視し、選択されています。",
+        "evidence_strength": "十分",
+        "evidence_from_screen": [
+          "ステージ4-2のプリズムオーグメント選択画面である",
+          "取得後の左柱トレイに回転するサイコロのプリズムアイコンが追加されている"
+        ]
+      },
+      "correct_choice_id": "A",
+      "unusualness_level": "珍しい",
+      "unusualness_reason": "非常に強力とされる金のタマゴをあえて避け、即効性のある混沌への呼び声を選ぶ高度な判断です。",
+      "metatft_stats_ref": {
+        "stage": "4-2",
+        "stats_available": true,
+        "catalog_available": true,
+        "source": "MetaTFT Augment Tier List（非公式・手動更新用ローカル表）",
+        "snapshot_patch": "19.2b",
+        "snapshot_updated_at": "2026-12-25",
+        "disclaimer": "※参考評価（MetaTFTティア、非公式）：一般的な評価の目安であり、公式の正解基準ではありません。",
+        "unavailable_reason": "未登録候補（Commerce Core）は推測補完せず『ティア不明』として表示",
+        "unusualness_hint": "参考ティア表では The Golden Egg（Sティア）が上位評価だが、プロは Call To Chaos（Aティア）を選択",
+        "candidates": [
+          {
+            "name": "Call To Chaos",
+            "en_name": "Call To Chaos",
+            "ja_name": "混沌への呼び声",
+            "rarity": "Prismatic",
+            "manual_tags": [
+              "misc"
+            ],
+            "tier": "A",
+            "tier_display": "Aティア",
+            "tier_status": "登録済",
+            "is_picked": true,
+            "stats_status": "取得済"
+          },
+          {
+            "name": "Commerce Core",
+            "en_name": "Commerce Core",
+            "ja_name": "コマース コア",
+            "rarity": "Prismatic",
+            "manual_tags": [
+              "econ"
+            ],
+            "tier": null,
+            "tier_display": "ティア不明",
+            "tier_status": "ティア不明",
+            "is_picked": false,
+            "stats_status": "ティア不明"
+          },
+          {
+            "name": "The Golden Egg",
+            "en_name": "The Golden Egg",
+            "ja_name": "金のタマゴ",
+            "rarity": "Prismatic",
+            "manual_tags": [
+              "items",
+              "econ",
+              "scaling"
+            ],
+            "tier": "S",
+            "tier_display": "Sティア",
+            "tier_status": "登録済",
+            "is_picked": false,
+            "stats_status": "取得済"
+          }
+        ]
+      },
+      "reroll_comparison": {
+        "reroll_detected": true,
+        "pre_reroll_status": "確認済",
+        "pre_reroll_candidates": [
+          "Band of Thieves II++",
+          "Sword Overflow",
+          "Royalties"
+        ],
+        "pre_reroll_frame_sec": 1156,
+        "post_reroll_candidates": [
+          "Call To Chaos",
+          "Commerce Core",
+          "The Golden Egg"
+        ],
+        "discarded_candidates": [
+          "Band of Thieves II++",
+          "Sword Overflow",
+          "Royalties"
+        ],
+        "comparison_text": "リロール前：Band of Thieves II++ ／ Sword Overflow ／ Royalties → リロール後：Call To Chaos ／ Commerce Core ／ The Golden Egg"
+      },
+      "fact_gate_evidence": {
+        "fact_gate_verified": true,
+        "confirmed_augment": "Call To Chaos",
+        "final_candidates": [
+          "Call To Chaos",
+          "Commerce Core",
+          "The Golden Egg"
+        ],
+        "pre_reroll_candidates": [
+          "Band of Thieves II++",
+          "Sword Overflow",
+          "Royalties"
+        ],
+        "pre_reroll_status": "確認済",
+        "pre_reroll_frame_sec": 1156,
+        "selection_frame_sec": 1171,
+        "post_pick_frame_sec": 1176,
+        "post_pick_evidence": "取得後トレイ3枠目に回転するサイコロのプリズムアイコン（Call To Chaosと一致）を確認",
+        "reroll_detected": true,
+        "post_pick_tray_frames": [
+          "aug_2_1_verified_post_tray_0149s.jpg",
+          "aug_3_2_verified_post_tray_0681s.jpg",
+          "aug_4_2_verified_post_tray_1176s.jpg"
+        ]
+      },
+      "source_patch": "19.2b",
+      "is_prev_patch_fallback": false,
+      "keyframe_image": {
+        "crop_mode": "augment",
+        "caption": "19:31 | Stage 4-2 オーグメント選択画面"
+      },
+      "pre_board_image": {
+        "crop_mode": "board",
+        "timestamp_sec": 1144,
+        "timestamp_label": "19:04",
+        "caption": "19:04 | Stage 4-2 直前盤面（配置・ベンチ・装備・経済・HP）"
+      }
+    }
+  ],
+  "augment_only_mode": true
+}
