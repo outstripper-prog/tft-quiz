@@ -1,0 +1,518 @@
+{
+  "schema_version": "3.1",
+  "date": "2027-01-03",
+  "is_daily_digest": false,
+  "is_prev_patch_fallback": false,
+  "fallback_source_patch": "",
+  "ui_config": {
+    "confidence_options": [
+      "自信あり",
+      "やや迷った",
+      "勘"
+    ],
+    "two_stage_reveal": false,
+    "unusualness_levels": [
+      "珍しい",
+      "文脈依存",
+      "標準"
+    ],
+    "hide_match_recap_until_reveal": true
+  },
+  "match": {
+    "match_id": "youtube:piOnS7-bWmU",
+    "pro": "Subzeroark",
+    "player_rank": "Set 19 NA Challenger 561 LP (#115)",
+    "player_rank_short": "Set 19 NA Challenger 561 LP",
+    "eligibility_basis": "challenger_gm",
+    "verification_source": "https://tactics.tools/leaderboards/na",
+    "verified_at": "2027-01-03",
+    "video_title": "Title INVENTED a New Double Trouble Comp",
+    "video_url": "https://www.youtube.com/watch?v=piOnS7-bWmU",
+    "match_context_note": "直前盤面と選択肢画面から自分ならどれを取るか考えてタップしてください（回答後にプロの選択・盤面文脈からの考察・参考評価・試合概要を表示します）。",
+    "match_recap_after_reveal": "ダブルトラブルを軸に据え、宅配チャンピオン+や垂直性IIを活用したシナジー重視の編成構築判断が行われました。",
+    "source_patch": "19.2c",
+    "is_prev_patch_fallback": false
+  },
+  "matches": [
+    {
+      "match_id": "youtube:piOnS7-bWmU",
+      "pro": "Subzeroark",
+      "player_rank": "Set 19 NA Challenger 561 LP (#115)",
+      "player_rank_short": "Set 19 NA Challenger 561 LP",
+      "eligibility_basis": "challenger_gm",
+      "verification_source": "https://tactics.tools/leaderboards/na",
+      "verified_at": "2027-01-03",
+      "video_title": "Title INVENTED a New Double Trouble Comp",
+      "video_url": "https://www.youtube.com/watch?v=piOnS7-bWmU",
+      "match_context_note": "直前盤面と選択肢画面から自分ならどれを取るか考えてタップしてください（回答後にプロの選択・盤面文脈からの考察・参考評価・試合概要を表示します）。",
+      "match_recap_after_reveal": "ダブルトラブルを軸に据え、宅配チャンピオン+や垂直性IIを活用したシナジー重視の編成構築判断が行われました。",
+      "source_patch": "19.2c",
+      "is_prev_patch_fallback": false
+    }
+  ],
+  "quiz_count": 2,
+  "unusualness_counts": {
+    "珍しい": 1,
+    "文脈依存": 1,
+    "標準": 0
+  },
+  "anti_spoiler_check": {
+    "passed": true,
+    "checked_fields": 23,
+    "checked_answer_aliases_count": 4,
+    "violation_count": 0,
+    "violations": [],
+    "sanitized_actions": [],
+    "rejected_quiz_ids": []
+  },
+  "quizzes": [
+    {
+      "quiz_id": "2027-01-03_daily_q01",
+      "order": 1,
+      "match_id": "youtube:piOnS7-bWmU",
+      "pro": "Subzeroark",
+      "player_rank": "Set 19 NA Challenger 561 LP (#115)",
+      "player_rank_short": "Set 19 NA Challenger 561 LP",
+      "verification_source": "https://tactics.tools/leaderboards/na",
+      "decision_type": "オーグメント選択",
+      "timestamp_sec": 156,
+      "timestamp_label": "02:36",
+      "timestamp_url": "https://www.youtube.com/watch?v=piOnS7-bWmU&t=156s",
+      "pre_board_note": "",
+      "pre_board_verification": {
+        "status": "visible",
+        "visually_verified": true,
+        "selected_sec": 136,
+        "visible_board_unit_count": 2,
+        "items_and_positioning_readable": true,
+        "gold_and_level_bar_visible": true,
+        "reason": "一部ユニットが移動中だが盤面にチャンピオンが確認でき、情報も読み取れるため合格。",
+        "checked_candidates": [
+          {
+            "sec": 133,
+            "visible": true,
+            "portal_or_empty": false,
+            "gold_bar": true,
+            "units": 3,
+            "reason": "自陣のチャンピオンが盤面に配置されており、アイテムや配置、下部バーもすべてクリアに読み取れるため合格。"
+          },
+          {
+            "sec": 136,
+            "visible": true,
+            "portal_or_empty": false,
+            "gold_bar": true,
+            "units": 2,
+            "reason": "一部ユニットが移動中だが盤面にチャンピオンが確認でき、情報も読み取れるため合格。"
+          },
+          {
+            "sec": 138,
+            "visible": false,
+            "portal_or_empty": true,
+            "gold_bar": true,
+            "units": 0,
+            "reason": "ポータルによる吸い込み演出等により盤上のチャンピオンが消えているため不合格。"
+          },
+          {
+            "sec": 155,
+            "visible": false,
+            "portal_or_empty": true,
+            "gold_bar": false,
+            "units": 0,
+            "reason": "ステージ2-1のカルーセルまたはポータル待機画面であり自陣盤面の通常チャンピオン配置がないため不合格。"
+          }
+        ],
+        "card_start_sec": 139
+      },
+      "situation": {
+        "stage": "2-1",
+        "hp": "100 (8人中1位)",
+        "level": "Lv3",
+        "situation_tag": "高HP・上限判断",
+        "board_summary": "ステージ2-1開始時の初期盤面。アルカニストやジャガーノートなどの特性が見えている。",
+        "lobby_status": "全プレイヤーHP100の序盤戦、卓のテンポは標準的。",
+        "question_prompt": "序盤の選択肢として提示された3つのオーグメントから、この盤面でプロが選択したものを一つ選んでください。"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "augment_name": "ブースターパック",
+          "label": "戦闘に役立つアイテムやゴールドを獲得する"
+        },
+        {
+          "id": "B",
+          "augment_name": "ダブルトラブル",
+          "label": "同じチャンピオンを2体同時に配置した際の効果を強化する"
+        },
+        {
+          "id": "C",
+          "augment_name": "キャピタルゲイン II",
+          "label": "利子や経済関連のボーナスを大きく増加させる"
+        }
+      ],
+      "choice_homogeneity": {
+        "lengths": {
+          "A": 20,
+          "B": 27,
+          "C": 21
+        },
+        "min_len": 20,
+        "max_len": 27,
+        "ratio": 1.35,
+        "is_balanced": true
+      },
+      "pro_choice": {
+        "choice_id": "B",
+        "choice_label": "ダブルトラブル（同じチャンピオンを2体同時に配置した際の効果を強化する）",
+        "rationale": "序盤のユニット進行において同名ユニットを並べるシナジーを最大限に活かすため、戦闘力を直接高める選択として選ばれています。",
+        "evidence_strength": "限定的",
+        "evidence_from_screen": [
+          "ステージ3-2開始時の左柱トレイ1スロット目にダブルトラブルの金色アイコンを確認",
+          "初期のショップおよびベンチ状況"
+        ]
+      },
+      "correct_choice_id": "B",
+      "unusualness_level": "文脈依存",
+      "unusualness_reason": "特定のユニット重複配置を前提とするため、その後の引きに大きく依存する戦術的判断が求められます。",
+      "metatft_stats_ref": {
+        "stage": "2-1",
+        "stats_available": false,
+        "catalog_available": true,
+        "source": "検証済み一次ティア表なし（未参照）",
+        "verified_sources": [],
+        "snapshot_patch": "",
+        "snapshot_updated_at": "",
+        "disclaimer": "※参考評価（MetaTFT / TFTips 実画面取得・非公式）：一般的な評価の目安であり、公式の正解基準ではありません。",
+        "unavailable_reason": "ティア表は無効化中（2026-12-25版はsearch_web要約由来かつMetaTFT実画面未照合だったため即時無効化。一次ソース実画面取得分のみ再構築予定。）",
+        "unusualness_hint": "",
+        "candidates": [
+          {
+            "name": "ブースターパック",
+            "en_name": "Booster Pack",
+            "ja_name": "ブースターパック",
+            "rarity": "Gold",
+            "manual_tags": [
+              "econ"
+            ],
+            "tier": null,
+            "source_tiers": {},
+            "consensus_status": "未登録",
+            "tier_display": "ティア不明",
+            "tier_status": "ティア不明",
+            "is_picked": false,
+            "stats_status": "ティア不明"
+          },
+          {
+            "name": "ダブルトラブル",
+            "en_name": "Double Trouble",
+            "ja_name": "ダブルトラブル",
+            "rarity": "Gold",
+            "manual_tags": [
+              "combat",
+              "misc"
+            ],
+            "tier": null,
+            "source_tiers": {},
+            "consensus_status": "未登録",
+            "tier_display": "ティア不明",
+            "tier_status": "ティア不明",
+            "is_picked": true,
+            "stats_status": "ティア不明"
+          },
+          {
+            "name": "キャピタルゲイン II",
+            "en_name": "Capital Gains II",
+            "ja_name": "キャピタルゲイン II",
+            "rarity": "Gold",
+            "manual_tags": [
+              "econ"
+            ],
+            "tier": null,
+            "source_tiers": {},
+            "consensus_status": "未登録",
+            "tier_display": "ティア不明",
+            "tier_status": "ティア不明",
+            "is_picked": false,
+            "stats_status": "ティア不明"
+          }
+        ]
+      },
+      "reroll_comparison": {
+        "reroll_detected": false,
+        "pre_reroll_status": "リロールなし",
+        "pre_reroll_candidates": [],
+        "pre_reroll_frame_sec": -1,
+        "post_reroll_candidates": [
+          "ブースターパック",
+          "ダブルトラブル",
+          "キャピタルゲイン II"
+        ],
+        "discarded_candidates": [],
+        "comparison_text": ""
+      },
+      "fact_gate_evidence": {
+        "fact_gate_verified": true,
+        "confirmed_augment": "ダブルトラブル",
+        "final_candidates": [
+          "ブースターパック",
+          "ダブルトラブル",
+          "キャピタルゲイン II"
+        ],
+        "pre_reroll_candidates": [],
+        "pre_reroll_status": "リロールなし",
+        "pre_reroll_frame_sec": -1,
+        "selection_frame_sec": 156,
+        "post_pick_frame_sec": 414,
+        "post_pick_evidence": "ステージ3-2開始時の左柱トレイ1スロット目（sec=414）に「ダブルトラブル」の金色アイコン（重なるヘルメット）を確認",
+        "reroll_detected": false,
+        "post_pick_tray_frames": [
+          "aug_2_1_verified_post_tray_0186s.jpg",
+          "aug_3_2_verified_post_tray_0414s.jpg",
+          "aug_4_2_verified_post_tray_0648s.jpg"
+        ]
+      },
+      "source_patch": "19.2c",
+      "is_prev_patch_fallback": false,
+      "keyframe_image": {
+        "crop_mode": "augment",
+        "caption": "02:36 | Stage 2-1 オーグメント選択画面"
+      },
+      "pre_board_image": {
+        "crop_mode": "board",
+        "timestamp_sec": 136,
+        "timestamp_label": "02:16",
+        "caption": "02:16 | Stage 2-1 直前盤面（配置・ベンチ・装備・経済・HP）"
+      }
+    },
+    {
+      "quiz_id": "2027-01-03_daily_q02",
+      "order": 2,
+      "match_id": "youtube:piOnS7-bWmU",
+      "pro": "Subzeroark",
+      "player_rank": "Set 19 NA Challenger 561 LP (#115)",
+      "player_rank_short": "Set 19 NA Challenger 561 LP",
+      "verification_source": "https://tactics.tools/leaderboards/na",
+      "decision_type": "オーグメント選択",
+      "timestamp_sec": 643,
+      "timestamp_label": "10:43",
+      "timestamp_url": "https://www.youtube.com/watch?v=piOnS7-bWmU&t=643s",
+      "pre_board_note": "",
+      "pre_board_verification": {
+        "status": "visible",
+        "visually_verified": true,
+        "selected_sec": 631,
+        "visible_board_unit_count": 4,
+        "items_and_positioning_readable": true,
+        "gold_and_level_bar_visible": true,
+        "reason": "sec 627や629と同様にすべての情報がクリアに確認できる",
+        "checked_candidates": [
+          {
+            "sec": 627,
+            "visible": true,
+            "portal_or_empty": false,
+            "gold_bar": true,
+            "units": 4,
+            "reason": "自陣盤面のチャンピオンと装備、所持金バーがすべて明瞭に視認できる"
+          },
+          {
+            "sec": 629,
+            "visible": true,
+            "portal_or_empty": false,
+            "gold_bar": true,
+            "units": 4,
+            "reason": "sec 627と同様に盤面・装備・所持金バーがすべて確認可能"
+          },
+          {
+            "sec": 631,
+            "visible": true,
+            "portal_or_empty": false,
+            "gold_bar": true,
+            "units": 4,
+            "reason": "sec 627や629と同様にすべての情報がクリアに確認できる"
+          },
+          {
+            "sec": 640,
+            "visible": true,
+            "portal_or_empty": false,
+            "gold_bar": false,
+            "units": 6,
+            "reason": "下部の所持金バーがオーグメント選択ボタン等に置き換わっており非表示のため不合格"
+          }
+        ],
+        "card_start_sec": 633
+      },
+      "situation": {
+        "stage": "4-2",
+        "hp": "61 (8人中5位)",
+        "gold": "26G",
+        "level": "Lv7",
+        "streak": "1連敗",
+        "situation_tag": "中盤・構成拡張判断",
+        "board_summary": "Lv7に到達し、アイオニックスパークや複数の特性がアクティブになっている盤面。",
+        "lobby_status": "HPが削られてきており、ボード全体の強化が急務な中盤局面。",
+        "question_prompt": "ステージ4-2の選択肢の中から、現在のボードの特性数とシナジーを強化するためにプロが選んだものを答えてください。"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "augment_name": "みんなでハグ II",
+          "label": "味方の隣接配置に応じて防御力を付与する"
+        },
+        {
+          "id": "B",
+          "augment_name": "ステータスマシマシ",
+          "label": "味方チーム全体の基本ステータスを均等に上昇させる"
+        },
+        {
+          "id": "C",
+          "augment_name": "垂直性 II",
+          "label": "共有する特性の数に応じてチャンピオンの戦闘力が強化される"
+        }
+      ],
+      "choice_homogeneity": {
+        "lengths": {
+          "A": 19,
+          "B": 24,
+          "C": 28
+        },
+        "min_len": 19,
+        "max_len": 28,
+        "ratio": 1.47,
+        "is_balanced": false
+      },
+      "pro_choice": {
+        "choice_id": "C",
+        "choice_label": "垂直性 II（チャンピオンは、同じ特性を共有する味方1体ごとに攻撃力や魔力が2%増加するなどアップする）",
+        "rationale": "複数の特性を組み合わせてシナジーを重ねる編成方針に合致しており、チーム全体の総合火力を大きく伸ばすため選択されています。",
+        "evidence_strength": "十分",
+        "evidence_from_screen": [
+          "ステージ4-2直後のトレイ3スロット目に垂直性IIの金色アイコンを確認",
+          "Lv7時点での発動特性の広がり"
+        ]
+      },
+      "correct_choice_id": "C",
+      "unusualness_level": "珍しい",
+      "unusualness_reason": "特定の特性シナジーの重なりを強く意識する必要があり、汎用的なステータス強化オーグメントと比べて高度な編成構築が要求されます。",
+      "metatft_stats_ref": {
+        "stage": "4-2",
+        "stats_available": false,
+        "catalog_available": true,
+        "source": "検証済み一次ティア表なし（未参照）",
+        "verified_sources": [],
+        "snapshot_patch": "",
+        "snapshot_updated_at": "",
+        "disclaimer": "※参考評価（MetaTFT / TFTips 実画面取得・非公式）：一般的な評価の目安であり、公式の正解基準ではありません。",
+        "unavailable_reason": "ティア表は無効化中（2026-12-25版はsearch_web要約由来かつMetaTFT実画面未照合だったため即時無効化。一次ソース実画面取得分のみ再構築予定。）",
+        "unusualness_hint": "",
+        "candidates": [
+          {
+            "name": "みんなでハグ II",
+            "en_name": "Group Hug II",
+            "ja_name": "みんなでハグ II",
+            "rarity": "Gold",
+            "manual_tags": [
+              "combat"
+            ],
+            "tier": null,
+            "source_tiers": {},
+            "consensus_status": "未登録",
+            "tier_display": "ティア不明",
+            "tier_status": "ティア不明",
+            "is_picked": false,
+            "stats_status": "ティア不明"
+          },
+          {
+            "name": "ステータスマシマシ",
+            "en_name": "Tons of Stats!",
+            "ja_name": "ステータスマシマシ",
+            "rarity": "Gold",
+            "manual_tags": [
+              "combat"
+            ],
+            "tier": null,
+            "source_tiers": {},
+            "consensus_status": "未登録",
+            "tier_display": "ティア不明",
+            "tier_status": "ティア不明",
+            "is_picked": false,
+            "stats_status": "ティア不明"
+          },
+          {
+            "name": "垂直性 II",
+            "en_name": "Verticality II",
+            "ja_name": "垂直性 II",
+            "rarity": "Gold",
+            "manual_tags": [
+              "combat",
+              "trait"
+            ],
+            "tier": null,
+            "source_tiers": {},
+            "consensus_status": "未登録",
+            "tier_display": "ティア不明",
+            "tier_status": "ティア不明",
+            "is_picked": true,
+            "stats_status": "ティア不明"
+          }
+        ]
+      },
+      "reroll_comparison": {
+        "reroll_detected": true,
+        "pre_reroll_status": "確認済",
+        "pre_reroll_candidates": [
+          "みんなでハグ II",
+          "高みを目指す",
+          "武装し、気前よく"
+        ],
+        "pre_reroll_frame_sec": 633,
+        "post_reroll_candidates": [
+          "みんなでハグ II",
+          "ステータスマシマシ",
+          "垂直性 II"
+        ],
+        "discarded_candidates": [
+          "高みを目指す",
+          "武装し、気前よく"
+        ],
+        "comparison_text": "リロール前：みんなでハグ II ／ 高みを目指す ／ 武装し、気前よく → リロール後：みんなでハグ II ／ ステータスマシマシ ／ 垂直性 II"
+      },
+      "fact_gate_evidence": {
+        "fact_gate_verified": true,
+        "confirmed_augment": "垂直性 II",
+        "final_candidates": [
+          "みんなでハグ II",
+          "ステータスマシマシ",
+          "垂直性 II"
+        ],
+        "pre_reroll_candidates": [
+          "みんなでハグ II",
+          "高みを目指す",
+          "武装し、気前よく"
+        ],
+        "pre_reroll_status": "確認済",
+        "pre_reroll_frame_sec": 633,
+        "selection_frame_sec": 643,
+        "post_pick_frame_sec": 648,
+        "post_pick_evidence": "直後トレイ（sec=648）の3スロット目に「垂直性 II」の金色アイコン（3枚のカード/アーチ状シンボル）を確認",
+        "reroll_detected": true,
+        "post_pick_tray_frames": [
+          "aug_2_1_verified_post_tray_0186s.jpg",
+          "aug_3_2_verified_post_tray_0414s.jpg",
+          "aug_4_2_verified_post_tray_0648s.jpg"
+        ]
+      },
+      "source_patch": "19.2c",
+      "is_prev_patch_fallback": false,
+      "keyframe_image": {
+        "crop_mode": "augment",
+        "caption": "10:43 | Stage 4-2 オーグメント選択画面"
+      },
+      "pre_board_image": {
+        "crop_mode": "board",
+        "timestamp_sec": 631,
+        "timestamp_label": "10:31",
+        "caption": "10:31 | Stage 4-2 直前盤面（配置・ベンチ・装備・経済・HP）"
+      }
+    }
+  ],
+  "augment_only_mode": true
+}
